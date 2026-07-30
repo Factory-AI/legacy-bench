@@ -1,0 +1,1208 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-15fff460e4068fb52c6e28bc.json",
+  "changed_files": [
+    "packages/common/src/sessionV2/display/types.ts",
+    "packages/component-library/src/layout/SessionManager/SessionListV2.test.tsx",
+    "packages/component-library/src/layout/SessionManager/SessionListV2.tsx",
+    "packages/component-library/src/layout/SessionManager/SessionListV2.utils.test.ts",
+    "packages/component-library/src/layout/SessionManager/SessionListV2.utils.ts",
+    "packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.stories.tsx",
+    "packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.test.tsx",
+    "packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.tsx",
+    "packages/component-library/src/layout/SessionManager/SessionManager.test.tsx",
+    "packages/component-library/src/layout/SessionManager/constants.ts",
+    "packages/component-library/src/layout/SessionManager/types.ts",
+    "packages/frontend/src/features/sessions/hooks/buildSessionsList.test.ts",
+    "packages/frontend/src/features/sessions/hooks/buildSessionsList.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15136,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-15fff460e4068fb52c6e28bc",
+    "validator_command": "npm run test --workspace=@factory/frontend -- buildSessionsList.test.ts && npm run test --workspace=@factory/component-library -- SessionManager.test.tsx SessionListV2.test.tsx SessionListV2.utils.test.ts SessionListV2FilterMenu.test.tsx && npm run lint --workspace=@factory/frontend && npm run lint --workspace=@factory/component-library && npm run typecheck --workspace=@factory/frontend && npm run typecheck --workspace=@factory/component-library"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28011513838/job/82905608646",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28011513838/job/82905580407",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28011513943/job/82905580509",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82903037151",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82902731606",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238693/job/82902559805",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238817/job/82902553015",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238844/job/82902528350",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238876/job/82902338321",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238818/job/82901961762",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238836/job/82901966356",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238701/job/82901950742",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238701/job/82901950942",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238847/job/82901929987",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684376",
+          "name": "e2e-tests-windows (14)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684301",
+          "name": "e2e-tests-windows (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238822/job/82901779839",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238823/job/82901779723",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684349",
+          "name": "e2e-tests-windows (11)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684302",
+          "name": "e2e-tests-windows (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684322",
+          "name": "e2e-tests-windows (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684363",
+          "name": "e2e-tests-windows (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684287",
+          "name": "e2e-tests-windows (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684296",
+          "name": "e2e-tests-windows (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684292",
+          "name": "e2e-tests-windows (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684306",
+          "name": "e2e-tests-windows (12)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684345",
+          "name": "e2e-tests-windows (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684303",
+          "name": "e2e-tests-windows (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683982",
+          "name": "git-ai-install-e2e (macos, blacksmith-6vcpu-macos-latest)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238817/job/82901682331",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684356",
+          "name": "e2e-tests-windows (13)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683989",
+          "name": "git-ai-install-e2e (windows, blacksmith-4vcpu-windows-2025)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238844/job/82901688078",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683915",
+          "name": "e2e-tests-exec-windows",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684201",
+          "name": "e2e-tests-windows (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684215",
+          "name": "e2e-tests (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238857/job/82901685943",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684206",
+          "name": "e2e-tests (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683958",
+          "name": "e2e-tests-mission",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238847/job/82901686803",
+          "name": "test-auto-update (production)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684152",
+          "name": "e2e-tests (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238847/job/82901686807",
+          "name": "test-auto-update (development)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684175",
+          "name": "e2e-tests (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684165",
+          "name": "e2e-tests (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681884",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684174",
+          "name": "e2e-tests (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684171",
+          "name": "e2e-tests (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681865",
+          "name": "desktop-e2e (6)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681880",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681953",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684129",
+          "name": "e2e-tests (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683924",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684137",
+          "name": "e2e-tests (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683911",
+          "name": "e2e-tests-exec",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681903",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681867",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238844/job/82901688076",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683973",
+          "name": "git-ai-install-e2e (linux, blacksmith-4vcpu-ubuntu-2404)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901684141",
+          "name": "e2e-tests (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681851",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901681862",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901683899",
+          "name": "e2e-tests-acp",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238876/job/82901686096",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238700/job/82901666677",
+          "name": "check-protocol-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238847/job/82901687668",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238857/job/82901686559",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238822/job/82901630954",
+          "name": "signal-build",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238823/job/82901645072",
+          "name": "smoke",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238836/job/82901640516",
+          "name": "test-cli-shard (1)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238836/job/82901640515",
+          "name": "test-cli-shard (4)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238836/job/82901640499",
+          "name": "test-cli-shard (2)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238836/job/82901640492",
+          "name": "test-cli-shard (3)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238818/job/82901644687",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238693/job/82901527600",
+          "name": "qa-web",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238693/job/82901527582",
+          "name": "qa-cli",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238693/job/82901527599",
+          "name": "qa-backend",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901479381",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238857/job/82901503969",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238858/job/82901479227",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238847/job/82901479405",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238817/job/82901479177",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238844/job/82901479233",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238876/job/82901479292",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238857/job/82901479249",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238701/job/82901478773",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238670/job/82901478660",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238772/job/82901478918",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238823/job/82901479010",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238836/job/82901479210",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238685/job/82901478726",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238676/job/82901478744",
+          "name": "visual",
+          "state": "SUCCESS",
+          "workflow": "Storybook Visual"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238704/job/82901478820",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238730/job/82901478739",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238818/job/82901478960",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238715/job/82901478932",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238718/job/82901478724",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238668/job/82901478733",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238688/job/82901478734",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238666/job/82901478499",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238700/job/82901478810",
+          "name": "generate-head-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238700/job/82901478747",
+          "name": "generate-base-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238741/job/82901478882",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238726/job/82901478821",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238683/job/82901478662",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238707/job/82901478681",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238740/job/82901478695",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238894/job/82901498202",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238756/job/82901478738",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238693/job/82901479035",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238705/job/82901478743",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238725/job/82901478725",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238822/job/82901478835",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238672/job/82901478545",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010236694/job/82901475985",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238894/job/82901480204",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238886/job/82901479976",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238894/job/82901481219",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238894/job/82901480622",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238894/job/82901480985",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238894/job/82901480969",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28010238683/job/82901479240",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/7HWHntBs32LiFStYPcAYUzdvGCEm",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/hQ86qzWwc31e4SeqQAh7rz6nWb6A",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/DXarTVqNd6RQx282Ggcw6mk8jjt8",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/b76ce0d8-50bf-494b-b2ad-512d6dfc6ccf/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/b76ce0d8-50bf-494b-b2ad-512d6dfc6ccf",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/APP-804"
+      ],
+      "pr_description": "## Description\n\n- Adds automation classification to session display data from the structured automation session tag.\n- Adds an `Automations` option to the SidebarV2 Type filter, defaulted on.\n- Preserves existing cwd/project grouping and handles older persisted sidebar settings by merging defaults.\n\n## Related Issue\n\nCloses APP-804\n\n## Potential Risk & Impact\n\nLow. This changes SidebarV2 filtering state and persisted settings, with backward compatibility for existing localStorage values that do not include `showAutomationSessions`.\n\n## How Has This Been Tested?\n\n- `npm run test --workspace=@factory/frontend -- buildSessionsList.test.ts`\n- `npm run test --workspace=@factory/component-library -- SessionManager.test.tsx SessionListV2.test.tsx SessionListV2.utils.test.ts SessionListV2FilterMenu.test.tsx`\n- `npm run lint --workspace=@factory/frontend`\n- `npm run lint --workspace=@factory/component-library`\n- `npm run typecheck --workspace=@factory/frontend`\n- `npm run typecheck --workspace=@factory/component-library`\n\n## UI/UX Evidence\n\n<img width=\"568\" height=\"403\" alt=\"Screenshot 2026-06-22 at 8 12 20\u202fPM\" src=\"https://github.com/user-attachments/assets/be6cfd9b-f18a-41d2-9cff-f103753b0045\" />\n\n## Backwards Compatibility\n\nExisting persisted sidebar settings may not include `showAutomationSessions`; `SessionListV2` accepts partial settings at the boundary and merges with `DEFAULT_SESSION_SIDEBAR_SETTINGS`, defaulting automation sessions to visible.\n\n## E2E Coverage\n\nNo e2e coverage added. Unit tests cover automation classification, default visibility, and filter toggling behavior.\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Automation Session Filtering in the Session Sidebar\n\nComparing rcefalu/app-804-auto-filter \u2192 dev\n\nThis change introduces a dedicated \"Automations\" filter to the session sidebar, allowing users to independently toggle the visibility of automation-driven sessions alongside the existing \"Sessions\" (regular) and \"Exec\" filters. Previously, the sidebar only distinguished between regular and exec sessions; automation runs were lumped in with regular sessions and could not be filtered out separately. The approach derives a new `isAutomation` flag from the structured automation session tag (`SESSION_TAG_AUTOMATION`) in `buildSessionsList`, propagates that classification to child sessions through the `callingSessionId` chain, and threads a `showAutomationSessions` setting through the sidebar settings, visibility-state logic, and filter menu UI. A key architectural decision is to default automation sessions to visible and to make `sidebarSettings` a `Partial` so that the new setting gracefully merges with existing persisted user preferences. The filter menu label logic was also generalized from a hardcoded three-way branch to a list-based summary that scales to three independent toggles.\n\n```mermaid\ngraph TD\n    subgraph DataLayer[Data Layer - frontend]\n        A[buildSessionsList] --> B(annotateAutomationSessions)\n        B --> C{hasAutomationTag<br/>or inherited via<br/>callingSessionId?}\n        C -->|yes| D[session.isAutomation = true]\n    end\n    subgraph Types[Shared Types]\n        E[SessionDisplayInfo.isAutomation]\n        F[SessionSidebarSettings.showAutomationSessions]\n    end\n    subgraph UI[Component Library - SessionManager]\n        G[SessionListV2] --> H(getSessionListV2VisibilityState)\n        H --> I{session.isAutomation?}\n        I -->|yes| J[honor showAutomationSessions]\n        G --> K[SessionListV2FilterMenu]\n        K --> L[Automations toggle]\n    end\n    D --> E\n    E --> I\n    F --> G\n    L --> G\n```\n\n## Contents\n- **Section 1: Shared Type Definitions** - New `isAutomation` flag and `showAutomationSessions` setting\n- **Section 2: Deriving Automation Classification** - Tag-based annotation with parent inheritance in `buildSessionsList`\n- **Section 3: Visibility State Logic** - Independent automation filtering in the utils layer\n- **Section 4: Sidebar State & Persistence** - Wiring the toggle through `SessionListV2`\n- **Section 5: Filter Menu UI** - The \"Automations\" menu option and label summarization\n- **Section 6: Defaults & Test Fixtures** - Default settings and updated test props\n- **How It Fits Together** - End-to-end flow from tag to filtered sidebar\n\n## Section 1: Shared Type Definitions\n\n**Files**: `packages/common/src/sessionV2/display/types.ts`, `packages/component-library/src/layout/SessionManager/types.ts`\n\nThe foundation of this feature is two new optional/boolean fields. First, `SessionDisplayInfo` gains an `isAutomation` flag that is derived (not stored directly) from the structured automation tag, and serves as the single source of truth for sidebar filtering decisions.\n\n#### [`packages/common/src/sessionV2/display/types.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/common/src/sessionV2/display/types.ts)\n```diff\n@@ -33,6 +33,8 @@\n   isLegacy?: boolean; // From backend - indicates legacy sessions to be archived\n   messagesCount?: number; // Number of messages in the session\n   tags?: SessionTag[];\n+  /** Derived from the structured automation session tag for sidebar filtering. */\n+  isAutomation?: boolean;\n   isPinned?: boolean; // Whether the session is pinned to the top\n```\n\nSecond, the persisted `SessionSidebarSettings` interface gains `showAutomationSessions`, sitting alongside the existing `showRegularSessions` and `showExecSessions` flags so the three filters can be toggled independently.\n\n#### [`packages/component-library/src/layout/SessionManager/types.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/types.ts)\n```diff\n@@ -16,6 +16,7 @@\n   lastActivityFilter: SessionSidebarLastActivityFilter;\n   showRegularSessions: boolean;\n   showExecSessions: boolean;\n+  showAutomationSessions: boolean;\n   projectFilterKeys: string[];\n```\n\n**Breaking Change** *Low risk*: `SessionSidebarSettings` gains a required `showAutomationSessions` field. Any code constructing this object literally must supply it, which is why test fixtures and defaults are updated in Section 6. Persisted settings missing the field are handled by the `Partial` merge in Section 4.\n\n## Section 2: Deriving Automation Classification\n\n**Files**: `packages/frontend/src/features/sessions/hooks/buildSessionsList.ts`, `packages/frontend/src/features/sessions/hooks/buildSessionsList.test.ts`\n\nThis is the core logic. Two new helpers determine whether a session is an automation. `hasAutomationTag` simply checks for the presence of the `SESSION_TAG_AUTOMATION` structured tag:\n\n#### [`packages/frontend/src/features/sessions/hooks/buildSessionsList.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/frontend/src/features/sessions/hooks/buildSessionsList.ts)\n```diff\n@@ -1,5 +1,8 @@\n import { MachineType } from '@factory/common/daemon';\n-import { DroidExecutionStatus } from '@factory/common/session';\n+import {\n+  DroidExecutionStatus,\n+  SESSION_TAG_AUTOMATION,\n+} from '@factory/common/session';\n@@ -478,6 +481,12 @@\n+function hasAutomationTag(session: SessionDisplayInfo): boolean {\n+  return (\n+    session.tags?.some((tag) => tag.name === SESSION_TAG_AUTOMATION) ?? false\n+  );\n+}\n```\n\nThe interesting part is `annotateAutomationSessions`, which not only flags directly-tagged sessions but also propagates the classification to child sessions via the `callingSessionId` chain. It uses a memoization `cache` plus a `resolvingSessionIds` guard to safely handle recursion and break any potential cycles in the parent chain:\n\n#### [`packages/frontend/src/features/sessions/hooks/buildSessionsList.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/frontend/src/features/sessions/hooks/buildSessionsList.ts)\n<details>\n<summary>Show diff (41 lines)</summary>\n\n```diff\n@@ -478,6 +481,53 @@\n+function annotateAutomationSessions(\n+  sessions: SessionDisplayInfo[]\n+): SessionDisplayInfo[] {\n+  const sessionsById = new Map(\n+    sessions.map((session) => [session.sessionId, session])\n+  );\n+  const cache = new Map<string, boolean>();\n+  const resolvingSessionIds = new Set<string>();\n+\n+  const isAutomationSession = (sessionId: string): boolean => {\n+    const cached = cache.get(sessionId);\n+    if (cached !== undefined) {\n+      return cached;          // <-- memoized result, avoids re-walking the chain\n+    }\n+    if (resolvingSessionIds.has(sessionId)) {\n+      return false;           // <-- cycle guard: currently mid-resolution\n+    }\n+\n+    const session = sessionsById.get(sessionId);\n+    if (!session) {\n+      return false;\n+    }\n+\n+    resolvingSessionIds.add(sessionId);\n+    const isAutomation =\n+      hasAutomationTag(session) ||\n+      (session.callingSessionId\n+        ? isAutomationSession(session.callingSessionId)  // <-- inherit from parent\n+        : false);\n+    resolvingSessionIds.delete(sessionId);\n+    cache.set(sessionId, isAutomation);\n+    return isAutomation;\n+  };\n+\n+  return sessions.map((session) =>\n+    isAutomationSession(session.sessionId)\n+      ? { ...session, isAutomation: true }\n+      : session\n+  );\n+}\n```\n\n</details>\n\nThe annotation is then applied at the point where the flat session list is built. The existing filter/map pipeline is now wrapped by `annotateAutomationSessions`, so every displayed session carries the resolved `isAutomation` flag:\n\n#### [`packages/frontend/src/features/sessions/hooks/buildSessionsList.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/frontend/src/features/sessions/hooks/buildSessionsList.ts)\n```diff\n@@ -688,28 +738,30 @@\n   // Convert to flat sorted list\n-  const allSessions = sessionsToDisplay\n-    .filter(...)\n-    .map((session) => ({ ...session, isPinned: ..., status: ... }));\n+  const allSessions = annotateAutomationSessions(\n+    sessionsToDisplay\n+      .filter(...)\n+      .map((session) => ({ ...session, isPinned: ..., status: ... }))\n+  );\n```\n\nThe accompanying tests verify both direct tagging and child inheritance: a session carrying `SESSION_TAG_AUTOMATION` reports `isAutomation: true`, and a child whose `callingSessionId` points at an automation parent inherits the flag.\n\n#### [`packages/frontend/src/features/sessions/hooks/buildSessionsList.test.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/frontend/src/features/sessions/hooks/buildSessionsList.test.ts)\n```diff\n@@ -159,6 +160,63 @@\n+    it('annotates automation sessions from their structured tag', () => {\n+      ...\n+      expect(result.current.sessions[0]?.isAutomation).toBe(true);\n+    });\n+    it('inherits automation classification for child sessions', () => {\n+      ...\n+      expect(\n+        result.current.sessions.find(\n+          (session) => session.sessionId === 'automation-child'\n+        )?.isAutomation\n+      ).toBe(true);\n+    });\n```\n\n**Performance** *Low risk*: The recursive parent-chain walk is memoized via `cache`, so each session is resolved at most once per build; the `resolvingSessionIds` guard prevents infinite recursion on malformed cyclic `callingSessionId` references.\n\n## Section 3: Visibility State Logic\n\n**Files**: `packages/component-library/src/layout/SessionManager/SessionListV2.utils.ts`, `packages/component-library/src/layout/SessionManager/SessionListV2.utils.test.ts`\n\n`getSessionListV2VisibilityState` is where the `isAutomation` flag meets the user's toggle. A new optional `showAutomationSessions` parameter defaults to `true`, preserving existing call sites and the \"visible by default\" behavior. The function now computes `hasAutomationSessions` and a corresponding `isAutomationFilterDisabled` (mirroring the exec-filter disabling behavior when automation tabs are still pending).\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.utils.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.utils.ts)\n```diff\n@@ -205,6 +205,7 @@\n   sessions,\n+  showAutomationSessions = true,\n   showExecSessions,\n   showRegularSessions,\n }: {\n@@ -212,6 +213,7 @@\n   sessions: SessionDisplayInfo[];\n+  showAutomationSessions?: boolean;\n   showExecSessions: boolean;\n   showRegularSessions: boolean;\n }) {\n```\n\nCrucially, the `shouldShowSession` predicate checks `isAutomation` **first**, so automation sessions are governed solely by `showAutomationSessions` and bypass the regular/exec branching entirely:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.utils.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.utils.ts)\n```diff\n@@ -219,9 +221,17 @@\n   const execSessionIds = getExecSessionIds(sessions);\n+  const hasAutomationSessions = sessions.some(\n+    (session) => session.isAutomation\n+  );\n   const hasExecSessions = execSessionIds.size > 0;\n   const isExecFilterDisabled = !hasExecSessions && isAutomationTabsPending;\n+  const isAutomationFilterDisabled =\n+    !hasAutomationSessions && isAutomationTabsPending;\n   const shouldShowSession = (sessionId: string): boolean => {\n+    if (sessionById.get(sessionId)?.isAutomation) {\n+      return showAutomationSessions;   // <-- automation takes precedence\n+    }\n     const isExec = execSessionIds.has(sessionId);\n     return isExec ? showExecSessions : showRegularSessions;\n   };\n```\n\nThe new `isAutomationFilterDisabled` is added to the returned state object so the UI can disable the toggle when appropriate. The test confirms that automations default to visible and are hidden when only exec is enabled:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.utils.test.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.utils.test.ts)\n```diff\n@@ -81,4 +81,29 @@\n+  it('filters automation sessions independently and defaults them visible', () => {\n+    ...\n+    expect(... { showExecSessions: false, showRegularSessions: true }\n+      .visibleSessions.map((s) => s.sessionId)).toEqual(['automation-run', 'regular']);\n+    expect(... { showAutomationSessions: false, showExecSessions: true, showRegularSessions: false }\n+      .visibleSessions.map((s) => s.sessionId)).toEqual([]);\n+  });\n```\n\n**Behavior** *Medium risk*: Because the automation check precedes the exec/regular check, a session that is both automation-tagged and exec-classified is now controlled exclusively by the automation toggle. Reviewers should confirm this precedence is the intended semantic for any overlapping session.\n\n## Section 4: Sidebar State & Persistence\n\n**Files**: `packages/component-library/src/layout/SessionManager/SessionListV2.tsx`, `packages/component-library/src/layout/SessionManager/SessionListV2.test.tsx`\n\n`SessionListV2` owns the live filter state and persistence. The `sidebarSettings` prop is loosened to `Partial<SessionSidebarSettings>`, and the initialization now spreads defaults first then the incoming settings. This guarantees that older persisted settings lacking `showAutomationSessions` still resolve to a valid, fully-populated settings object.\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.tsx`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.tsx)\n```diff\n@@ -80,7 +80,7 @@\n-  sidebarSettings?: SessionSidebarSettings;\n+  sidebarSettings?: Partial<SessionSidebarSettings>;\n@@ -317,8 +317,10 @@\n-  const initialSidebarSettings =\n-    sidebarSettings ?? DEFAULT_SESSION_SIDEBAR_SETTINGS;\n+  const initialSidebarSettings: SessionSidebarSettings = {\n+    ...DEFAULT_SESSION_SIDEBAR_SETTINGS,\n+    ...sidebarSettings,\n+  };\n```\n\nA new `showAutomationSessions` state slice is initialized from the merged settings, and an `updateShowAutomationSessions` handler toggles it while persisting the change, exactly paralleling the regular/exec toggles:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.tsx`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.tsx)\n```diff\n@@ -329,6 +331,9 @@\n   const [showExecSessions, setShowExecSessions] = useState(\n     initialSidebarSettings.showExecSessions\n   );\n+  const [showAutomationSessions, setShowAutomationSessions] = useState(\n+    initialSidebarSettings.showAutomationSessions\n+  );\n@@ -426,6 +432,13 @@\n+  const updateShowAutomationSessions = () => {\n+    setShowAutomationSessions((current) => {\n+      const next = !current;\n+      persistSidebarSettings({ showAutomationSessions: next });  // <-- persist toggle\n+      return next;\n+    });\n+  };\n```\n\nThe new state is included in the persisted settings payload, passed into the visibility-state hook, and `isAutomationFilterDisabled` is read back out:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.tsx`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.tsx)\n```diff\n@@ -395,6 +400,7 @@\n     showExecSessions,\n+    showAutomationSessions,\n     projectFilterKeys: Array.from(projectFilterKeys),\n@@ -487,6 +500,7 @@\n   const {\n     allWorkerSessionsByParentId,\n+    isAutomationFilterDisabled,\n     isExecFilterDisabled,\n@@ -499,6 +513,7 @@\n     sessions,\n+    showAutomationSessions,\n     showExecSessions,\n```\n\nThe empty-state messaging is extended to handle the three-filter combinations, adding a dedicated \"No automation sessions\" message and ensuring \"No sessions match your filters\" appears only when all three toggles are off:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.tsx`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.tsx)\n```diff\n@@ -661,17 +676,21 @@\n   const emptyStateMessage =\n-    !showRegularSessions && !showExecSessions\n+    !showRegularSessions && !showExecSessions && !showAutomationSessions\n       ? 'No sessions match your filters'\n       : effectiveProjectFilterKeys.size > 0 || ...\n-        : showRegularSessions && !showExecSessions\n+        : showRegularSessions && !showExecSessions && !showAutomationSessions\n           ? 'No regular sessions'\n-          : !showRegularSessions && showExecSessions\n+          : !showRegularSessions && showExecSessions && !showAutomationSessions\n             ? 'No exec sessions'\n-            : 'No sessions';\n+            : !showRegularSessions &&\n+                !showExecSessions &&\n+                showAutomationSessions\n+              ? 'No automation sessions'\n+              : 'No sessions';\n```\n\nFinally, the new props are forwarded down to `SessionListV2FilterMenu`:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2.tsx`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2.tsx)\n```diff\n@@ -1237,17 +1256,20 @@\n+      isAutomationFilterDisabled={Boolean(isAutomationFilterDisabled)}\n       isExecFilterDisabled={Boolean(isExecFilterDisabled)}\n+      onShowAutomationSessionsToggle={updateShowAutomationSessions}\n       onShowExecSessionsToggle={updateShowExecSessions}\n+      showAutomationSessions={showAutomationSessions}\n       showExecSessions={showExecSessions}\n```\n\n**Config** *Low risk*: Loosening `sidebarSettings` to `Partial` plus the defaults-spread merge makes the component robust against forward/backward-incompatible persisted settings, so stored user preferences without the new field upgrade cleanly to defaults.\n\n## Section 5: Filter Menu UI\n\n**Files**: `packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.tsx`, `packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.stories.tsx`, `packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.test.tsx`\n\nThe filter menu component receives three new props (`isAutomationFilterDisabled`, `onShowAutomationSessionsToggle`, `showAutomationSessions`) and renders a new \"Automations\" menu option:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.tsx`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.tsx)\n```diff\n@@ -121,6 +121,7 @@\n   groupBy: SessionSidebarGroupByOption;\n+  isAutomationFilterDisabled: boolean;\n   isExecFilterDisabled: boolean;\n@@ -133,11 +134,13 @@\n+  onShowAutomationSessionsToggle: () => void;\n   onShowExecSessionsToggle: () => void;\n@@ -349,6 +360,13 @@\n+          {renderMenuOption({\n+            key: 'automations',\n+            label: 'Automations',\n+            selected: showAutomationSessions,\n+            onSelect: onShowAutomationSessionsToggle,\n+            disabled: isAutomationFilterDisabled,\n+          })}\n```\n\nThe summary label logic is refactored from a rigid two-filter conditional into a list-based approach. Selected labels are collected into an array, and the displayed summary adapts: `'All'` when all three are on, `'None'` when all off, the single label when one is on, or `'N selected'` for the in-between case:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.tsx`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/SessionListV2FilterMenu.tsx)\n```diff\n@@ -207,14 +213,19 @@\n+  const selectedTypeLabels = [\n+    ...(showRegularSessions ? ['Sessions'] : []),\n+    ...(showExecSessions ? ['Exec'] : []),\n+    ...(showAutomationSessions ? ['Automations'] : []),\n+  ];\n   const selectedTypeLabel =\n-    showRegularSessions && showExecSessions\n+    selectedTypeLabels.length === 3\n       ? 'All'\n-      : showRegularSessions\n-        ? 'Sessions'\n-        : showExecSessions\n-          ? 'Exec'\n-          : 'None';\n+      : selectedTypeLabels.length === 0\n+        ? 'None'\n+        : selectedTypeLabels.length === 1\n+          ? selectedTypeLabels[0]\n+          : `${selectedTypeLabels.length} selected`;\n```\n\nThe story and test files are updated to supply the three new props (`isAutomationFilterDisabled: false`, `onShowAutomationSessionsToggle`, `showAutomationSessions: true`) so the menu renders with the new control.\n\n**UI** *Low risk*: The label summarization change alters the displayed filter summary text (e.g., now shows \"2 selected\" where before only two filters existed). Purely cosmetic, but worth a visual check.\n\n## Section 6: Defaults & Test Fixtures\n\n**Files**: `packages/component-library/src/layout/SessionManager/constants.ts`, `packages/component-library/src/layout/SessionManager/SessionManager.test.tsx`, `packages/component-library/src/layout/SessionManager/SessionListV2.test.tsx`\n\nThe default sidebar settings now include `showAutomationSessions: true`, ensuring automations are visible out of the box for users with no stored preference:\n\n#### [`packages/component-library/src/layout/SessionManager/constants.ts`](https://github.com/Factory-AI/factory-mono/blob/rcefalu/app-804-auto-filter/packages/component-library/src/layout/SessionManager/constants.ts)\n```diff\n@@ -17,6 +17,7 @@\n   showRegularSessions: true,\n   showExecSessions: false,\n+  showAutomationSessions: true,\n   projectFilterKeys: [],\n```\n\nThe remaining test changes (`SessionManager.test.tsx`, `SessionListV2.test.tsx`) add `showAutomationSessions: true` to settings fixtures to satisfy the now-required field introduced in Section 1.\n\n**Tests** *Low risk*: Fixture updates are mechanical and keep the suite compiling against the expanded `SessionSidebarSettings` shape.\n\n## How It Fits Together\n\nThe story begins in the data layer (Section 2): when `buildSessionsList` assembles the flat session list, `annotateAutomationSessions` inspects each session's structured tags via `hasAutomationTag` and walks the `callingSessionId` chain so child sessions inherit their parent's automation status, stamping the new `isAutomation` flag from Section 1 onto every display object. That flag then flows into the visibility engine: `getSessionListV2VisibilityState` (Section 3) checks `isAutomation` before the regular/exec branches, routing those sessions exclusively through the `showAutomationSessions` toggle and exposing `isAutomationFilterDisabled` for the UI.\n\n`SessionListV2` (Section 4) is the conductor: it merges incoming `Partial` settings over the defaults from Section 6, holds the live `showAutomationSessions` state, persists toggles, feeds the flag into the visibility hook, and adapts its empty-state messaging. It then hands the state and the `updateShowAutomationSessions` handler to `SessionListV2FilterMenu` (Section 5), where the user finally sees and clicks the \"Automations\" option and reads the summarized filter label. Toggling it persists the preference and re-runs the visibility computation, closing the loop from automation tag \u2192 derived flag \u2192 filter toggle \u2192 rendered sidebar.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Guard against null sidebar settings\n\n`SessionSidebarSettings` is persisted via `atomWithStorage` (localStorage JSON), so a corrupted value like `\"null\"` can deserialize to `null` at runtime. In that case, `...sidebarSettings` throws (cannot spread `null`), crashing the sidebar. Guard the spread so we safely fall back to defaults.\n\n```suggestion\n  const initialSidebarSettings: SessionSidebarSettings = {\n    ...DEFAULT_SESSION_SIDEBAR_SETTINGS,\n    ...(sidebarSettings ?? {}),\n  };\n```",
+          "diff_hunk": "@@ -317,8 +317,10 @@ export function SessionListV2({\n   );\n   const [isPinnedListDragOver, setIsPinnedListDragOver] = useState(false);\n   const [isUnpinTooltipVisible, setIsUnpinTooltipVisible] = useState(false);\n-  const initialSidebarSettings =\n-    sidebarSettings ?? DEFAULT_SESSION_SIDEBAR_SETTINGS;\n+  const initialSidebarSettings: SessionSidebarSettings = {",
+          "line": 320,
+          "path": "packages/component-library/src/layout/SessionManager/SessionListV2.tsx",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "6cdcf4ff45ee8a709e756699cce2142c2aa97c24",
+    "final_sha": "8b5538da419484dabbaa950fa7caed2372180d5d",
+    "head_branch": "rcefalu/app-804-auto-filter",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/APP-804"
+    ],
+    "merged_at": "2026-06-23T08:02:16Z",
+    "pr_number": 15136,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15136",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "npm run test --workspace=@factory/frontend -- buildSessionsList.test.ts && npm run test --workspace=@factory/component-library -- SessionManager.test.tsx SessionListV2.test.tsx SessionListV2.utils.test.ts SessionListV2FilterMenu.test.tsx && npm run lint --workspace=@factory/frontend && npm run lint --workspace=@factory/component-library && npm run typecheck --workspace=@factory/frontend && npm run typecheck --workspace=@factory/component-library"
+}

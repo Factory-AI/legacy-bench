@@ -1,0 +1,963 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-9f8e7348f1a203202915a9d7.json",
+  "changed_files": [
+    "apps/web/e2e-compat/new-web-old-daemon.spec.ts",
+    "apps/web/e2e/chat-session.spec.ts",
+    "apps/web/e2e/critical.spec.ts",
+    "apps/web/e2e/diff-viewer.spec.ts",
+    "apps/web/e2e/model-data-retention-opt-in.spec.ts",
+    "apps/web/e2e/test-utils/mockDesktopApp.ts",
+    "apps/web/e2e/thinking-traces.spec.ts",
+    "apps/web/e2e/tool-permissions.spec.ts",
+    "packages/frontend/src/features/automations-v2/hooks/useAutomationAvailableModels.ts",
+    "packages/frontend/src/features/automations-v2/hooks/useAutomationSessionV2.ts",
+    "packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.tsx",
+    "packages/frontend/src/features/automations-v2/queries/automationsV2.queries.test.tsx",
+    "packages/frontend/src/features/automations-v2/queries/automationsV2.queries.ts",
+    "packages/frontend/src/features/automations/hooks/useAutomationSession.ts",
+    "packages/frontend/src/features/automations/pages/Automations.page.test.tsx",
+    "packages/frontend/src/features/automations/pages/Automations.page.tsx",
+    "packages/frontend/src/features/automations/queries/automations.queries.test.tsx",
+    "packages/frontend/src/features/automations/queries/automations.queries.ts",
+    "packages/frontend/src/features/sessions/modules/NewSession.module.test.tsx",
+    "packages/frontend/src/features/sessions/modules/NewSession.module.tsx",
+    "packages/frontend/src/features/sessions/modules/SessionManager.module.test.tsx",
+    "packages/frontend/src/features/sessions/modules/SessionManager.module.tsx",
+    "packages/frontend/src/features/sessions/providers/DroidConnection.provider.test.tsx",
+    "packages/frontend/src/features/sessions/providers/DroidConnection.provider.tsx",
+    "packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.test.ts",
+    "packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.ts",
+    "packages/frontend/src/features/settings/hooks/useSessionDefaults.ts",
+    "packages/frontend/src/features/settings/mutations/customModels.mutations.ts",
+    "packages/frontend/src/features/settings/pages/MissionDefaultsSettings.page.test.tsx",
+    "packages/frontend/src/features/settings/pages/SessionDefaultsSettings.page.test.tsx",
+    "packages/frontend/src/features/settings/queries/useQueryCustomModels.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15025,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-9f8e7348f1a203202915a9d7",
+    "validator_command": "npm run test --workspace=@factory/frontend -- automations.queries.test.tsx automationsV2.queries.test.tsx Automations.page.test.tsx NewSession.module.test.tsx SessionManager.module.test.tsx DroidConnection.provider.test.tsx resolveInitialMachineSelection.test.ts MissionDefaultsSettings.page.test.tsx SessionDefaultsSettings.page.test.tsx && npm run typecheck --workspace=@factory/frontend"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "fail",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82405096292",
+          "name": "desktop-e2e-status",
+          "state": "FAILURE",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842657182/job/82404941427",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842657226/job/82404921036",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842657182/job/82404921369",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179682/job/82404433994",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179697/job/82404293095",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179703/job/82404108253",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179543/job/82404085090",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179549/job/82403769562",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179549/job/82403769333",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179686/job/82403743385",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179682/job/82403741254",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179682/job/82403741246",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179686/job/82403743739",
+          "name": "test-cli-shard",
+          "state": "SKIPPED",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737357",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737665",
+          "name": "e2e-tests-mission",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737619",
+          "name": "e2e-tests-exec",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737615",
+          "name": "e2e-tests",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737749",
+          "name": "e2e-tests-exec-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737813",
+          "name": "e2e-tests-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737530",
+          "name": "git-ai-install-e2e",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737434",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403737658",
+          "name": "e2e-tests-acp",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179642/job/82403679483",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676207",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676196",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676212",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "fail",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676199",
+          "name": "desktop-e2e (6)",
+          "state": "FAILURE",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676211",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676200",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676195",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403676201",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179642/job/82403680035",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179652/job/82403666096",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179652/job/82403666432",
+          "name": "test-auto-update",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179697/job/82403665948",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179652/job/82403666559",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179672/job/82403662095",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179672/job/82403662400",
+          "name": "smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179717/job/82403647225",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179717/job/82403647327",
+          "name": "backend-slack-e2e",
+          "state": "SKIPPED",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179703/job/82403625837",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179662/job/82403615245",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179662/job/82403615597",
+          "name": "signal-build",
+          "state": "SKIPPED",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179543/job/82403467592",
+          "name": "qa-web",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179543/job/82403468289",
+          "name": "qa-cli",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179543/job/82403468345",
+          "name": "qa-backend",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179663/job/82403460032",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179663/job/82403457977",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179682/job/82403439848",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179697/job/82403439719",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179717/job/82403439733",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179668/job/82403439588",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179672/job/82403439643",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179545/job/82403439177",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179553/job/82403439214",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179686/job/82403439703",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179662/job/82403439514",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179663/job/82403455259",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179642/job/82403439296",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179678/job/82403439675",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179550/job/82403439000",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179703/job/82403439441",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403439633",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179569/job/82403439197",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179579/job/82403439008",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179528/job/82403439045",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179567/job/82403439053",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179652/job/82403439267",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179642/job/82403450771",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179570/job/82403439141",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179544/job/82403439018",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179533/job/82403439058",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179597/job/82403439091",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179586/job/82403439081",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179549/job/82403439015",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179563/job/82403438972",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179582/job/82403439104",
+          "name": "visual",
+          "state": "SUCCESS",
+          "workflow": "Storybook Visual"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179543/job/82403439051",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179541/job/82403438982",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179587/job/82403439146",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179589/job/82403439021",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179548/job/82403439063",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179559/job/82403438909",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179663/job/82403440372",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179663/job/82403440412",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179663/job/82403440094",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179673/job/82403440246",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842179528/job/82403439645",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27842176403/job/82403431031",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/DqjmLuwT3cvVqErpsg2XBm2WRG53",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/4X3qAQbNbCTy9Gsvq9MMfxxnApwV",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/6vXgLUYzFBH5mZSruGJeXLRVYdPb",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/0fb2165e-4c41-4f92-be32-1c95dbbbd50d/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/0fb2165e-4c41-4f92-be32-1c95dbbbd50d",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/APP-607"
+      ],
+      "pr_description": "## Description\n\nRemoves every remaining path where **Local** can surface (or crash) in the web app. Local connects only over the desktop app's IPC bridge, so the browser can never reach a local daemon. This consolidates the abandoned PR #14187 (`make Local machine desktop-only, remove web code path`) plus a broader audit of `getDaemonConnection(LOCAL_MACHINE_ID)` call sites that were still reachable on web.\n\n- **Provider**: `DroidConnectionProvider` no longer initializes a local connection on web (`if (!isDesktopApp()) return;`) before `connectMachine(LOCAL_MACHINE_ID, ...)`.\n- **Session UI**: `NewSession` / `SessionManager` modules and `resolveInitialMachineSelection` keep Local out of the machine selector on web.\n- **Automations (v1 + v2)**: daemon list/visual/history queries are disabled on web; multi-source visual/history hooks force the `backend` source instead of throwing on a missing local machine; local automation execution, fork, and available-models lookups are gated to desktop; daemon mutation factories return a desktop-only error on web.\n- **Settings**: session-defaults and custom-models (BYOK) daemon reads/writes are gated behind `isDesktopApp()`.\n\nThe root cause of the \"bricked\" cases: `getDaemonConnection(LOCAL_MACHINE_ID)` *throws* `MachineNotFoundError` when no local connection exists, so any ungated web-side call site crashed.\n\n## Related Issue\n\nCloses APP-607\n\n## Potential Risk & Impact\n\nLow. All changes are guarded by `isDesktopApp()`, so desktop behavior is unchanged; only web stops attempting local-daemon work it could never complete. No protocol, API, or persisted-data changes.\n\n## How Has This Been Tested?\n\n- Unit tests pass for the affected sessions, automations, and settings suites (503 + 17 tests). Desktop-only daemon paths are exercised by mocking `isDesktopApp` to `true`.\n- E2E specs that depend on the local daemon now present as the desktop app (`mockDesktopApp`).\n- Remaining test-file collection failures in this local environment are pre-existing missing-dependency (`@radix-ui`) errors, unrelated to these changes.\n\n## UI/UX Evidence\n\nNo new UI; this removes a broken/crashing Local option from web. Adding `no-ui-change` is appropriate.\n\n## Backwards Compatibility\n\nN/A - purely internal client gating; no API, protocol, or persisted-data changes.\n\n## E2E Coverage\n\nUpdated `apps/web` Local-daemon e2e specs to present as the desktop app; web no longer exposes the local path.\n\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Restrict the Local Machine Target to the Desktop App\n\nComparing ricky/app-607-no-web-local \u2192 dev\n\n## Overview\n\nThis change removes the web browser's ability to connect to a local daemon, making the \"Local\" machine a desktop-only target across the entire frontend. Previously the web app could reach a local daemon over a WebSocket (e.g. a running `droid daemon` or the desktop app's bundled daemon), but that path proved unreliable, particularly in enterprise environments where firewall and security policies blocked the localhost socket. The new approach standardizes on the Electron IPC bridge, which only exists in the desktop app, and gates every downstream Local code path on `isDesktopApp()`. The affected surfaces include the machine selector and resolver in NewSession, the sidebar in SessionManager, the daemon connection bootstrap, automation queries/mutations (both v1 and v2), and several settings hooks (custom models, session defaults). The e2e test suite, which exercises a real local daemon, now shims `window.electronAPI` so the browser presents itself as the desktop app, and unit tests are updated to reflect the new desktop-only invariant.\n\n```mermaid\ngraph TD\n    subgraph Gate[\"isDesktopApp() Gate\"]\n        G{Is Desktop App?}\n    end\n    subgraph SessionUI[\"Session UI\"]\n        NS[NewSession Machine Selector]\n        RES[resolveInitialMachineSelection]\n        SM[SessionManager Sidebar]\n    end\n    subgraph Connection[\"Connection Layer\"]\n        DCP[DroidConnection Provider]\n        LD[(Local Daemon via IPC)]\n    end\n    subgraph Automations[\"Automations & Settings\"]\n        AQ[Automation Queries]\n        AM[Automation Mutations]\n        ST[Custom Models / Session Defaults]\n    end\n    NS --> G\n    RES --> G\n    SM --> G\n    DCP --> G\n    AQ --> G\n    AM --> G\n    ST --> G\n    G -->|Desktop: Local enabled| LD\n    G -->|Web: Local hidden / backend fallback| BE[(Backend APIs)]\n```\n\n## Contents\n- **Section 1: Connection Bootstrap** - Skip opening the local daemon connection on web\n- **Section 2: Machine Selection & Resolver** - Gate Local row, free-tier pin, and fallback ladder on desktop\n- **Section 3: Session Sidebar Visibility** - Show the Local machine section only on desktop\n- **Section 4: Automation Queries** - Force backend source and disable local lists on web\n- **Section 5: Automation Mutations & Sessions** - Reject local automation runs/mutations on web\n- **Section 6: Settings Hooks** - Disable custom-model and session-default daemon calls on web\n- **Section 7: E2E Desktop Shim** - New `mockDesktopApp` helper for browser tests\n- **Section 8: Unit Test Updates** - Reflect the desktop-only invariant\n- **How It Fits Together** - System integration overview\n\n---\n\n## Section 1: Connection Bootstrap\n\n**Files**: `packages/frontend/src/features/sessions/providers/DroidConnection.provider.tsx`, `packages/frontend/src/features/sessions/providers/DroidConnection.provider.test.tsx`\n\nThe root of the behavioral change lives in the connection provider. Before initializing the local machine connection, the provider now bails out early when not running in the desktop app. This means the browser never opens a local daemon connection, while still wiring up the access-token getter that other machine types depend on.\n\n#### [`packages/frontend/src/features/sessions/providers/DroidConnection.provider.tsx`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/sessions/providers/DroidConnection.provider.tsx)\n```diff\n@@ -14,6 +14,7 @@\n \n import { useAuth } from '../../../auth/hooks/useAuth';\n import { MultiSessionStateManager } from '../../../services/session/state/MultiSessionStateManager';\n+import { isDesktopApp } from '../../../services/session/utils/connectionUtils';\n@@ -315,6 +316,15 @@\n           return response.grant.value;\n         });\n \n+        // Local is a desktop-only target: the desktop app reaches its bundled\n+        // daemon over IPC. The old web-to-local-daemon WebSocket path was\n+        // dropped for being unreliable (notably enterprise firewall/security\n+        // restrictions), so skip initializing the local connection on web\n+        // entirely.\n+        if (!isDesktopApp()) {\n+          return;  // <-- web never opens a local connection\n+        }\n+\n         // Initialize local machine connection\n         await manager.connectMachine(LOCAL_MACHINE_ID, {\n           type: MachineType.Local,\n```\n\nA new test asserts the web path: with no `window.electronAPI`, `connectMachine` is never called but `setAccessTokenGetter` still runs.\n\n#### [`packages/frontend/src/features/sessions/providers/DroidConnection.provider.test.tsx`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/sessions/providers/DroidConnection.provider.test.tsx)\n```diff\n@@ -155,6 +155,27 @@\n+    // Default to web (no Electron bridge); desktop tests set electronAPI.\n+    delete (window as { electronAPI?: unknown }).electronAPI;\n+  });\n+\n+  it('does not connect the local machine on web, but still wires the token getter', async () => {\n+    renderWithProviders(\n+      <DroidConnectionProvider isOnboarded><div>child</div></DroidConnectionProvider>\n+    );\n+    await waitFor(() => {\n+      expect(mockManager.setAccessTokenGetter).toHaveBeenCalledWith(mockGetAccessToken);\n+    });\n+    expect(mockManager.connectMachine).not.toHaveBeenCalled();\n   });\n```\n\n**Network** *Medium risk*: Web clients no longer open a localhost WebSocket to the local daemon. This is the intended fix for enterprise firewall failures, but it removes a previously supported capability for non-enterprise web users running `droid daemon`.\n\n---\n\n## Section 2: Machine Selection & Resolver\n\n**Files**: `packages/frontend/src/features/sessions/modules/NewSession.module.tsx`, `packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.ts`\n\nThe NewSession module previously treated `isLocalDaemonReachable` (a live connection state) as the source of truth for offering the Local option. Now reachability is additionally gated on `isDesktop`, and the machine selector only surfaces the Local row on desktop.\n\n#### [`packages/frontend/src/features/sessions/modules/NewSession.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/sessions/modules/NewSession.module.tsx)\n```diff\n@@ -654,22 +654,30 @@\n   const daemonConnectionState = useLocalDaemonConnectionState();\n+  // Local is a desktop-only target ... so we dropped [the WebSocket path] and\n+  // standardized on IPC. Gating on `isDesktop` keeps every downstream Local\n+  // code path (selector row, resolver, free-tier pin) off in browsers.\n   const isLocalDaemonReachable =\n-    daemonConnectionState === ConnectionState.Connected;\n+    isDesktop && daemonConnectionState === ConnectionState.Connected;\n```\n\nThe \"still settling\" status is now always considered known on web (there is no daemon to wait for), and the machine-items builder shows Local purely on `isDesktop`:\n\n```diff\n@@ -1973,14 +1985,13 @@\n-    if (isLocalDaemonReachable || isDesktop) {\n+    // Local is a desktop-only target ... so only surface Local on desktop\n+    // (where it's basically always reachable, including the Connecting spinner\n+    // while it boots); on web it's never an option.\n+    if (isDesktop) {\n       const isLocalSelected = selectedMachineType === MachineType.Local;\n```\n\nFree-tier users were previously pinned to Local unconditionally; now they are pinned only on desktop and otherwise fall through to the normal selector state:\n\n```diff\n@@ -740,10 +748,14 @@\n-  const selectedMachineType = subscriptionChatAccess.isFreeTier\n-    ? MachineType.Local\n-    : selectedMachineTypeState;\n+  const selectedMachineType =\n+    subscriptionChatAccess.isFreeTier && isDesktop\n+      ? MachineType.Local\n+      : selectedMachineTypeState;\n```\n\nThe pure resolver function applies the same logic so every Local-returning branch is gated:\n\n#### [`packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.ts)\n```diff\n@@ -41,10 +41,17 @@\n+  const isDesktop = isDesktopApp();\n+\n+  // Free tier users are pinned to Local on desktop ... On web they fall\n+  // through to the normal ladder.\n+  if (isFreeTier && isDesktop) {\n     return { type: MachineType.Local, isFallback: false };\n   }\n@@ -54,7 +61,7 @@\n   const localPotentiallyAvailable =\n-    isLocalDaemonReachable || !isLocalDaemonStatusKnown;\n+    isDesktop && (isLocalDaemonReachable || !isLocalDaemonStatusKnown);\n@@ -80,7 +87,7 @@\n-  if (isDesktopApp()) {\n+  if (isDesktop) {\n     return { type: MachineType.Local, isFallback: true };\n   }\n```\n\n**Breaking Change** *Medium risk*: Free-tier web users are no longer forced onto Local; their selection now resolves through the Computer ladder. Persisted Local preferences on web are silently demoted to a Computer fallback.\n\n---\n\n## Section 3: Session Sidebar Visibility\n\n**Files**: `packages/frontend/src/features/sessions/modules/SessionManager.module.tsx`\n\nThe sidebar previously showed the Local machine section whenever the daemon reported Connected. It now relies solely on `isDesktopApp()`, and the unused `useLocalDaemonConnectionState`/`ConnectionState` imports are removed.\n\n#### [`packages/frontend/src/features/sessions/modules/SessionManager.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/sessions/modules/SessionManager.module.tsx)\n```diff\n@@ -3,11 +3,7 @@\n-import {\n-  ConnectionState,\n-  LOCAL_MACHINE_ID,\n-  MachineType,\n-} from '@factory/common/daemon';\n+import { LOCAL_MACHINE_ID, MachineType } from '@factory/common/daemon';\n@@ -441,14 +436,14 @@\n-  const localDaemonConnectionState = useLocalDaemonConnectionState();\n-  const showLocalMachine =\n-    isDesktopApp() || localDaemonConnectionState === ConnectionState.Connected;\n+  // Local is a desktop-only target ... so only surface the \"Local\" machine\n+  // section on desktop; on web it's never reachable, so historical\n+  // local-machine sessions from the backend would be unopenable.\n+  const showLocalMachine = isDesktopApp();\n```\n\n**UI** *Low risk*: Historical local-machine sessions are now hidden in the web sidebar, which is intentional since they cannot be opened from a browser.\n\n---\n\n## Section 4: Automation Queries\n\n**Files**: `packages/frontend/src/features/automations/queries/automations.queries.ts`, `packages/frontend/src/features/automations-v2/queries/automationsV2.queries.ts`, `packages/frontend/src/features/automations/pages/Automations.page.tsx`, `packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.tsx`\n\nBoth the v1 and v2 automation query modules receive parallel treatment. The local automation list query is disabled on web, and the daemon-backed history/visual queries compute an `effectiveSource` that forces `'backend'` when not on desktop, avoiding throws on a missing local machine. The query key also uses `effectiveSource` so caches stay correct.\n\n#### [`packages/frontend/src/features/automations/queries/automations.queries.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/automations/queries/automations.queries.ts)\n```diff\n@@ -121,7 +122,10 @@\n       return client.listAutomations();\n     },\n-    enabled,\n+    // Local automations are read from the local daemon, which only exists in\n+    // the desktop app ... web relies on the backend automation lists.\n+    enabled: enabled && isDesktopApp(),\n@@ -145,6 +149,10 @@\n+  // ... force the backend source rather than throwing on a missing local machine.\n+  const effectiveSource = isDesktopApp() ? source : 'backend';\n@@ -152,11 +160,11 @@\n-      source,\n+      effectiveSource,\n       limit,\n     ],\n     queryFn: async () => {\n-      if (source === 'backend') {\n+      if (effectiveSource === 'backend') {\n```\n\nThe same `effectiveSource` pattern is applied to `useQueryAutomationVisual` and `useQueryAutomationRunVisual`, with identical changes mirrored in the v2 module (`useQueryAutomationsV2`, `useQueryAutomationHistoryV2`, `useQueryAutomationVisualV2`, `useQueryAutomationRunVisualV2`).\n\nOn the automations pages, the daemon-backed visual fetch and default-settings query are disabled on web, and the fork handler short-circuits:\n\n#### [`packages/frontend/src/features/automations/pages/Automations.page.tsx`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/automations/pages/Automations.page.tsx)\n```diff\n@@ -241,7 +241,9 @@\n-    enabled: automationIds.length > 0,\n+    enabled: automationIds.length > 0 && isDesktopApp(),\n@@ -732,6 +736,7 @@\n       return client.getDefaultSettings();\n     },\n+    enabled: isDesktopApp(),\n@@ -968,6 +973,9 @@\n   const handleFork = async (automationId: string) => {\n+    // Forking writes the automation to the local daemon's filesystem ...\n+    if (!isDesktopApp()) return;\n```\n\n**Performance** *Low risk*: Web clients skip several daemon queries that would have failed, reducing wasted requests and error noise. The v2 fork handler in `AutomationsV2.page.tsx` adds the same `if (!isDesktop) return;` guard.\n\n---\n\n## Section 5: Automation Mutations & Sessions\n\n**Files**: `packages/frontend/src/features/automations/queries/automations.queries.ts`, `packages/frontend/src/features/automations-v2/queries/automationsV2.queries.ts`, `packages/frontend/src/features/automations/hooks/useAutomationSession.ts`, `packages/frontend/src/features/automations-v2/hooks/useAutomationSessionV2.ts`, `packages/frontend/src/features/automations-v2/hooks/useAutomationAvailableModels.ts`\n\nThe shared `useDaemonMutation` factory in both query modules now returns a structured failure instead of dispatching an RPC to a non-existent local daemon:\n\n#### [`packages/frontend/src/features/automations/queries/automations.queries.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/automations/queries/automations.queries.ts)\n```diff\n@@ -328,6 +344,15 @@\n   return async (...args: Args) => {\n+    // Local automation mutations run against the local daemon, which only\n+    // exists in the desktop app ...\n+    if (!isDesktopApp()) {\n+      return {\n+        success: false,\n+        error: 'Local automations are only available in the desktop app',\n+      };\n+    }\n     const client = droidConnectionManager.getDaemonConnection(LOCAL_MACHINE_ID);\n```\n\nThe automation session run hooks (v1 and v2) surface a user-facing error early if invoked on web:\n\n#### [`packages/frontend/src/features/automations/hooks/useAutomationSession.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/automations/hooks/useAutomationSession.ts)\n```diff\n@@ -64,6 +65,15 @@\n+    // Local automations run on the local daemon, which only exists in the\n+    // desktop app. On web there is no local machine to run them on.\n+    if (!isDesktopApp()) {\n+      showError(\n+        new Error('Local automations can only be run from the desktop app')\n+      );\n+      return;\n+    }\n```\n\nThe available-models hook for v2 now also requires desktop in addition to a connected daemon, so the web picker shows only built-in Factory models rather than BYOK models from the local daemon:\n\n#### [`packages/frontend/src/features/automations-v2/hooks/useAutomationAvailableModels.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/automations-v2/hooks/useAutomationAvailableModels.ts)\n```diff\n@@ -47,8 +48,12 @@\n+  const localDaemonConnectionState = useLocalDaemonConnectionState();\n+  // Custom BYOK models come from the local daemon ... On web there is no local\n+  // connection, so this stays off and the picker shows only built-in models.\n   const isDaemonConnected =\n-    useLocalDaemonConnectionState() === ConnectionState.Connected;\n+    isDesktopApp() && localDaemonConnectionState === ConnectionState.Connected;\n```\n\n**Breaking Change** *Low risk*: Local automation mutations now resolve with `{ success: false, error }` rather than performing an RPC on web. Callers should already handle the failure shape.\n\n---\n\n## Section 6: Settings Hooks\n\n**Files**: `packages/frontend/src/features/settings/hooks/useSessionDefaults.ts`, `packages/frontend/src/features/settings/mutations/customModels.mutations.ts`, `packages/frontend/src/features/settings/queries/useQueryCustomModels.ts`\n\nThe desktop-only settings surfaces (custom models / BYOK, session defaults) now disable their daemon queries on web and throw a clear error from their mutations.\n\n#### [`packages/frontend/src/features/settings/hooks/useSessionDefaults.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/settings/hooks/useSessionDefaults.ts)\n```diff\n@@ -22,12 +23,21 @@\n       return client.getDefaultSettings();\n     },\n+    // Session defaults live in the local daemon's settings ...\n+    enabled: isDesktopApp(),\n   });\n   const mutation = useMutation({\n     mutationFn: async (...): Promise<DaemonUpdateSessionDefaultsResult> => {\n+      if (!isDesktopApp()) {\n+        throw new Error('Session defaults are only available in the desktop app');\n+      }\n```\n\nThe custom-models query gets an `enabled: isDesktopApp()` guard, and both the upsert and delete mutations throw `'Custom models are only available in the desktop app'` on web.\n\n#### [`packages/frontend/src/features/settings/mutations/customModels.mutations.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/settings/mutations/customModels.mutations.ts)\n```diff\n@@ -28,6 +29,9 @@\n     mutationFn: async (params: DaemonUpsertCustomModelRequestParams) => {\n+      if (!isDesktopApp()) {\n+        throw new Error('Custom models are only available in the desktop app');\n+      }\n```\n\n**Config** *Low risk*: These pages were already desktop-only; the guards prevent errant queries against a missing local machine on web.\n\n---\n\n## Section 7: E2E Desktop Shim\n\n**Files**: `apps/web/e2e/test-utils/mockDesktopApp.ts` (new), `apps/web/e2e-compat/new-web-old-daemon.spec.ts`, `apps/web/e2e/chat-session.spec.ts`, `apps/web/e2e/critical.spec.ts`, `apps/web/e2e/diff-viewer.spec.ts`, `apps/web/e2e/model-data-retention-opt-in.spec.ts`, `apps/web/e2e/thinking-traces.spec.ts`, `apps/web/e2e/tool-permissions.spec.ts`\n\nBecause web e2e tests drive a real local daemon but the browser no longer initiates a local connection, a new helper shims `window.electronAPI` before the app loads so `isDesktopApp()` returns true. Crucially, it omits `daemon`/`getDaemonPort`/`getDaemonTransportMode` so the daemon client falls back to the WebSocket transport the test harness exposes, standing in for the real IPC bridge.\n\n#### `apps/web/e2e/test-utils/mockDesktopApp.ts` _(new file)_\n```diff\n@@ -0,0 +1,28 @@\n+import { type Page } from '@playwright/test';\n+\n+/**\n+ * Shim `window.electronAPI` so `isDesktopApp()` returns true before the app\n+ * loads ... Only the identity of `window.electronAPI` matters for\n+ * `isDesktopApp()`. Playwright/Chromium has no Electron host, so we\n+ * deliberately omit `daemon` / `getDaemonPort` / `getDaemonTransportMode`:\n+ * the daemon client then falls back to the WebSocket transport that the test\n+ * harness exposes ...\n+ */\n+export async function mockDesktopApp(page: Page): Promise<void> {\n+  await page.addInitScript(() => {\n+    (\n+      window as unknown as { electronAPI: Record<string, unknown> }\n+    ).electronAPI = {\n+      getLocalComputerId: async () => null,\n+    };\n+  });\n+}\n```\n\nEach affected spec imports the helper and calls `await mockDesktopApp(page)` during setup. The `thinking-traces.spec.ts` `beforeEach` is converted to async to accommodate it:\n\n#### [`apps/web/e2e/thinking-traces.spec.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/apps/web/e2e/thinking-traces.spec.ts)\n```diff\n@@ -28,7 +29,7 @@\n-  test.beforeEach(() => {\n+  test.beforeEach(async ({ page }) => {\n@@ -42,6 +43,10 @@\n+    // Local is a desktop-only target; present as the desktop app ...\n+    await mockDesktopApp(page);\n```\n\n**Filesystem** *Low risk*: Tests continue writing to `/tmp` workspace directories; the shim only affects in-page `window` state via `addInitScript`.\n\n---\n\n## Section 8: Unit Test Updates\n\n**Files**: `packages/frontend/src/features/sessions/modules/NewSession.module.test.tsx`, `packages/frontend/src/features/sessions/modules/SessionManager.module.test.tsx`, `packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.test.ts`, `packages/frontend/src/features/automations/queries/automations.queries.test.tsx`, `packages/frontend/src/features/automations-v2/queries/automationsV2.queries.test.tsx`, `packages/frontend/src/features/settings/pages/MissionDefaultsSettings.page.test.tsx`, `packages/frontend/src/features/settings/pages/SessionDefaultsSettings.page.test.tsx`\n\nThe unit tests are realigned to the desktop-only invariant. In `NewSession.module.test.tsx`, the default test environment flips to desktop, and web-specific cases opt out explicitly. A test that previously expected Local to render on web is inverted:\n\n#### [`packages/frontend/src/features/sessions/modules/NewSession.module.test.tsx`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/sessions/modules/NewSession.module.test.tsx)\n```diff\n@@ -627,7 +627,10 @@\n-    mockDesktopAppState.isDesktopApp = false;\n+    // Local is a desktop-only target, so the default environment is desktop ...\n+    mockDesktopAppState.isDesktopApp = true;\n@@ -1011,...\n-    it('renders the Local machine option on web when the local daemon is reachable', () => {\n+    it('does not render the Local machine option on web even when a local daemon is reachable', () => {\n+      mockDesktopAppState.isDesktopApp = false;\n       renderWithProviders(<NewSessionModule />);\n-      expect(screen.getByRole('button', { name: 'Local' })).toBeInTheDocument();\n+      expect(\n+        screen.queryByRole('button', { name: 'Local' })\n+      ).not.toBeInTheDocument();\n```\n\nThe resolver tests add coverage for web free-tier falling through to the Computer ladder and for Local never being selected on web even when reachable:\n\n#### [`packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.test.ts`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/sessions/services/resolveInitialMachineSelection.test.ts)\n```diff\n@@ -42,6 +43,23 @@\n+    it('falls through to the Computer ladder on web (Local is desktop-only)', () => {\n+      mockIsDesktopApp.mockReturnValue(false);\n+      ...\n+      ).toEqual({ type: MachineType.Computer, computerId: 'a', isFallback: true });\n+    });\n```\n\n`SessionManager.module.test.tsx` defaults `window.electronAPI` to undefined (web) and adds desktop opt-in, renaming tests to \"on desktop\" / \"on web even when reachable\". The query and settings-page tests add `vi.mock` of `connectionUtils` to force `isDesktopApp: () => true`, so the daemon-backed code paths remain under test:\n\n#### [`packages/frontend/src/features/automations/queries/automations.queries.test.tsx`](https://github.com/Factory-AI/factory-mono/blob/ricky/app-607-no-web-local/packages/frontend/src/features/automations/queries/automations.queries.test.tsx)\n```diff\n@@ -30,6 +30,12 @@\n+// The daemon source is desktop-only; present as the desktop app so these\n+// daemon-fallback assertions exercise the local code path.\n+vi.mock('../../../services/session/utils/connectionUtils', () => ({\n+  isDesktopApp: () => true,\n+}));\n```\n\n**Test Coverage** *Low risk*: Tests are updated in lockstep with behavior; new cases lock in the web-disables-Local invariant.\n\n---\n\n## How It Fits Together\n\nThe trigger is application context: whether the frontend runs inside the Electron desktop shell or a plain browser. The **Connection Bootstrap** (Section 1) is the linchpin, since on web it now refuses to open the local daemon connection at all. Everything downstream consistently honors that decision through a single `isDesktopApp()` predicate: the **Machine Selection & Resolver** (Section 2) never offers or auto-selects Local on web and stops pinning free-tier web users to it, while the **Session Sidebar** (Section 3) hides the now-unopenable local sessions. For data flows that historically read or wrote the local daemon, the **Automation Queries** (Section 4) transparently fall back to backend sources via `effectiveSource`, and the **Automation Mutations/Sessions** (Section 5) plus **Settings Hooks** (Section 6) fail fast with clear \"desktop app only\" messaging instead of dispatching doomed RPCs.\n\nThe testing layers close the loop. Because the production code now keys entirely off `isDesktopApp()`, the **E2E Desktop Shim** (Section 7) lets browser-based Playwright tests masquerade as the desktop app, deliberately omitting the IPC daemon hooks so the harness's WebSocket transport stands in for real IPC. Meanwhile the **Unit Test Updates** (Section 8) re-baseline the suite to assume desktop by default and explicitly assert that web can never reach Local. The net effect is a clean architectural narrowing: the Local machine is reachable only over the reliable Electron IPC bridge, eliminating the enterprise-firewall failure mode that motivated dropping the web WebSocket path.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Do not report success for blocked local runs on web\n\n`executeLocalAutomation` now shows an error and returns early on web, but `execute` still increments `WEB_AUTOMATION_RUN_COUNT` and returns `{ success: true }` because no exception is thrown. This can cause callers to treat a blocked run as successful and can skew run vs failure metrics, consider returning an explicit status from `executeLocalAutomation` (or throwing) so `execute` can emit the failure metric and return `{ success: false }` when the desktop-only guard triggers (same pattern exists in `useAutomationSession.ts`).",
+          "diff_hunk": "@@ -64,6 +65,15 @@ export function useAutomationSessionV2(config: AutomationSessionConfig) {\n     automationId: string,\n     extra: unknown[]\n   ) => {\n+    // Local automations run on the local daemon, which only exists in the\n+    // desktop app. On web there is no local machine to run them on.\n+    if (!isDesktopApp()) {\n+      showError(\n+        new Error('Local automations can only be run from the desktop app')\n+      );\n+      return;",
+          "line": 74,
+          "path": "packages/frontend/src/features/automations-v2/hooks/useAutomationSessionV2.ts",
+          "start_line": null
+        },
+        {
+          "author": "dpalmie-factory",
+          "body": "[P1] Wait for backend automations before stale-link redirect\n\nOn web this query is now disabled, so React Query reports it as not loading immediately. V1 `AutomationsPage` still uses only this `isLoading` flag before redirecting an unknown `selectedId` to overview, while owned/shared backend automations load in separate queries. A direct link to a valid backend automation can therefore bounce away before those lists settle; mirror V2's combined loading check or include the backend query loading flags before treating the id as stale.",
+          "diff_hunk": "@@ -121,7 +122,10 @@ export function useQueryAutomations(options?: {\n         droidConnectionManager.getDaemonConnection(LOCAL_MACHINE_ID);\n       return client.listAutomations();\n     },\n-    enabled,\n+    // Local automations are read from the local daemon, which only exists in\n+    // the desktop app. On web there is no local connection to query, so this\n+    // list stays disabled and web relies on the backend automation lists.\n+    enabled: enabled && isDesktopApp(),",
+          "line": 128,
+          "path": "packages/frontend/src/features/automations/queries/automations.queries.ts",
+          "start_line": null
+        },
+        {
+          "author": "dpalmie-factory",
+          "body": "[P2] Do not leave Fork as a silent no-op on web\n\nThe new desktop-only guard returns before any feedback, but the dashboard still receives `onFork={handleFork}` and shows Fork for shared automations whenever that prop exists. On web, clicking Fork now does nothing; either pass `onFork={isDesktop ? handleFork : undefined}` (and mirror in V2, which has the same guard) or show an explicit desktop-only error before returning.",
+          "diff_hunk": "@@ -968,6 +973,9 @@ export function AutomationsPage() {\n   };\n \n   const handleFork = async (automationId: string) => {\n+    // Forking writes the automation to the local daemon's filesystem, which\n+    // only exists in the desktop app. There is no local target on web.\n+    if (!isDesktopApp()) return;",
+          "line": 982,
+          "path": "packages/frontend/src/features/automations/pages/Automations.page.tsx",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "bdfb867d3c43c9774b2b16b9659c5b3a866450aa",
+    "final_sha": "840a3376623c69bdb3bbc1ca10b741b66a015c32",
+    "head_branch": "ricky/app-607-no-web-local",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/APP-607"
+    ],
+    "merged_at": "2026-06-19T18:37:19Z",
+    "pr_number": 15025,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15025",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "npm run test --workspace=@factory/frontend -- automations.queries.test.tsx automationsV2.queries.test.tsx Automations.page.test.tsx NewSession.module.test.tsx SessionManager.module.test.tsx DroidConnection.provider.test.tsx resolveInitialMachineSelection.test.ts MissionDefaultsSettings.page.test.tsx SessionDefaultsSettings.page.test.tsx && npm run typecheck --workspace=@factory/frontend"
+}

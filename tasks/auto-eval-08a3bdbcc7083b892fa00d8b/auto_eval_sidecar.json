@@ -1,0 +1,1193 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-08a3bdbcc7083b892fa00d8b.json",
+  "changed_files": [
+    "apps/backend/src/app/api/v0/automations/handlers.test.ts",
+    "apps/backend/src/app/api/v0/automations/handlers.ts",
+    "packages/common/src/api/v0/automations/schemas.ts",
+    "packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.test.ts",
+    "packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.ts",
+    "packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.test.tsx",
+    "packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.tsx"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15134,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-08a3bdbcc7083b892fa00d8b",
+    "validator_command": "npm -w apps/backend run test -- src/app/api/v0/automations/handlers.test.ts && npm run test --workspace=@factory/frontend -- useCreateAutomationV2.test.ts AutomationsV2.page.test.tsx && npm run typecheck --workspace=@factory/common && npm -w apps/backend run typecheck && npm run typecheck --workspace=@factory/frontend"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042534849/job/83012228401",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042534703/job/83012227483",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042534703/job/83012228702",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83011965586",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324556/job/83011128587",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891127",
+          "name": "e2e-tests-windows (13)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891120",
+          "name": "e2e-tests-windows (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010890136",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325250/job/83010422145",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83009801139",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324841/job/83009338160",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325201/job/83009307834",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325238/job/83008815016",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324992/job/83008716596",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325111/job/83008701261",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325284/job/83008685313",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324849/job/83008546681",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324380/job/83008537632",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324380/job/83008538164",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325147/job/83008318775",
+          "name": "check-protocol-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325284/job/83008315699",
+          "name": "test-auto-update (development)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325284/job/83008315659",
+          "name": "test-auto-update (production)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325284/job/83008316804",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295149",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325250/job/83008296606",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295160",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295132",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295140",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295109",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295145",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295101",
+          "name": "desktop-e2e (6)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324825/job/83008295390",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325250/job/83008296625",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008295162",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324825/job/83008295988",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324849/job/83008290423",
+          "name": "smoke",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010913699",
+          "name": "e2e-tests-windows (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891226",
+          "name": "e2e-tests (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010911830",
+          "name": "e2e-tests-windows (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891678",
+          "name": "e2e-tests (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010915515",
+          "name": "e2e-tests (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891729",
+          "name": "e2e-tests (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891603",
+          "name": "e2e-tests-windows (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010917515",
+          "name": "e2e-tests-windows (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010915074",
+          "name": "e2e-tests (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891613",
+          "name": "e2e-tests-windows (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010919984",
+          "name": "git-ai-install-e2e (macos, blacksmith-6vcpu-macos-latest)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891665",
+          "name": "e2e-tests-windows (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891899",
+          "name": "e2e-tests-windows (11)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891314",
+          "name": "e2e-tests-windows (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891217",
+          "name": "git-ai-install-e2e (windows, blacksmith-4vcpu-windows-2025)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891569",
+          "name": "e2e-tests-windows (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010919489",
+          "name": "git-ai-install-e2e (linux, blacksmith-4vcpu-ubuntu-2404)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010909910",
+          "name": "e2e-tests-windows (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010917250",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010920277",
+          "name": "e2e-tests-acp",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010890977",
+          "name": "e2e-tests-exec",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010923082",
+          "name": "e2e-tests-mission",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891790",
+          "name": "e2e-tests (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010891351",
+          "name": "e2e-tests (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010892340",
+          "name": "e2e-tests-windows (12)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010892285",
+          "name": "e2e-tests-windows (14)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010925735",
+          "name": "e2e-tests (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010915616",
+          "name": "e2e-tests (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010913829",
+          "name": "e2e-tests-exec-windows",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010915394",
+          "name": "e2e-tests (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325238/job/83008268002",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325111/job/83008268352",
+          "name": "signal-build",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324841/job/83008262997",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324992/job/83008262212",
+          "name": "test-cli-shard (3)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325201/job/83008260566",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324992/job/83008262172",
+          "name": "test-cli-shard (4)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324992/job/83008262150",
+          "name": "test-cli-shard (1)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324992/job/83008262341",
+          "name": "test-cli-shard (2)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324556/job/83008071086",
+          "name": "qa-backend",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324556/job/83008071121",
+          "name": "qa-web",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324556/job/83008071194",
+          "name": "qa-cli",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325284/job/83008027740",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325208/job/83008027651",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325201/job/83008027830",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325238/job/83008027570",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325106/job/83010917326",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325250/job/83008027640",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324849/job/83008025770",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325111/job/83008027213",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325149/job/83008025911",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324992/job/83008026326",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324841/job/83008025726",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325029/job/83008026075",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324815/job/83008055849",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324815/job/83008054932",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324825/job/83008025234",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325070/job/83008027099",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324456/job/83008024253",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324580/job/83008024769",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325147/job/83008025953",
+          "name": "generate-head-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041325147/job/83008025924",
+          "name": "generate-base-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324825/job/83008048940",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041320087/job/83008035754",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324431/job/83008024052",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324583/job/83008024726",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324166/job/83008023137",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324815/job/83008027500",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324556/job/83008024568",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324259/job/83008023345",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324443/job/83008023023",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324265/job/83008023377",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324543/job/83008024880",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324380/job/83008022935",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324585/job/83008024759",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324336/job/83008023617",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324346/job/83008024624",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324256/job/83008023126",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324215/job/83008022925",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324815/job/83008027093",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324815/job/83008027059",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324815/job/83008026759",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324347/job/83008022591",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041323899/job/83008021074",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041323856/job/83008021190",
+          "name": "visual",
+          "state": "SUCCESS",
+          "workflow": "Storybook Visual"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041324336/job/83008024731",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/52BXrLuppQj2v2D86pHnz3SzJ2fh",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/HeLnLCNiGaLFQ2VcTKNzdU9G56gN",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/FfqENa3CH6enJQK7mZ4Tnx2e6bQV",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/941db3ac-996e-4d35-81b2-99e0a0a40aa0/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/941db3ac-996e-4d35-81b2-99e0a0a40aa0",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/AUT-741"
+      ],
+      "pr_description": "## Description\n\nFor **local** automations the pending-creation screen stays visible until the setup session actually finishes: the local daemon's `listAutomations()` only returns an entry with a `path` once the setup agent writes the file as its final step. For **remote** automations the screen was dismissed early, so a stuck or blocked setup session gave no visual cue and the user was redirected to the automation prematurely.\n\nTwo create-time signals caused the early dismissal:\n\n- The backend pre-scaffolded files on the remote computer (`withComputerDaemon().createAutomation({ skipFirstRun: true })`), so the file path existed immediately and was picked up by the scaffolded-ids poll.\n- The backend stamped `lastSyncedAt` at create time, which the frontend read as \"setup complete\".\n\nThis change:\n\n- Adds an optional `deferScaffold` flag to `CreateAutomationRequestSchema`. The UI create flow sends `deferScaffold: true`, so the backend skips its create-time scaffold and the interactive setup agent writes the files instead (matching local). API/CLI creates omit the flag and keep the existing backend scaffold behavior.\n- Drops `lastSyncedAt` from the frontend `backendAutomationHasCompletedSetup()` check (keeps `lastRun` / `lastRunAt` / `runCount > 0`). `lastSyncedAt` is re-stamped by the sync path regardless, so nothing relies on the create-time stamp to detect completion.\n\n## Related Issue\n\nCloses AUT-749\nPart of AUT-741\n\n## Potential Risk & Impact\n\n- `deferScaffold` is optional and defaults to unset, so API/CLI automation creation is unchanged; only the web create flow opts in.\n- Remote automations created via the UI now rely on the setup agent (and run-time `verifyComputerReady` / the next sync) to scaffold files, instead of an eager backend push. An abandoned setup session is reconciled on the next sync, matching how local automations resolve on file presence.\n- The shared `@factory/common` type change (`CreateAutomationRequestSchema`) is additive and backward compatible.\n\n## How Has This Been Tested?\n\n- Added/updated unit tests:\n  - backend: scaffold pushed by default vs. skipped when `deferScaffold: true`.\n  - frontend hook: remote create POST body sets `deferScaffold: true`.\n  - frontend page: remote creation screen stays up when only `lastSyncedAt` is set, and hides once a real run completes.\n- Ran locally on the worktree: typecheck (`@factory/common`, `backend`, `@factory/frontend`), the affected unit test suites, ESLint, and Prettier - all green.\n- Manually verified the remote automation creation flow in the desktop app.\n\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Defer Remote Automation Scaffolding to Interactive Setup Sessions\n\nComparing ericfan/aut-741-remote-wait \u2192 dev\n\nThis change fixes a race condition in the remote (\"bring your own machine\") automation creation flow where the creation screen was dismissed prematurely, before the interactive setup session had a chance to run or block on user input. The root cause was twofold: the backend always pushed a create-time file scaffold to the target computer, and the frontend treated the mere presence of those files (via `lastSyncedAt`) as a signal that setup had completed. The fix introduces a new `deferScaffold` flag on the create-automation request so that when a UI setup session owns scaffolding, the backend skips its own create-time push. Complementing this, the frontend's \"completed setup\" heuristic is tightened to only trust signals of a *real run* (`lastRun`, `lastRunAt`, or a positive `runCount`), no longer keying off `lastSyncedAt` which is stamped at create time. Together these ensure the creation UI stays visible until the setup session genuinely finishes, while API/CLI creates (which have no setup session) continue to rely on the backend scaffold by defaulting `deferScaffold` to false.\n\n```mermaid\nsequenceDiagram\n    participant User\n    participant Frontend as Frontend (useCreateAutomationV2)\n    participant Backend as Backend (createAutomationHandler)\n    participant Computer as Remote Computer\n    participant Setup as Setup Session Agent\n\n    User->>Frontend: Create remote automation\n    Frontend->>Backend: POST /api/v0/automations (deferScaffold: true)\n    Backend->>Backend: Skip create-time scaffold push\n    Backend-->>Frontend: 201 Created (no files on disk yet)\n    Frontend->>Setup: Launch interactive setup session\n    Note over Frontend: Creation screen stays up<br/>(no lastRun yet)\n    Setup->>Computer: Scaffold automation files\n    Setup->>Computer: Run / block on input\n    Computer-->>Frontend: lastRunAt set after real run\n    Frontend->>User: Dismiss creation screen\n```\n\n## Contents\n\n- **Section 1: The `deferScaffold` Request Contract** - New optional schema flag controlling backend scaffolding behavior\n- **Section 2: Backend Scaffold Deferral** - Handler skips create-time computer push when deferred\n- **Section 3: Frontend Opt-In for Setup Sessions** - Create hook sends `deferScaffold: true`\n- **Section 4: Tightened \"Setup Complete\" Detection** - Frontend no longer trusts `lastSyncedAt`\n- **How It Fits Together** - End-to-end remote creation flow\n\n## Section 1: The `deferScaffold` Request Contract\n\n**Files**: `packages/common/src/api/v0/automations/schemas.ts`\n\nThe shared API contract gains a new optional boolean `deferScaffold` on `CreateAutomationRequestSchema`. This is the linchpin that lets callers signal whether they will handle scaffolding themselves. The extensive comment captures the hard-won reasoning: pre-scaffolding makes files appear on disk immediately, which the web client misreads as \"setup complete.\"\n\n#### [`packages/common/src/api/v0/automations/schemas.ts`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/packages/common/src/api/v0/automations/schemas.ts)\n```diff\n@@ -158,6 +158,14 @@\n     privacyLevel: z.nativeEnum(AutomationPrivacyLevel).optional(),\n     tags: z.array(z.string()).optional().default([]),\n     computerId: z.string(),\n+    // When a UI setup session will scaffold the automation files itself (the\n+    // create flow's interactive agent), the backend must NOT also push a\n+    // create-time scaffold to the computer. Pre-scaffolding makes the files\n+    // appear on disk immediately, which the web client reads as \"setup\n+    // complete\" and dismisses the creation screen before the session has had a\n+    // chance to run or block on input. Defaults to false for API/CLI creates,\n+    // which have no setup session and rely on the backend scaffold.\n+    deferScaffold: z.boolean().optional(),  // <-- New opt-in flag, undefined => false\n   })\n   .superRefine((data, ctx) => {\n```\n\nBecause the field is `optional()` with no default, existing API and CLI clients that omit it retain the original behavior (backend performs the scaffold), preserving backward compatibility.\n\n**Impact & Risks**\n\n- **Breaking Change** *Low risk*: Field is optional; omitting it preserves prior behavior, so no existing callers break.\n- **Config** *Low risk*: Shared schema change is consumed by both backend and frontend; type alignment is enforced at compile time.\n\n## Section 2: Backend Scaffold Deferral\n\n**Files**: `apps/backend/src/app/api/v0/automations/handlers.ts`, `apps/backend/src/app/api/v0/automations/handlers.test.ts`\n\nThe handler's create-time scaffold block is now gated on `!parsedBody.deferScaffold`. When a setup session owns scaffolding, the backend creates the Firestore record and ensures the scheduler, but does not push files to the computer daemon. The comment explains the downstream reconciliation path: the setup agent writes the files, and run-time `verifyComputerReady`/the next sync reconcile any abandoned setup.\n\n#### [`apps/backend/src/app/api/v0/automations/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/apps/backend/src/app/api/v0/automations/handlers.ts)\n```diff\n@@ -229,7 +229,14 @@\n     },\n   });\n \n-  if (computerScheduleComputerId) {\n+  // Skip the create-time scaffold when a UI setup session owns scaffolding.\n+  // Pushing files to the computer here would make them appear on disk before\n+  // the interactive setup agent has run, so the web client would treat setup as\n+  // finished and dismiss the creation screen immediately -- even if the session\n+  // is still working or blocked waiting for input. The setup agent writes the\n+  // files instead, and run-time `verifyComputerReady`/the next sync reconcile an\n+  // abandoned setup, matching how local automations resolve on file presence.\n+  if (computerScheduleComputerId && !parsedBody.deferScaffold) {  // <-- Gate the daemon push\n     try {\n       await withComputerDaemon(\n```\n\nTwo new tests lock in both branches of this gate. The default path (no `deferScaffold`) still pushes a scaffold with `skipFirstRun: true`:\n\n#### [`apps/backend/src/app/api/v0/automations/handlers.test.ts`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/apps/backend/src/app/api/v0/automations/handlers.test.ts)\n```diff\n@@ -201,6 +201,59 @@\n+  it('pushes a create-time computer scaffold by default (no setup session)', async () => {\n+    const automation = makeFirestoreAutomation({ computerId: 'comp-1' });\n+    mockCreateAutomation.mockResolvedValue(automation);\n+    // ... body without deferScaffold ...\n+    await createAutomationHandler(mockUser, 'human', body);\n+\n+    expect(mockDaemonCreateAutomation).toHaveBeenCalledWith(\n+      expect.objectContaining({\n+        uuid: automation.id,\n+        skipFirstRun: true,\n+      })\n+    );\n+  });\n```\n\nThe deferred path asserts the record is still created and scheduled, but the daemon push is skipped entirely:\n\n#### [`apps/backend/src/app/api/v0/automations/handlers.test.ts`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/apps/backend/src/app/api/v0/automations/handlers.test.ts)\n```diff\n@@ -201,6 +201,59 @@\n+  it('skips the create-time computer scaffold when a setup session defers it', async () => {\n+    // ... body with deferScaffold: true ...\n+    const response = await createAutomationHandler(mockUser, 'human', body);\n+\n+    expect(response.status).toBe(HttpStatusCode.Created);\n+    expect(mockCreateAutomation).toHaveBeenCalledTimes(1);\n+    expect(mockDaemonCreateAutomation).not.toHaveBeenCalled();  // <-- No scaffold pushed\n+    expect(mockEnsureAutomationScheduler).toHaveBeenCalledWith({\n+      firestoreOrgId: 'org-1',\n+      automation,\n+      principalKind: 'human',\n+    });\n+  });\n```\n\n**Impact & Risks**\n\n- **Network** *Medium risk*: When deferred, the backend no longer contacts the computer daemon at create time; correctness now depends on the setup session and later `verifyComputerReady`/sync reconciliation actually completing the scaffold.\n- **Filesystem** *Low risk*: Files are written to the remote computer by the setup agent rather than the backend, but the end state on disk is equivalent.\n\n## Section 3: Frontend Opt-In for Setup Sessions\n\n**Files**: `packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.ts`, `packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.test.ts`\n\nThe create hook, which launches an interactive setup session for remote computers, now explicitly sends `deferScaffold: true` in its request body. This is the producer side of the contract defined in Section 1.\n\n#### [`packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.ts`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.ts)\n```diff\n@@ -460,6 +460,12 @@\n           ...(params.templateId ? { templateId: params.templateId } : {}),\n           tags: [],\n           computerId: params.computerId ?? '',\n+          // This setup session scaffolds the automation files itself, so the\n+          // backend must not push its own create-time scaffold to the computer.\n+          // Otherwise the files would appear on disk before the agent runs and\n+          // the creation screen would be dismissed before setup finishes (or\n+          // while it is blocked waiting for input).\n+          deferScaffold: true,  // <-- Frontend setup session owns scaffolding\n         }),\n       });\n```\n\nThe corresponding test is updated to assert the flag is present in the outgoing remote create request:\n\n#### [`packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.test.ts`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/packages/frontend/src/features/automations-v2/hooks/useCreateAutomationV2.test.ts)\n```diff\n@@ -459,9 +459,11 @@\n-    expect(JSON.parse(apiCall?.[1]?.body ?? '{}').computerId).toBe(\n-      remoteByomComputer.id\n-    );\n+    const remoteBody = JSON.parse(apiCall?.[1]?.body ?? '{}');\n+    expect(remoteBody.computerId).toBe(remoteByomComputer.id);\n+    // The setup session scaffolds the files, so the backend must defer its\n+    // create-time scaffold; otherwise the creation screen dismisses early.\n+    expect(remoteBody.deferScaffold).toBe(true);\n```\n\n**Impact & Risks**\n\n- **Breaking Change** *Low risk*: Only the interactive create flow opts in; other automation creation paths are unaffected.\n\n## Section 4: Tightened \"Setup Complete\" Detection\n\n**Files**: `packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.tsx`, `packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.test.tsx`\n\nEven with the backend deferring its scaffold, the frontend's `backendAutomationHasCompletedSetup` heuristic was still too permissive: it treated `lastSyncedAt` as a completion signal. Since `lastSyncedAt` is stamped at create time and on every daemon sync, this caused the remote creation screen to dismiss immediately. The fix removes `lastSyncedAt` from the check, leaving only genuine run signals.\n\n#### [`packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.tsx`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.tsx)\n```diff\n@@ -273,10 +273,13 @@\n }\n \n function backendAutomationHasCompletedSetup(automation: UIAutomation): boolean {\n+  // Only a real run signals that setup finished. `lastSyncedAt` is stamped at\n+  // create time (and on every daemon sync), so it does NOT mean the setup\n+  // session completed -- keying off it dismissed the remote creation screen\n+  // immediately, before the session could run or block on input.\n   return Boolean(\n     automation.lastRun ||\n       automation.lastRunAt ||\n-      automation.lastSyncedAt ||          // <-- Removed: not a real-run signal\n      (automation.runCount !== undefined && automation.runCount > 0)\n   );\n }\n```\n\nThe page test suite is split into two cases that pin down the new boundary. The first (renamed) test asserts that when only `lastSyncedAt` is set, the creation screen *stays up*:\n\n#### [`packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.test.tsx`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.test.tsx)\n```diff\n@@ -982,7 +982,7 @@\n-  it('hides a stale remote pending creation once the backend automation has completed setup', async () => {\n+  it('keeps the remote creation screen up while only lastSyncedAt is set (setup not finished)', async () => {\n@@ -996,6 +996,8 @@\n     mockRouter.params = { automationId: pendingAutomation.automationId };\n     hasMachineMock.mockReturnValue(false);\n+    // `lastSyncedAt` is stamped at create time, so it must NOT be read as\n+    // \"setup finished\". With no real run yet, the creation screen stays up.\n@@ -1015,6 +1017,48 @@\n+    expect(\n+      screen.getByTestId('automation-pending-creation')\n+    ).toBeInTheDocument();\n+    expect(screen.getAllByText('Pending Remote Report').length).toBeGreaterThan(0);\n+    expect(screen.queryByText('Ready Remote Report')).not.toBeInTheDocument();\n+  });\n```\n\nA new companion test confirms that once a *real run* has occurred (`lastRunAt` set, `runCount: 1`), the screen is correctly dismissed and the \"Ready Remote Report\" state is shown:\n\n#### [`packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.test.tsx`](https://github.com/Factory-AI/factory-mono/blob/ericfan/aut-741-remote-wait/packages/frontend/src/features/automations-v2/pages/AutomationsV2.page.test.tsx)\n```diff\n@@ -1015,6 +1017,48 @@\n+  it('hides the remote creation screen once a real run has completed setup', async () => {\n+    // ... pendingAutomation + backend automation with:\n+    //   lastRunAt: Date.now(),\n+    //   runCount: 1,\n+    renderWithProvider({\n+      pendingAutomationCreations: [pendingAutomation],\n+    });\n+\n     expect(screen.getAllByText('Ready Remote Report').length).toBeGreaterThan(0);\n```\n\n**Impact & Risks**\n\n- **UI/UX** *Medium risk*: Changes when the remote creation screen is dismissed; if a real run never registers `lastRunAt`/`runCount`, the screen could persist longer than before. Mitigated by backend reconciliation noted in Section 2.\n- **Breaking Change** *Low risk*: Pure heuristic tightening within the automations-v2 page; no external API surface affected.\n\n## How It Fits Together\n\nThe flow begins in Section 3, where the frontend's `useCreateAutomationV2` hook initiates a remote automation create and now stamps the request with `deferScaffold: true`, the contract field added to `CreateAutomationRequestSchema` in Section 1. On the backend (Section 2), `createAutomationHandler` honors that flag by creating the Firestore record and scheduler while skipping the create-time daemon scaffold, so no files land on the remote computer prematurely. Control then returns to the UI, where the interactive setup session actually writes the files and runs (or blocks for input).\n\nThe final piece is Section 4's tightened `backendAutomationHasCompletedSetup`: by no longer trusting `lastSyncedAt` (which is set at create time and on every sync), the creation screen now persists until a genuine run signal (`lastRun`/`lastRunAt`/`runCount > 0`) appears. The two changes are mutually reinforcing: the backend stops producing the misleading early disk-presence signal, and the frontend stops over-interpreting the sync timestamp, so the remote creation experience stays on screen exactly until setup truly completes. API and CLI creates, lacking a setup session, simply omit `deferScaffold` and continue to rely on the backend scaffold as before.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": []
+    },
+    "base_sha": "a01665673ca4b3ebd2863577d75081a87d28e13b",
+    "final_sha": "86b4007f6b51a02653adcfa6526694c1d44eb46e",
+    "head_branch": "ericfan/aut-741-remote-wait",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/AUT-741"
+    ],
+    "merged_at": "2026-06-23T16:57:09Z",
+    "pr_number": 15134,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15134",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "npm -w apps/backend run test -- src/app/api/v0/automations/handlers.test.ts && npm run test --workspace=@factory/frontend -- useCreateAutomationV2.test.ts AutomationsV2.page.test.tsx && npm run typecheck --workspace=@factory/common && npm -w apps/backend run typecheck && npm run typecheck --workspace=@factory/frontend"
+}

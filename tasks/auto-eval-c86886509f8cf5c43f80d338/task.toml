@@ -1,0 +1,29 @@
+version = "1.0"
+source = "auto-eval-artifacts/cl-749/benchmark/expanded-ready"
+
+[metadata]
+auto_eval_task_id = "auto-eval-c86886509f8cf5c43f80d338"
+source_collection = "cl-749/benchmark/expanded-ready"
+readiness_status = "blocked_nondiscriminative"
+repo = "Factory-AI/factory-mono"
+pr_number = 15039
+pr_url = "https://github.com/Factory-AI/factory-mono/pull/15039"
+base_sha = "cba7d137f23d04d940148b44bb5f46807ec8b84a"
+final_sha = "6adfc0e267f1c1b3d5164d6c592b35914aaee6a3"
+product_area = "cli"
+task_type = "test_ci_build"
+difficulty = "medium"
+validator_strength = "strong"
+
+[agent]
+timeout_sec = 3600.0
+
+[verifier]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 2400.0
+cpus = 4
+memory_mb = 12288
+storage_mb = 51200
+allow_internet = true

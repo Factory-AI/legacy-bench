@@ -1,0 +1,1309 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-cda2456fa20f4c4eb200cbbc.json",
+  "changed_files": [
+    "apps/cli/src/exec/streamingJsonRpcExecRunner.ts",
+    "apps/cli/src/services/mcp/McpService.test.ts",
+    "apps/cli/src/services/mcp/McpService.ts",
+    "apps/cli/src/services/mcp/oauth/core/driver.cimd.test.ts",
+    "apps/cli/src/services/mcp/oauth/core/driver.ts",
+    "apps/cli/src/services/mcp/oauth/core/types.ts",
+    "packages/common/src/daemon/schemas/mcp.ts",
+    "packages/common/src/mcp-oauth/constants.ts",
+    "packages/common/src/mcp-oauth/index.ts",
+    "packages/common/src/settings/schema.ts",
+    "packages/droid-sdk-ext/package.json",
+    "packages/droid-sdk-ext/src/daemon/client.ts",
+    "packages/droid-sdk-ext/src/protocol.ts",
+    "packages/droid-sdk-ext/src/protocol/droid/schemas/client.ts",
+    "packages/droid-sdk-ext/src/protocol/mcp-oauth/enums.ts",
+    "packages/droid-sdk-ext/src/protocol/mcp-oauth/index.ts",
+    "packages/droid-sdk-ext/src/protocol/settings/index.ts",
+    "packages/droid-sdk-ext/src/protocol/settings/schema.ts",
+    "packages/droid-sdk-ext/src/schemas/enums.ts",
+    "packages/droid-sdk-ext/src/schemas/hooks.ts",
+    "packages/droid-sdk-ext/src/schemas/index.ts",
+    "packages/droid-sdk-ext/src/schemas/mcp-oauth.ts",
+    "packages/droid-sdk-ext/src/schemas/server-request-handler.ts",
+    "packages/droid-sdk-ext/src/schemas/session-metadata.ts",
+    "packages/droid-sdk-ext/tests/client.test.ts",
+    "packages/droid-sdk-ext/tests/ownership/export-snapshots.ts",
+    "packages/droid-sdk-ext/tests/ownership/ownership-map.ts",
+    "packages/droid-sdk-ext/tests/ownership/public-surface.test.ts",
+    "packages/droid-sdk-ext/tests/repoint-characterization.test.ts",
+    "packages/droid-sdk-ext/tsup.config.ts",
+    "packages/droid-sdk/src/client.test.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15046,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-cda2456fa20f4c4eb200cbbc",
+    "validator_command": "cd apps/cli && NODE_ENV=test npx vitest run src/services/mcp/McpService.test.ts src/services/mcp/oauth/core/driver.cimd.test.ts --coverage.enabled=false && cd ../../packages/droid-sdk-ext && npx vitest run tests/client.test.ts tests/ownership/public-surface.test.ts tests/repoint-characterization.test.ts --coverage.enabled=false && npm run typecheck"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850529284/job/82428550999",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850529204/job/82428551120",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850529204/job/82428551556",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82428431389",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82428351023",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213171/job/82428316940",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213050/job/82428245800",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213189/job/82428224994",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213188/job/82428180784",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213218/job/82427940382",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213207/job/82427900721",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213149/job/82427881286",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213049/job/82427863124",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213049/job/82427863141",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213175/job/82427824443",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213197/job/82427812846",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213164/job/82427808780",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727699",
+          "name": "e2e-tests-windows (12)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727676",
+          "name": "e2e-tests-windows (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727705",
+          "name": "e2e-tests-windows (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727713",
+          "name": "e2e-tests-windows (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213188/job/82427759393",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727728",
+          "name": "e2e-tests-windows (14)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727721",
+          "name": "e2e-tests-windows (13)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213218/job/82427758526",
+          "name": "test-cli-shard (1)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213218/job/82427758519",
+          "name": "test-cli-shard (2)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727692",
+          "name": "e2e-tests-windows (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213218/job/82427758529",
+          "name": "test-cli-shard (3)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213218/job/82427758524",
+          "name": "test-cli-shard (4)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213207/job/82427757008",
+          "name": "test-auto-update (production)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213207/job/82427757041",
+          "name": "test-auto-update (development)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213207/job/82427757553",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727690",
+          "name": "e2e-tests-windows (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727686",
+          "name": "e2e-tests-windows (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213175/job/82427754176",
+          "name": "smoke",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213171/job/82427730143",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727647",
+          "name": "git-ai-install-e2e (macos, blacksmith-6vcpu-macos-latest)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727660",
+          "name": "e2e-tests-windows (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727665",
+          "name": "e2e-tests-windows (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727706",
+          "name": "e2e-tests-windows (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727674",
+          "name": "e2e-tests-windows (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727645",
+          "name": "e2e-tests-exec-windows",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727673",
+          "name": "e2e-tests-windows (11)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727640",
+          "name": "git-ai-install-e2e (windows, blacksmith-4vcpu-windows-2025)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213189/job/82427738370",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213082/job/82427740051",
+          "name": "check-protocol-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735709",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735739",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213189/job/82427738363",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735708",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735699",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735745",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735714",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735695",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427735716",
+          "name": "desktop-e2e (6)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213164/job/82427733821",
+          "name": "signal-build",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850233940/job/82427734817",
+          "name": "droid",
+          "state": "SKIPPED",
+          "workflow": "Droid Tag"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213149/job/82427729823",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213197/job/82427730155",
+          "name": "pack-smoke",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727723",
+          "name": "e2e-tests (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727702",
+          "name": "e2e-tests (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727708",
+          "name": "e2e-tests (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727714",
+          "name": "e2e-tests (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727719",
+          "name": "e2e-tests (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727687",
+          "name": "e2e-tests (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727736",
+          "name": "e2e-tests (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727695",
+          "name": "e2e-tests (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727694",
+          "name": "e2e-tests (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727703",
+          "name": "e2e-tests (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727602",
+          "name": "e2e-tests-mission",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727641",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727637",
+          "name": "git-ai-install-e2e (linux, blacksmith-4vcpu-ubuntu-2404)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727630",
+          "name": "e2e-tests-exec",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427727607",
+          "name": "e2e-tests-acp",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850233951/job/82427725744",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213050/job/82427684276",
+          "name": "qa-backend",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213050/job/82427684340",
+          "name": "qa-cli",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213050/job/82427684281",
+          "name": "qa-web",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213218/job/82427661903",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213082/job/82427661425",
+          "name": "generate-base-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213197/job/82427661710",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213188/job/82427661782",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213062/job/82427661316",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213057/job/82427661371",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213171/job/82427661836",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427661636",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213149/job/82427661609",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213082/job/82427661458",
+          "name": "generate-head-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213168/job/82427661735",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213207/job/82427661807",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213030/job/82427661333",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213189/job/82427661869",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213175/job/82427661770",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213159/job/82427673279",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213067/job/82427661391",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213213/job/82427671732",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213052/job/82427661324",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213164/job/82427661523",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213071/job/82427661378",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213059/job/82427661394",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213054/job/82427661232",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213060/job/82427661206",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213074/job/82427661302",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213076/job/82427661720",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213041/job/82427661247",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213058/job/82427661280",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213089/job/82427661492",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213080/job/82427661424",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213075/job/82427661412",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213049/job/82427661328",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850211425/job/82427658593",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213063/job/82427661223",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213068/job/82427661358",
+          "name": "cli-perf",
+          "state": "SUCCESS",
+          "workflow": "CLI Performance Profile"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213043/job/82427661254",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213062/job/82427661975",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213068/job/82427661857",
+          "name": "update-baseline",
+          "state": "SKIPPED",
+          "workflow": "CLI Performance Profile"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213159/job/82427662767",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213159/job/82427662590",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213159/job/82427662681",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213050/job/82427661217",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213197/job/82427662390",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213159/job/82427662641",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213159/job/82427662253",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27850213029/job/82427661182",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/8qwSfPsQW733cHft6j6eyuThT5Kq",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/95xnY8s3bGHfcvbRD6RzMp4ewsEe",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/8rfa7jMHCsHA8mXsSkS72Ch8rsXz",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/c534806b-de5b-4532-9ce8-003c45e2cf6f/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/c534806b-de5b-4532-9ce8-003c45e2cf6f",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/CLI-832"
+      ],
+      "pr_description": "## What\n\nTwo related steps of the CLI-832 schema-collapse, combined:\n\n1. **C3 \u2014 SDK-local remainder:** formalize the genuinely SDK-local schema symbols and break the last `protocol/ -> schemas/` reverse coupling.\n2. **MCP OAuth source of truth:** make `@factory/droid-sdk-ext` the single authored home for the MCP OAuth enum + schema, hard-cutting the definitions out of `@factory/common`.\n\nStacked on the merged C2+ work (#14955, #14965). Base: `dev`.\n\n---\n\n## Part 1 \u2014 C3: SDK-local remainder\n\n- **mcp-oauth coupling removed.** `McpOAuthConfigSchema`/`McpOAuthOptionsSchema` moved into the vendored protocol tree; `protocol/droid/schemas/client.ts` imports them from its protocol sibling instead of `schemas/mcp-oauth.ts`. The now-unused `schemas/mcp-oauth.ts` is deleted (zero importers, not public) rather than left as a dead shim. Unknown keys inside an MCP `oauth` config are now stripped instead of rejected (the same forward-compat `.strict()` fix the rest of C2+ applied).\n- **ServerRequestHandlerType extracted** from the `schemas/enums.ts` alias barrel into `schemas/server-request-handler.ts`; importers repointed. `enums.ts` is now a pure protocol-alias barrel.\n- **SDK-local keep-set marked** with explicit headers (`hooks.ts`, `session-metadata.ts`, `server-request-handler.ts`) so the upcoming C-final has an unambiguous keep-list.\n\n## Part 2 \u2014 MCP OAuth single source of truth (hard cut)\n\nMakes `@factory/droid-sdk-ext` the **single authored source** for the MCP OAuth enum (`McpOAuthTokenEndpointAuthMethod`) and schema (`McpOAuthOptionsSchema`/`McpOAuthConfigSchema`).\n\n- **droid-sdk-ext:** new `./protocol/mcp-oauth` subpath export (universal) for the enum; `./protocol/settings` also re-exports the enum + schema. Updated tsup build entry, ownership map, A4 export snapshot, and public-surface entrypoints.\n- **@factory/common (hard cut):** deleted `mcp-oauth/enums.ts` and the schema definitions in `settings/schema.ts`; `settings/schema.ts` and `daemon/schemas/mcp.ts` now import from `@factory/droid-sdk-ext/protocol/settings`; `mcp-oauth/constants.ts` imports the enum from `@factory/droid-sdk-ext/protocol/mcp-oauth`; the enum is removed from the `@factory/common/mcp-oauth` barrel.\n- **apps/cli:** rewrote the 6 enum importers onto `@factory/droid-sdk-ext/protocol/mcp-oauth`.\n\n### Deliberately NOT moved\n\n`mcp-oauth/constants.ts` (callback ports, redirect-URI allow-lists, `MCP_OAUTH_CLIENT_METADATA` served by `apps/backend`'s `/mcp/oauth-client` route) stays in `@factory/common`. That is Factory hosted-OAuth-client product infrastructure, not a wire contract, and should not ship in the public npm SDK.\n\n---\n\n## Validation\n\n- `apps/scripts` dependency-graph check: passes (`common -> droid-sdk-ext` is an allowed edge).\n- droid-sdk-ext: typecheck + typecheck:examples + lint + format clean; **986 tests pass**; **`test:pack` passes** (the new `protocol/mcp-oauth` entrypoint resolves from the packed tarball in esm/cjs/tsc).\n- `@factory/common`: typechecks; **89** OAuth-related tests pass.\n- `apps/cli`: OAuth/exec tests pass (**149**); no new type errors from this change.\n- Grep assertions: zero enum imports from `@factory/common/mcp-oauth`; zero OAuth schema/enum definitions remain in `packages/common`.\n- Pre-existing, unrelated env failures (not introduced here): `mockttp` not installed in `apps/cli`; `Buffer`/`BodyInit` type-lib mismatches in slack/wiki files.\n\n## Behavior\n\nNo public API churn beyond the intentional additions. The only runtime behavior change is the MCP `oauth` config strict -> strip shift (pinned by characterization tests). Enum members and schema refinements are byte-identical to the prior `common` definitions.\n\nAdvances CLI-832.\n\n---\n\n_Combines the work previously split into #15051 (closed in favor of this PR)._\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Avoid URL.canParse runtime crashes in universal schema validation\n\n`isValidMcpOAuthClientMetadataUrl` calls `URL.canParse`, but `./protocol/settings` is marked as `universal` (browser-capable) and this package supports Node `>=18.0.0`, so this code can run on runtimes where `URL.canParse` is undefined (for example Node 18.0.0 or many browsers), which throws `TypeError: URL.canParse is not a function` during schema parsing; switch to a `try/catch` around `new URL()` (and keep the dot-segment check) so invalid URLs safely return `false` instead of crashing.\n\n```suggestion\nfunction isValidMcpOAuthClientMetadataUrl(url: string): boolean {\n  if (MCP_OAUTH_CLIENT_METADATA_DOT_SEGMENT_RE.test(url)) return false;\n\n  let parsed: URL;\n  try {\n    parsed = new URL(url);\n  } catch {\n    return false;\n  }\n\n  return (\n    parsed.protocol === 'https:' &&\n    parsed.pathname !== '/' &&\n    !parsed.username &&\n    !parsed.password &&\n    !parsed.search &&\n    !parsed.hash\n  );\n}\n```\n",
+          "diff_hunk": "@@ -7,11 +7,102 @@ import {\n   ReasoningEffort,\n   ROUTER_MODEL_IDS,\n } from '../llm';\n+import { McpOAuthTokenEndpointAuthMethod } from '../mcp-oauth/enums';\n \n import type { BuiltInModelID } from '../llm';\n \n const ReasoningEffortSchema = z.nativeEnum(ReasoningEffort);\n \n+// =============================================================================\n+// MCP OAuth Schema\n+// =============================================================================\n+\n+const MCP_OAUTH_CLIENT_METADATA_DOT_SEGMENT_RE =\n+  /(?:^|\\/)(?:\\.\\.|\\.(?:%2e)?|%2e(?:\\.|%2e)?)(?:\\/|$|[?#])/i;\n+\n+function isValidMcpOAuthClientMetadataUrl(url: string): boolean {",
+          "line": 23,
+          "path": "packages/droid-sdk-ext/src/protocol/settings/schema.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-ain3sh",
+          "body": "**[suggestion]** `URL.canParse` requires Node 18.17+, but `droid-sdk-ext` declares `engines.node: \">=18.0.0\"`. On Node 18.0-18.16 this throws `TypeError: URL.canParse is not a function` whenever an MCP server config carries an `oauth` block. The bug is pre-existing (the deleted `schemas/mcp-oauth.ts` already called `URL.canParse`, reachable via `protocol/droid`), so this PR does not introduce it, but the move now also exposes it through the new `protocol/settings` and `protocol/mcp-oauth` entrypoints. Worth a follow-up to either raise the engine floor or guard with `typeof URL.canParse === 'function'`.",
+          "diff_hunk": "@@ -7,11 +7,102 @@ import {\n   ReasoningEffort,\n   ROUTER_MODEL_IDS,\n } from '../llm';\n+import { McpOAuthTokenEndpointAuthMethod } from '../mcp-oauth/enums';\n \n import type { BuiltInModelID } from '../llm';\n \n const ReasoningEffortSchema = z.nativeEnum(ReasoningEffort);\n \n+// =============================================================================\n+// MCP OAuth Schema\n+// =============================================================================\n+\n+const MCP_OAUTH_CLIENT_METADATA_DOT_SEGMENT_RE =\n+  /(?:^|\\/)(?:\\.\\.|\\.(?:%2e)?|%2e(?:\\.|%2e)?)(?:\\/|$|[?#])/i;\n+\n+function isValidMcpOAuthClientMetadataUrl(url: string): boolean {\n+  if (",
+          "line": null,
+          "path": "packages/droid-sdk-ext/src/protocol/settings/schema.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-ain3sh",
+          "body": "**[opinion]** `McpOAuthTokenEndpointAuthMethod` is now reachable from two public paths: this `protocol/settings` re-export and the dedicated `protocol/mcp-oauth` entrypoint. Two import routes for one symbol invite drift in how callers reference it. It mirrors the existing settings-barrel pattern (which already re-exports `SettingsLevel`, `SkillLocation`, and others) and apps/cli consistently picks `protocol/mcp-oauth`, so it is defensible; flagging so the convergence stays deliberate rather than accreting a third path later.",
+          "diff_hunk": "@@ -10,4 +10,8 @@ export {\n   CustomModelsSchema,\n   SandboxModeSchema,\n   MissionModelSettingsSchema,\n+  McpOAuthOptionsSchema,\n+  McpOAuthConfigSchema,\n } from './schema';\n+\n+export { McpOAuthTokenEndpointAuthMethod } from '../mcp-oauth/index';",
+          "line": 17,
+          "path": "packages/droid-sdk-ext/src/protocol/settings/index.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-ain3sh",
+          "body": "**[opinion]** The enum lives here in `protocol/mcp-oauth/`, but its schema (`McpOAuthOptionsSchema`/`McpOAuthConfigSchema`) sits in `protocol/settings/schema.ts`, leaving this directory holding a lone enum. The split is explained (the schema co-locates with the rest of the MCP server-config tree; this thin subpath lets apps/cli import the enum without the settings schema), so it is reasonable; noting because the `mcp-oauth` directory name implies more than it currently holds.",
+          "diff_hunk": "@@ -0,0 +1 @@\n+export { McpOAuthTokenEndpointAuthMethod } from './enums';",
+          "line": 1,
+          "path": "packages/droid-sdk-ext/src/protocol/mcp-oauth/index.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-ain3sh",
+          "body": "Confirmed and fixed: `isValidMcpOAuthClientMetadataUrl` now parses inside a `try/catch` around `new URL()` and drops `URL.canParse` entirely, so the universal `protocol/settings` and `protocol/mcp-oauth` entrypoints no longer crash on runtimes without the API. It also removes the duplicate parse. This is the single canonical copy of the validator (`@factory/common` re-exports it), so every caller is covered.\n\nFixed in d697ac74fa.",
+          "diff_hunk": "@@ -7,11 +7,102 @@ import {\n   ReasoningEffort,\n   ROUTER_MODEL_IDS,\n } from '../llm';\n+import { McpOAuthTokenEndpointAuthMethod } from '../mcp-oauth/enums';\n \n import type { BuiltInModelID } from '../llm';\n \n const ReasoningEffortSchema = z.nativeEnum(ReasoningEffort);\n \n+// =============================================================================\n+// MCP OAuth Schema\n+// =============================================================================\n+\n+const MCP_OAUTH_CLIENT_METADATA_DOT_SEGMENT_RE =\n+  /(?:^|\\/)(?:\\.\\.|\\.(?:%2e)?|%2e(?:\\.|%2e)?)(?:\\/|$|[?#])/i;\n+\n+function isValidMcpOAuthClientMetadataUrl(url: string): boolean {",
+          "line": 23,
+          "path": "packages/droid-sdk-ext/src/protocol/settings/schema.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-ain3sh",
+          "body": "Took the `try/catch` route over raising `engines.node`: `new URL()` in a `try/catch` works on the universal entrypoint's browser targets too, where bumping the Node floor would not help, and it collapses the second parse. Behavior is unchanged, unparseable URLs still return false.\n\nFixed in d697ac74fa.",
+          "diff_hunk": "@@ -7,11 +7,102 @@ import {\n   ReasoningEffort,\n   ROUTER_MODEL_IDS,\n } from '../llm';\n+import { McpOAuthTokenEndpointAuthMethod } from '../mcp-oauth/enums';\n \n import type { BuiltInModelID } from '../llm';\n \n const ReasoningEffortSchema = z.nativeEnum(ReasoningEffort);\n \n+// =============================================================================\n+// MCP OAuth Schema\n+// =============================================================================\n+\n+const MCP_OAUTH_CLIENT_METADATA_DOT_SEGMENT_RE =\n+  /(?:^|\\/)(?:\\.\\.|\\.(?:%2e)?|%2e(?:\\.|%2e)?)(?:\\/|$|[?#])/i;\n+\n+function isValidMcpOAuthClientMetadataUrl(url: string): boolean {\n+  if (",
+          "line": null,
+          "path": "packages/droid-sdk-ext/src/protocol/settings/schema.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-ain3sh",
+          "body": "Deliberate, keeping as-is. `protocol/mcp-oauth` is the canonical home for the enum and the path apps/cli imports; `protocol/settings` re-exports it only because the OAuth schema lives there and its consumers need the enum in the same import, mirroring how settings already re-exports `SettingsLevel`/`SkillLocation`. No third path is planned.",
+          "diff_hunk": "@@ -10,4 +10,8 @@ export {\n   CustomModelsSchema,\n   SandboxModeSchema,\n   MissionModelSettingsSchema,\n+  McpOAuthOptionsSchema,\n+  McpOAuthConfigSchema,\n } from './schema';\n+\n+export { McpOAuthTokenEndpointAuthMethod } from '../mcp-oauth/index';",
+          "line": 17,
+          "path": "packages/droid-sdk-ext/src/protocol/settings/index.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-ain3sh",
+          "body": "Intentional, keeping as-is. The schema co-locates with the rest of the MCP server-config tree in `settings`; the thin `protocol/mcp-oauth` subpath exists so apps/cli can import just the enum without pulling the settings schema graph. The lone-enum directory is the accepted cost of that separation.",
+          "diff_hunk": "@@ -0,0 +1 @@\n+export { McpOAuthTokenEndpointAuthMethod } from './enums';",
+          "line": 1,
+          "path": "packages/droid-sdk-ext/src/protocol/mcp-oauth/index.ts",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "bb7fbe38d35cb18c1deb678c4a34eb914be9f94f",
+    "final_sha": "cd04636465d0eaee996ba79030143ff730145c85",
+    "head_branch": "vn/cli-832-c3-sdk-local",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/CLI-832"
+    ],
+    "merged_at": "2026-06-19T22:05:43Z",
+    "pr_number": 15046,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15046",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "cd apps/cli && NODE_ENV=test npx vitest run src/services/mcp/McpService.test.ts src/services/mcp/oauth/core/driver.cimd.test.ts --coverage.enabled=false && cd ../../packages/droid-sdk-ext && npx vitest run tests/client.test.ts tests/ownership/public-surface.test.ts tests/repoint-characterization.test.ts --coverage.enabled=false && npm run typecheck"
+}

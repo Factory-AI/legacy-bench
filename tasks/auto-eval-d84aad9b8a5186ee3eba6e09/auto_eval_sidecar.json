@@ -1,0 +1,947 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-d84aad9b8a5186ee3eba6e09.json",
+  "changed_files": [
+    "packages/component-library/src/layout/SessionManager/SessionManager.tsx",
+    "packages/component-library/src/layout/SessionManager/types.ts",
+    "packages/frontend/src/features/sessions/modules/SessionManager.module.test.tsx",
+    "packages/frontend/src/features/sessions/modules/SessionManager.module.tsx",
+    "packages/frontend/src/features/settings/components/OrganizationSection.module.test.tsx",
+    "packages/frontend/src/features/settings/components/OrganizationSection.module.tsx",
+    "packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15141,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-d84aad9b8a5186ee3eba6e09",
+    "validator_command": "npm run test --workspace=@factory/component-library -- SessionManager.test.tsx && npm run test --workspace=@factory/frontend -- SessionManager.module.test.tsx OrganizationSection.module.test.tsx && npm run typecheck --workspace=@factory/component-library && npm run typecheck --workspace=@factory/frontend"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001814707/job/82875532431",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001814475/job/82875531745",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001814707/job/82875532881",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82875416367",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474085/job/82875203845",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474196/job/82875136586",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474211/job/82875118930",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474174/job/82875075311",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474072/job/82874785033",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474072/job/82874785043",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474211/job/82874651470",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474174/job/82874658222",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474196/job/82874639420",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474191/job/82874655313",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474191/job/82874655578",
+          "name": "test-cli-shard",
+          "state": "SKIPPED",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474196/job/82874639416",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635955",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635923",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635938",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635937",
+          "name": "desktop-e2e (6)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635925",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474130/job/82874643549",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635941",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635927",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874635919",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640565",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474130/job/82874643671",
+          "name": "smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474162/job/82874640267",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640633",
+          "name": "e2e-tests-mission",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640683",
+          "name": "e2e-tests-acp",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640960",
+          "name": "e2e-tests-exec-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640680",
+          "name": "e2e-tests-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640829",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640754",
+          "name": "e2e-tests",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640949",
+          "name": "git-ai-install-e2e",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874640672",
+          "name": "e2e-tests-exec",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474162/job/82874640548",
+          "name": "backend-slack-e2e",
+          "state": "SKIPPED",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474166/job/82874634644",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474160/job/82874635769",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474166/job/82874635050",
+          "name": "test-auto-update",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474160/job/82874636079",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474166/job/82874634794",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474178/job/82874628925",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474178/job/82874629370",
+          "name": "signal-build",
+          "state": "SKIPPED",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474085/job/82874586426",
+          "name": "qa-web",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474085/job/82874586974",
+          "name": "qa-cli",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474085/job/82874586872",
+          "name": "qa-backend",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474174/job/82874556382",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474172/job/82874572302",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474196/job/82874556371",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474191/job/82874556379",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874556212",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474211/job/82874556390",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474086/job/82874570402",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474066/job/82874555924",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474078/job/82874555978",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474082/job/82874556001",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474081/job/82874555981",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474069/job/82874555955",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474206/job/82874556251",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474095/job/82874555893",
+          "name": "visual",
+          "state": "SUCCESS",
+          "workflow": "Storybook Visual"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474056/job/82874555979",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474160/job/82874556131",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474048/job/82874555848",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474085/job/82874555962",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474162/job/82874556206",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474080/job/82874555946",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474130/job/82874556192",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474094/job/82874555904",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474128/job/82874556075",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474086/job/82874555960",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474068/job/82874555936",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474178/job/82874556106",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474166/job/82874556114",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474067/job/82874555880",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474062/job/82874555984",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474072/job/82874555935",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474106/job/82874556038",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474073/job/82874556019",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474070/job/82874555809",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474043/job/82874555650",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474172/job/82874556457",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474172/job/82874556831",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474075/job/82874555928",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474172/job/82874556675",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474172/job/82874556794",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474160/job/82874556524",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474149/job/82874556502",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001472539/job/82874552980",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28001474172/job/82874556700",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/BficDm9zpYFXk1hLdLHjqs9Qcsth",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/4TPoM2aXNbTczNN6fDuk6BsrpnxR",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/5f1GPbmCokLemQSZYqBtx6YdaDRW",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/1bb3c5b4-dfef-4444-b0e3-508e855422ba/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/1bb3c5b4-dfef-4444-b0e3-508e855422ba",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/QOL-3"
+      ],
+      "pr_description": "## Description\nPart 3 of the Sub Orgs quality-of-life work: relocates the active organization (tenant) selector out of the `SessionManager` sidebar and into the **General Settings** page.\n- Removes the `OrganizationContextPanel` (and its `OrganizationSelectorContent`/`OrganizationSelectorItem`/`OrganizationSelectorTrigger` styled components, dropdown trigger/button content helpers) from `SessionManager.tsx`, along with the related `currentOrganizationId`, `rootOrganizationName`, `activeOrganizationName`, `activeOrganizationOptions`, and `onSwitchActiveOrganization` props from `SessionManagerProps`.\n- Drops the corresponding active-organization state, derivation, and `handleSwitchActiveOrganization` handler from `SessionManager.module.tsx`, so the sidebar no longer owns tenant switching.\n- Adds a new `ActiveTenantSelector` to `OrganizationSection.module.tsx`, rendered inside the organization card. It shows a labeled `Select` of sub-organization options with an informational tooltip explaining tenant scoping, and only renders when more than one tenant option exists.\n- Wires the tenant-switching logic into `GeneralSettings.page.tsx`: it derives `activeOrganizationOptions` / `currentOrganizationId` from the org-user query, passes them to `OrganizationSectionModule`, and implements `handleSwitchActiveOrganization` (optimistic atom update, desktop `electronAPI.auth.setActiveOrganizationId` call, page reload, and rollback + error banner on failure).\n- Computes `canEditOrganization` (false for sub-orgs) and passes it through to the guarded `OrganizationSectionModule`.\n## Related Issue\nfixes PLT-423\n## Potential Risk & Impact\n- User-visible change to where tenant switching lives: the selector no longer appears in the sidebar and is now surfaced on the General Settings page. Users accustomed to the sidebar control will need to use Settings.\n- Switching a tenant continues to trigger a full `window.location.reload()`; on failure the selection is rolled back and an error banner is shown.\n## How Has This Been Tested?\n- Updated `OrganizationSection.module.test.tsx` with tests covering the new active tenant selector (tooltip copy rendered, correct selected value, and `onSwitchActiveOrganization` invoked on change).\n- Trimmed `SessionManager.module.test.tsx` to remove the obsolete sidebar tenant-switching test and mock props that no longer exist.\n<img width=\"1840\" height=\"1196\" alt=\"Screenshot 2026-06-22 at 8 42 48 PM\" src=\"https://github.com/user-attachments/assets/fca6d376-6c9b-4756-bb14-d1c7ce8f2802\" />\n## UI/UX Evidence\nSee screenshot above showing the active tenant selector on the General Settings page.\n## Backwards Compatibility\nN/A \u2014 frontend-only relocation of an existing control; no API, protocol, or persisted-data changes.\n## E2E Coverage\nN/A \u2014 covered by updated unit tests for `OrganizationSection` and `SessionManager` modules.\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Relocating the Active Tenant Switcher from the Sidebar to General Settings\n\nComparing nikita/so-qol-3 \u2192 dev\n\n## Overview\n\nThis change moves the sub-organization (\"active tenant\") switcher out of the left-hand `SessionManager` sidebar and into the Organization section of the General Settings page. Previously, an `OrganizationContextPanel` dropdown was embedded in the sidebar, requiring the shared `SessionManager` component-library component to carry organization-switching props and Radix dropdown styling. The new approach removes all of that surface area from the reusable component and instead surfaces a clearly labeled `ActiveTenantSelector` (a native-style `Select` with an explanatory tooltip) inside `OrganizationSectionModule`. The actual switching logic, setting the selected active organization atom, calling the desktop Electron auth bridge, and reloading the app, is relocated to `GeneralSettings.page.tsx`. This is primarily a UI relocation and refactor with no change to the underlying switch behavior (set atom, persist for desktop, reload, roll back on failure), and the corresponding tests are moved alongside the code.\n\n## Diagram\n\n```mermaid\ngraph TD\n    subgraph Before\n        A[SessionManager Sidebar] --> B[OrganizationContextPanel Dropdown]\n        B --> C[handleSwitchActiveOrganization in SessionManager.module]\n    end\n    subgraph After\n        D[General Settings Page] --> E[OrganizationSectionModule]\n        E --> F[ActiveTenantSelector Select + Tooltip]\n        F --> G[handleSwitchActiveOrganization in GeneralSettings.page]\n    end\n    C -.removed.-> G\n    G --> H[(selectedActiveOrganizationIdAtom)]\n    G --> I[Electron auth.setActiveOrganizationId]\n    G --> J[window.location.reload]\n```\n\n## Contents\n- **Section 1: Removing the Sidebar Organization Switcher** - Deleting the dropdown panel and styled components from the shared SessionManager\n- **Section 2: Trimming the SessionManager Props Contract** - Removing active-organization props from the component library types\n- **Section 3: Unwiring the Switch Logic from the Sessions Module** - Deleting the handler, atom usage, and derived org data\n- **Section 4: The New Active Tenant Selector** - Adding the Select-based switcher with tooltip guidance to Organization settings\n- **Section 5: Relocating Switch Logic to General Settings** - Wiring the handler, atom, and props on the settings page\n- **Section 6: Test Migration** - Moving and rewriting the relevant test coverage\n- **How It Fits Together** - End-to-end view of the relocated flow\n\n## Section 1: Removing the Sidebar Organization Switcher\n\n**Files**: `packages/component-library/src/layout/SessionManager/SessionManager.tsx`\n\nThe bulk of this change is the deletion of roughly 290 lines from the shared `SessionManager` component. The component no longer needs the Radix dropdown menu or the ellipsis-text helper, so those imports are dropped:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionManager.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/component-library/src/layout/SessionManager/SessionManager.tsx)\n```diff\n@@ -1,4 +1,3 @@\n-import * as DropdownMenu from '@radix-ui/react-dropdown-menu';\n import { type KeyboardEvent, memo, useRef, useState } from 'react';\n import styled, { css, keyframes } from 'styled-components';\n@@ -19,7 +18,6 @@\n   Skeleton,\n   ScrollArea,\n   Text,\n-  TextWithEllipsis,\n   Tooltip,\n```\n\nAll of the styled components (`OrganizationSelectorContent`, `OrganizationSelectorItem`, `OrganizationSelectorTrigger`, `OrganizationSelectorIconBox`, `OrganizationCheckSlot`) and the helper render functions (`OrganizationSelectorButtonContent`, `OrganizationSelectorButton`, and the main `OrganizationContextPanel`) are removed wholesale. `OrganizationContextPanel` had previously encapsulated the logic for deciding whether a switch was possible, deriving the display name from a slash-delimited org path, and rendering either an interactive Radix dropdown or a static disabled button:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionManager.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/component-library/src/layout/SessionManager/SessionManager.tsx)\n```diff\n@@ -454,287 +452,6 @@\n   );\n }\n \n-const OrganizationSelectorContent = styled(DropdownMenu.Content)`\n-  ...\n-`;\n-\n-function OrganizationContextPanel({ ... }) {\n-  const options = activeOrganizationOptions ?? [];\n-  if (options.length <= 1) {\n-    return null;\n-  }\n-  ...\n-  const canSwitch =\n-    Boolean(onSwitchActiveOrganization) &&\n-    (options.length > 1 ||\n-      Boolean(options[0] && options[0].id !== currentOrganizationId));\n-  ...\n-}\n```\n\nThe render site near the bottom of the component, where the panel was conditionally shown above the user profile when the sidebar was not collapsed, is also removed:\n\n#### [`packages/component-library/src/layout/SessionManager/SessionManager.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/component-library/src/layout/SessionManager/SessionManager.tsx)\n```diff\n@@ -1844,16 +1556,6 @@\n         ) : null}\n \n-        {!isCollapsed ? (\n-          <OrganizationContextPanel\n-            activeOrganizationName={activeOrganizationName}\n-            activeOrganizationOptions={activeOrganizationOptions}\n-            currentOrganizationId={currentOrganizationId}\n-            onSwitchActiveOrganization={onSwitchActiveOrganization}\n-            rootOrganizationName={rootOrganizationName}\n-          />\n-        ) : null}\n-\n         {/* User profile */}\n         <Box p=\"md\">\n```\n\nThe matching destructured props are also dropped from the `SessionManager` function signature (`currentOrganizationId`, `rootOrganizationName`, `activeOrganizationName`, `activeOrganizationOptions`, `onSwitchActiveOrganization`).\n\n**Refactoring** *Low risk*: Pure deletion of an unused-by-default UI path from a shared component; behavior is preserved by relocation rather than removal.\n\n## Section 2: Trimming the SessionManager Props Contract\n\n**Files**: `packages/component-library/src/layout/SessionManager/types.ts`\n\nWith the panel gone, the corresponding properties are removed from the public `SessionManagerProps` interface. The unrelated `workosOrganizationId` / `organizationOptions` / `onSwitchOrganization` props (used for the separate WorkOS org switcher) are intentionally retained.\n\n#### [`packages/component-library/src/layout/SessionManager/types.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/component-library/src/layout/SessionManager/types.ts)\n```diff\n@@ -182,11 +182,6 @@\n   onFeatureFlagsClick?: () => void;\n   debugMode?: boolean;\n   onDebugModeToggle?: (enabled: boolean) => void;\n-  currentOrganizationId?: string | null;\n-  rootOrganizationName?: string | null;\n-  activeOrganizationName?: string | null;\n-  activeOrganizationOptions?: OrganizationSwitchOption[];\n-  onSwitchActiveOrganization?: (organizationId: string) => void | Promise<void>;\n   workosOrganizationId?: string | null;\n```\n\n**Breaking Change** *Low risk*: These are optional props on a shared component; the only known consumer (`SessionManager.module.tsx`) is updated in the same change to stop passing them.\n\n## Section 3: Unwiring the Switch Logic from the Sessions Module\n\n**Files**: `packages/frontend/src/features/sessions/modules/SessionManager.module.tsx`\n\nThe frontend module that wraps the shared component no longer needs the active-organization atom or the derived organization data. The import of `selectedActiveOrganizationIdAtom` is removed, and the block that derived `subOrganizationOptions`, `activeOrganizationOptions`, `currentOrganizationId`, `activeOrganizationName`, and `rootOrganizationName` is deleted. Note that `workosOrganizationId` is preserved since it feeds the unrelated WorkOS switcher.\n\n#### [`packages/frontend/src/features/sessions/modules/SessionManager.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/sessions/modules/SessionManager.module.tsx)\n```diff\n@@ -125,25 +124,9 @@\n   const { data: orgUserResponse } = useQueryOrganizationUser();\n-  const [selectedActiveOrganizationId, setSelectedActiveOrganizationId] =\n-    useAtom(selectedActiveOrganizationIdAtom);\n   const organizationOptions = orgUserResponse?.data?.organizationMemberships;\n-  const subOrganizationOptions =\n-    orgUserResponse?.data?.subOrganizationMemberships ?? [];\n-  const activeOrganizationOptions =\n-    subOrganizationOptions.length > 1 ? subOrganizationOptions : undefined;\n-  const currentOrganizationId =\n-    orgUserResponse?.data?.organization?.id ??\n-    selectedActiveOrganizationId ??\n-    user?.organizationId;\n   const workosOrganizationId =\n     orgUserResponse?.data?.organization?.workosOrgId ?? user?.organizationId;\n-  const activeOrganizationName = ...\n-  const rootOrganizationName = ...\n```\n\nThe full `handleSwitchActiveOrganization` async handler, which optimistically set the atom, called the Electron auth bridge on desktop, reloaded, and rolled back on error, is removed from this module (it is reproduced verbatim in Section 5 on the settings page):\n\n#### [`packages/frontend/src/features/sessions/modules/SessionManager.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/sessions/modules/SessionManager.module.tsx)\n```diff\n@@ -771,34 +754,6 @@\n     window.location.reload();\n   };\n \n-  const handleSwitchActiveOrganization = async (organizationId: string) => {\n-    const previousSelectedActiveOrganizationId = selectedActiveOrganizationId;\n-    setSelectedActiveOrganizationId(organizationId);\n-    try {\n-      if (isDesktopApp()) { ... }\n-      window.location.reload();\n-    } catch (error) {\n-      setSelectedActiveOrganizationId(previousSelectedActiveOrganizationId);\n-      ...\n-    }\n-  };\n```\n\nFinally, the props passed into `<SessionManager>` are pruned to match the trimmed contract from Section 2:\n\n#### [`packages/frontend/src/features/sessions/modules/SessionManager.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/sessions/modules/SessionManager.module.tsx)\n```diff\n@@ -892,14 +847,11 @@\n       <SessionManager\n-        activeOrganizationName={activeOrganizationName}\n-        activeOrganizationOptions={activeOrganizationOptions}\n         canNavigateBack={canGoBack}\n         ...\n-        currentOrganizationId={currentOrganizationId}\n@@ -1002,7 +954,6 @@\n-        onSwitchActiveOrganization={handleSwitchActiveOrganization}\n         onSwitchOrganization={handleSwitchOrganization}\n@@ -1029,7 +980,6 @@\n-        rootOrganizationName={rootOrganizationName}\n```\n\n**Refactoring** *Low risk*: Removes now-dead logic from the sessions module; equivalent behavior is reintroduced on the settings page.\n\n## Section 4: The New Active Tenant Selector\n\n**Files**: `packages/frontend/src/features/settings/components/OrganizationSection.module.tsx`\n\nThe Organization settings card gains a new `ActiveTenantSelector` sub-component. New imports are pulled in to build it (`Box`, `Icon`, `Tooltip`), and a local `OrganizationSwitchOption` type plus three new props are added to `OrganizationSectionProps`:\n\n#### [`packages/frontend/src/features/settings/components/OrganizationSection.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/components/OrganizationSection.module.tsx)\n```diff\n@@ -15,16 +15,19 @@\n   ProfileCard,\n } from '@factory/component-library';\n import {\n+  Box,\n   Button,\n   ...\n+  Icon,\n   ...\n+  Tooltip,\n } from ...;\n@@ -42,16 +45,96 @@\n+interface OrganizationSwitchOption {\n+  id: string;\n+  name: string;\n+}\n+\n interface OrganizationSectionProps {\n   name: string;\n   companyInfo?: CompanyInfo;\n   canEdit: boolean;\n+  currentOrganizationId?: string | null;\n+  activeOrganizationOptions?: OrganizationSwitchOption[];\n+  onSwitchActiveOrganization?: (organizationId: string) => void | Promise<void>;\n }\n```\n\nThe selector renders only when there is more than one tenant option and a switch handler is provided. It displays an \"Active tenant\" label with a `help-circle` icon whose tooltip explains the semantics of switching (new work routing, per-tenant settings/limits/roles, and the warning that cloud sessions are tenant-scoped and won't persist). The change is guarded against switching to the already-selected value:\n\n#### [`packages/frontend/src/features/settings/components/OrganizationSection.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/components/OrganizationSection.module.tsx)\n<details>\n<summary>Show diff (56 lines)</summary>\n\n```diff\n@@ -42,16 +45,96 @@\n+function ActiveTenantSelector({\n+  currentOrganizationId,\n+  options,\n+  onSwitchActiveOrganization,\n+}: { ... }) {\n+  if (!options || options.length <= 1 || !onSwitchActiveOrganization) {\n+    return null;  // <-- Only show when multiple tenants are switchable\n+  }\n+\n+  const selectedValue = currentOrganizationId ?? options[0]?.id;\n+  if (!selectedValue) {\n+    return null;\n+  }\n+\n+  const tooltipContent = (\n+    <Flex direction=\"column\" gap=\"md\">\n+      <Text variant=\"body-3\">\n+        Choose the tenant for new work and org-scoped admin surfaces. Switching\n+        reloads Factory and moves you into that tenant.\n+      </Text>\n+      ...\n+      <Text variant=\"body-3\">\n+        Cloud sessions are tenant-scoped and will not persist when you switch.\n+      </Text>\n+    </Flex>\n+  );\n+\n+  return (\n+    <Flex direction=\"column\" gap=\"xs\" width=\"100%\">\n+      <Flex align=\"center\" gap=\"xs\">\n+        <Text variant=\"label-2\">Active tenant</Text>\n+        <Tooltip content={tooltipContent} maxWidth=\"320px\">\n+          <Icon color=\"muted\" name=\"help-circle\" size={14} />\n+        </Tooltip>\n+      </Flex>\n+      <Box width=\"100%\">\n+        <Select\n+          aria-label=\"Active tenant\"\n+          onValueChange={(organizationId) => {\n+            if (organizationId !== selectedValue) {  // <-- No-op on same value\n+              void onSwitchActiveOrganization(organizationId);\n+            }\n+          }}\n+          value={selectedValue}\n+        >\n+          {options.map((option) => (\n+            <SelectItem key={option.id} value={option.id}>\n+              {option.name}\n+            </SelectItem>\n+          ))}\n+        </Select>\n+      </Box>\n+    </Flex>\n+  );\n}\n```\n\n</details>\n\nThe selector is then rendered inside the organization card, directly beneath the existing `ProfileCard`:\n\n#### [`packages/frontend/src/features/settings/components/OrganizationSection.module.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/components/OrganizationSection.module.tsx)\n```diff\n@@ -129,6 +212,11 @@\n           <ProfileCard name={name} type=\"organization\" />\n+          <ActiveTenantSelector\n+            currentOrganizationId={currentOrganizationId}\n+            onSwitchActiveOrganization={onSwitchActiveOrganization}\n+            options={activeOrganizationOptions}\n+          />\n         </Flex>\n       </Card>\n```\n\n**UI/UX** *Low risk*: Replaces a sidebar dropdown with a labeled `Select` plus explanatory tooltip in settings, making the tenant-switch semantics far more discoverable. The tooltip clearly warns that cloud sessions will not persist across a switch.\n\n## Section 5: Relocating Switch Logic to General Settings\n\n**Files**: `packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx`\n\nThe page now owns the switching behavior that was removed from the sessions module. New imports bring in the `useAtom` hook, `logWarn`, `useAlertBanner`, and the `selectedActiveOrganizationIdAtom`:\n\n#### [`packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx)\n```diff\n@@ -1,3 +1,4 @@\n+import { useAtom } from 'jotai';\n import { useState } from 'react';\n@@ -17,10 +18,13 @@\n+import { logWarn } from '@factory/logging';\n import { isEnterpriseOrg } from '@factory/utils/organization/subscription/utils';\n \n+import { useAlertBanner } from '../../../app/alerts/useAlertBanner';\n import { MembershipContentController } from ...;\n import { useAuth } from '../../../auth/hooks/useAuth';\n+import { selectedActiveOrganizationIdAtom } from '../../../auth/selectedActiveOrganizationIdAtom';\n import { isDesktopApp } from ...;\n```\n\nThe page derives the tenant options (only when more than one sub-org membership exists), the current organization id, and a new `canEditOrganization` flag (false for sub-orgs):\n\n#### [`packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx)\n```diff\n@@ -51,12 +58,19 @@\n   const organization = meResponse?.data.organization;\n   const activeIntegrations = meResponse?.data.userProfile?.activeIntegrations;\n+  const subOrganizationOptions =\n+    meResponse?.data.subOrganizationMemberships ?? [];\n+  const activeOrganizationOptions =\n+    subOrganizationOptions.length > 1 ? subOrganizationOptions : undefined;\n+  const currentOrganizationId =\n+    organization?.id ?? selectedActiveOrganizationId ?? user?.organizationId;\n@@ -51,12 +58,19 @@\n   const canCloseOrganization =\n     !meResponse?.data.isSubOrg && !isEnterpriseOrg(organization ?? null);\n+  const canEditOrganization = !meResponse?.data.isSubOrg;\n```\n\nThe `handleSwitchActiveOrganization` handler is reproduced here with an added early return when the target equals the current org, then the same optimistic atom update, desktop Electron bridge call, reload, and error rollback with user-facing alert:\n\n#### [`packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx)\n```diff\n@@ -92,6 +106,38 @@\n+  const handleSwitchActiveOrganization = async (organizationId: string) => {\n+    if (organizationId === currentOrganizationId) {\n+      return;  // <-- Avoid redundant reload when already active\n+    }\n+\n+    const previousSelectedActiveOrganizationId = selectedActiveOrganizationId;\n+    setSelectedActiveOrganizationId(organizationId);\n+\n+    try {\n+      if (isDesktopApp()) {\n+        const response =\n+          await window.electronAPI?.auth.setActiveOrganizationId?.({\n+            organizationId,\n+          });\n+        if (response && !response.success) {\n+          throw new Error(response.error);\n+        }\n+      }\n+\n+      window.location.reload();\n+    } catch (error) {\n+      setSelectedActiveOrganizationId(previousSelectedActiveOrganizationId);  // <-- Roll back optimistic update\n+      logWarn('[GeneralSettings] Failed to switch active organization', {\n+        cause: error,\n+      });\n+      showError(\n+        error instanceof Error ? error : new Error('Unknown error'),\n+        'Failed to switch organization'\n+      );\n+    }\n+  };\n```\n\nBoth the `alternateContent` and `guardedContent` instances of `OrganizationSectionModule` (rendered via the `MembershipContentController`) are wired with the new props. Notably, the guarded (manager) variant's `canEdit` changes from a hardcoded `true` to the computed `canEditOrganization`:\n\n#### [`packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx)\n```diff\n@@ -104,16 +150,22 @@\n             alternateContent={\n               <OrganizationSectionModule\n+                activeOrganizationOptions={activeOrganizationOptions}\n                 canEdit={false}\n                 companyInfo={organization?.companyInfo}\n+                currentOrganizationId={currentOrganizationId}\n                 name={organization?.name ?? '\u2014'}\n+                onSwitchActiveOrganization={handleSwitchActiveOrganization}\n               />\n             }\n             guardedContent={\n               <OrganizationSectionModule\n-                canEdit\n+                activeOrganizationOptions={activeOrganizationOptions}\n+                canEdit={canEditOrganization}\n                 companyInfo={organization?.companyInfo}\n+                currentOrganizationId={currentOrganizationId}\n                 name={organization?.name ?? '\u2014'}\n+                onSwitchActiveOrganization={handleSwitchActiveOrganization}\n               />\n             }\n```\n\n**State Management** *Medium risk*: Switching triggers a full `window.location.reload()` and mutates the persisted `selectedActiveOrganizationIdAtom`; the optimistic update is rolled back on failure, but a successful desktop bridge call followed by an unexpected reload failure could leave state mid-transition.\n\n**Behavior** *Low risk*: The guarded `canEdit` becoming `canEditOrganization` correctly prevents sub-org members from editing org details, which is the intended sub-org quality-of-life adjustment.\n\n## Section 6: Test Migration\n\n**Files**: `packages/frontend/src/features/sessions/modules/SessionManager.module.test.tsx`, `packages/frontend/src/features/settings/components/OrganizationSection.module.test.tsx`\n\nThe sessions module test loses its active-organization coverage. The `selectedActiveOrganizationIdAtom` import, the `mockSetSelectedActiveOrganizationId` hoisted mock, the `switch-active-organization` button in the mocked `SessionManager`, the `onSwitchActiveOrganization` prop type, and the entire \"sets active organization before reloading without invalidating queries\" test are all removed. The `useAtom` mock is simplified to always return the expanded panel state:\n\n#### [`packages/frontend/src/features/sessions/modules/SessionManager.module.test.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/sessions/modules/SessionManager.module.test.tsx)\n```diff\n@@ -72,14 +65,10 @@\n beforeEach(() => {\n-  mockSetSelectedActiveOrganizationId.mockClear();\n-  mockUseAtom.mockImplementation((atom) => {\n-    if (atom === selectedActiveOrganizationIdAtom) {\n-      return [null, mockSetSelectedActiveOrganizationId];\n-    }\n-    return [true, vi.fn()];\n-  });\n+  mockUseAtom.mockImplementation(() =>\n+    [true, vi.fn()]\n+  );\n });\n```\n\nOn the settings side, new coverage is added for the relocated UI. The test file mocks `@factory/core-ui` to render `Select`/`SelectItem` as native `<select>`/`<option>` elements and `Tooltip` so its content is queryable, then asserts the selector reflects the current org and that picking a new option invokes the handler:\n\n#### [`packages/frontend/src/features/settings/components/OrganizationSection.module.test.tsx`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-3/packages/frontend/src/features/settings/components/OrganizationSection.module.test.tsx)\n```diff\n@@ -76,4 +125,55 @@\n+  it('should switch active tenant when a new tenant is selected', () => {\n+    const onSwitchActiveOrganization = vi.fn();\n+    renderWithProviders(\n+      <OrganizationSectionModule\n+        activeOrganizationOptions={[\n+          { id: 'root-org-id', name: 'Root Org' },\n+          { id: 'sub-org-id', name: 'Root Org/Apps' },\n+        ]}\n+        ...\n+        currentOrganizationId=\"root-org-id\"\n+        onSwitchActiveOrganization={onSwitchActiveOrganization}\n+      />\n+    );\n+    fireEvent.change(screen.getByRole('combobox', { name: 'Active tenant' }), {\n+      target: { value: 'sub-org-id' },\n+    });\n+    expect(onSwitchActiveOrganization).toHaveBeenCalledWith('sub-org-id');\n+  });\n```\n\nA companion test verifies the tooltip copy (the \"moves you into that tenant\", \"usage limits, members, and roles can differ\", and \"cloud sessions are tenant-scoped\" strings) is present.\n\n**Testing** *Low risk*: Coverage tracks the code's relocation; the switch behavior remains under test, now at the settings layer.\n\n## How It Fits Together\n\nThe story is a clean relocation. Section 1 and Section 2 strip the embedded `OrganizationContextPanel` and its props out of the shared `SessionManager` component-library, and Section 3 removes the matching atom usage, derived organization data, and `handleSwitchActiveOrganization` handler from the `SessionManager.module` that previously fed it. That same switching capability is reconstructed downstream: Section 5's `GeneralSettings.page` re-derives the tenant options and current org id, owns the `handleSwitchActiveOrganization` handler (optimistic atom write \u2192 desktop bridge \u2192 reload \u2192 rollback on error), and passes everything into `OrganizationSectionModule`. There, the Section 4 `ActiveTenantSelector` renders the user-facing trigger, a labeled `Select` with a tooltip that explains the consequences of switching tenants.\n\nThe end-to-end flow now reads: a user opens General Settings, sees the \"Active tenant\" selector in the Organization card, picks a different tenant, and the page's handler persists the choice and reloads Factory into that tenant's context. Section 6 keeps the test suite aligned, dropping the sidebar-era assertions and adding settings-page coverage for both the selector's value binding and its switch callback. The net effect is a more discoverable, better-explained tenant switcher with no change to the underlying switch mechanics.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Clear active tenant id when switching WorkOS org\n\nNow that active tenant selection is persisted (\"active-organization-id\") and sent via the active-organization header, switching the root organization via `onSwitchOrganization` can carry an org id from the previous root into the next reload, which forces backend fallback and can add an extra loading/sync cycle. Clearing `selectedActiveOrganizationIdAtom` (set to `null`) before `switchToOrganization` avoids cross-org leakage and reduces warning noise.",
+          "diff_hunk": "@@ -1002,7 +954,6 @@ export function SessionManagerModule({\n           );\n           void navigate({ to: AppRoutes.settings.support });\n         }}\n-        onSwitchActiveOrganization={handleSwitchActiveOrganization}\n         onSwitchOrganization={handleSwitchOrganization}",
+          "line": 962,
+          "path": "packages/frontend/src/features/sessions/modules/SessionManager.module.tsx",
+          "start_line": null
+        },
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P2] Make tenant selector reflect selection immediately\n\n`currentOrganizationId` currently prefers `organization?.id` over `selectedActiveOrganizationId`, so after selecting a new tenant the Select stays controlled by the old id until the reload finishes (especially noticeable on desktop while IPC runs). Prefer the atom first so the UI updates immediately once `setSelectedActiveOrganizationId` runs.\n\n```suggestion\n  const currentOrganizationId =\n    selectedActiveOrganizationId ?? organization?.id ?? user?.organizationId;\n```",
+          "diff_hunk": "@@ -44,19 +48,29 @@ const USER_APP_INTEGRATION_TYPES = [IntegrationType.NOTION] as const;\n export function GeneralSettingsPage() {\n   const { user } = useAuth();\n   const { data: meResponse } = useQueryOrganizationUser();\n+  const { showError } = useAlertBanner();\n+  const [selectedActiveOrganizationId, setSelectedActiveOrganizationId] =\n+    useAtom(selectedActiveOrganizationIdAtom);\n   const startIntegration = useStartIntegration();\n   const { open } = useIntegrationModal();\n   const [showCloseOrganizationModal, setShowCloseOrganizationModal] =\n     useState(false);\n \n   const organization = meResponse?.data.organization;\n   const activeIntegrations = meResponse?.data.userProfile?.activeIntegrations;\n+  const subOrganizationOptions =\n+    meResponse?.data.subOrganizationMemberships ?? [];\n+  const activeOrganizationOptions =\n+    subOrganizationOptions.length > 1 ? subOrganizationOptions : undefined;\n+  const currentOrganizationId =",
+          "line": 65,
+          "path": "packages/frontend/src/features/settings/pages/GeneralSettings.page.tsx",
+          "start_line": null
+        },
+        {
+          "author": "factory-austin",
+          "body": "curious what the intent is between using tenant vs sub-organization? ",
+          "diff_hunk": "@@ -42,16 +45,96 @@ function inferTaxIdType(country?: string): string {\n   return DEFAULT_TAX_ID_TYPE_BY_COUNTRY[normalized] || 'us_ein';\n }\n \n+interface OrganizationSwitchOption {\n+  id: string;\n+  name: string;\n+}\n+\n interface OrganizationSectionProps {\n   name: string;\n   companyInfo?: CompanyInfo;\n   canEdit: boolean;\n+  currentOrganizationId?: string | null;\n+  activeOrganizationOptions?: OrganizationSwitchOption[];\n+  onSwitchActiveOrganization?: (organizationId: string) => void | Promise<void>;\n+}\n+\n+function ActiveTenantSelector({\n+  currentOrganizationId,\n+  options,\n+  onSwitchActiveOrganization,\n+}: {\n+  currentOrganizationId?: string | null;\n+  options?: OrganizationSwitchOption[];\n+  onSwitchActiveOrganization?: (organizationId: string) => void | Promise<void>;\n+}) {\n+  if (!options || options.length <= 1 || !onSwitchActiveOrganization) {\n+    return null;\n+  }\n+\n+  const selectedValue = currentOrganizationId ?? options[0]?.id;\n+  if (!selectedValue) {\n+    return null;\n+  }\n+\n+  const tooltipContent = (\n+    <Flex direction=\"column\" gap=\"md\">\n+      <Text variant=\"body-3\">\n+        Choose the tenant for new work and org-scoped admin surfaces. Switching",
+          "line": null,
+          "path": "packages/frontend/src/features/settings/components/OrganizationSection.module.tsx",
+          "start_line": null
+        },
+        {
+          "author": "nikitalilichenko",
+          "body": "i feel like sub organization is a pretty heavy term. but honestly maybe we stay consistent.",
+          "diff_hunk": "@@ -42,16 +45,96 @@ function inferTaxIdType(country?: string): string {\n   return DEFAULT_TAX_ID_TYPE_BY_COUNTRY[normalized] || 'us_ein';\n }\n \n+interface OrganizationSwitchOption {\n+  id: string;\n+  name: string;\n+}\n+\n interface OrganizationSectionProps {\n   name: string;\n   companyInfo?: CompanyInfo;\n   canEdit: boolean;\n+  currentOrganizationId?: string | null;\n+  activeOrganizationOptions?: OrganizationSwitchOption[];\n+  onSwitchActiveOrganization?: (organizationId: string) => void | Promise<void>;\n+}\n+\n+function ActiveTenantSelector({\n+  currentOrganizationId,\n+  options,\n+  onSwitchActiveOrganization,\n+}: {\n+  currentOrganizationId?: string | null;\n+  options?: OrganizationSwitchOption[];\n+  onSwitchActiveOrganization?: (organizationId: string) => void | Promise<void>;\n+}) {\n+  if (!options || options.length <= 1 || !onSwitchActiveOrganization) {\n+    return null;\n+  }\n+\n+  const selectedValue = currentOrganizationId ?? options[0]?.id;\n+  if (!selectedValue) {\n+    return null;\n+  }\n+\n+  const tooltipContent = (\n+    <Flex direction=\"column\" gap=\"md\">\n+      <Text variant=\"body-3\">\n+        Choose the tenant for new work and org-scoped admin surfaces. Switching",
+          "line": null,
+          "path": "packages/frontend/src/features/settings/components/OrganizationSection.module.tsx",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "54d43037a782354226ac389480ac9a97454cc4ed",
+    "final_sha": "f4a87890b16b00067f7e4f9589f8d8529d2f42bf",
+    "head_branch": "nikita/so-qol-3",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/QOL-3"
+    ],
+    "merged_at": "2026-06-23T04:17:09Z",
+    "pr_number": 15141,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15141",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "npm run test --workspace=@factory/component-library -- SessionManager.test.tsx && npm run test --workspace=@factory/frontend -- SessionManager.module.test.tsx OrganizationSection.module.test.tsx && npm run typecheck --workspace=@factory/component-library && npm run typecheck --workspace=@factory/frontend"
+}

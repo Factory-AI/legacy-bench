@@ -1,0 +1,1228 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-ec4ded93e70879e7cc31d709.json",
+  "changed_files": [
+    "apps/cli/src/controllers/SessionController.test.ts",
+    "apps/cli/src/controllers/SessionController.ts",
+    "apps/cli/src/core/AgentLoop.integration.test.ts",
+    "apps/cli/src/core/AgentLoop.test.ts",
+    "apps/cli/src/core/AgentLoop.ts",
+    "apps/cli/src/exec/streamingJsonRpcExecRunner.test.ts",
+    "apps/cli/src/exec/streamingJsonRpcExecRunner.ts",
+    "apps/cli/src/hooks/compaction/CompactionManager.test.ts",
+    "apps/cli/src/hooks/compaction/CompactionManager.ts",
+    "apps/cli/src/services/SessionService.ts",
+    "apps/cli/src/services/daemon/InProcessDaemonRuntime.test.ts",
+    "apps/cli/src/services/daemon/InProcessDaemonRuntime.ts",
+    "apps/cli/src/utils/systemInfo.test.ts",
+    "apps/cli/src/utils/systemInfo.ts",
+    "packages/daemon-core/src/server/handlers/droid-request-handler.test.ts",
+    "packages/daemon-core/src/server/handlers/droid-request-handler.ts",
+    "packages/droid-sdk-ext/src/protocol/droid/schemas/client.ts",
+    "packages/droid-sdk-ext/src/protocol/droid/schemas/constants.ts",
+    "packages/droid-sdk-ext/tests/schemas.test.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15072,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-ec4ded93e70879e7cc31d709",
+    "validator_command": "cd apps/cli && NODE_ENV=test npx vitest run src/controllers/SessionController.test.ts src/core/AgentLoop.integration.test.ts src/core/AgentLoop.test.ts src/exec/streamingJsonRpcExecRunner.test.ts src/hooks/compaction/CompactionManager.test.ts src/services/daemon/InProcessDaemonRuntime.test.ts src/utils/systemInfo.test.ts --coverage.enabled=false && cd ../../packages/daemon-core && npx vitest run src/server/handlers/droid-request-handler.test.ts --coverage.enabled=false && cd ../droid-sdk-ext && npx vitest run tests/schemas.test.ts --coverage.enabled=false"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27925547639/job/82627174133",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27925547759/job/82627174281",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27925547639/job/82627174358",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27885469989/job/82520041507",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27885469993/job/82520041606",
+          "name": "droid",
+          "state": "SKIPPED",
+          "workflow": "Droid Tag"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448683726",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448677718",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773678/job/82448617944",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773684/job/82448602985",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773603/job/82448598567",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773663/job/82448576738",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773681/job/82448466532",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773664/job/82448463979",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773669/job/82448460961",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773615/job/82448433075",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773615/job/82448433070",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773679/job/82448394755",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773688/job/82448394735",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773668/job/82448392017",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773678/job/82448374253",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773625/job/82448376802",
+          "name": "check-protocol-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773678/job/82448374252",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773669/job/82448374296",
+          "name": "test-auto-update (development)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773669/job/82448374302",
+          "name": "test-auto-update (production)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773669/job/82448374655",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773664/job/82448356773",
+          "name": "test-cli-shard (4)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773684/job/82448348612",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773681/job/82448356224",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773664/job/82448356777",
+          "name": "test-cli-shard (1)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773664/job/82448356772",
+          "name": "test-cli-shard (3)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773664/job/82448356776",
+          "name": "test-cli-shard (2)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338856",
+          "name": "git-ai-install-e2e (macos, blacksmith-6vcpu-macos-latest)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348244",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348261",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348265",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348257",
+          "name": "desktop-e2e (6)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348239",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348245",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348242",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448348240",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338892",
+          "name": "e2e-tests-windows (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338923",
+          "name": "e2e-tests-windows (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338895",
+          "name": "e2e-tests-windows (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338904",
+          "name": "e2e-tests-windows (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338893",
+          "name": "e2e-tests-windows (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773688/job/82448344156",
+          "name": "smoke",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338896",
+          "name": "e2e-tests-windows (14)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338899",
+          "name": "e2e-tests-windows (11)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338905",
+          "name": "e2e-tests-windows (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338889",
+          "name": "e2e-tests-windows (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338900",
+          "name": "e2e-tests-windows (12)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338910",
+          "name": "e2e-tests-windows (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338911",
+          "name": "e2e-tests-windows (13)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338908",
+          "name": "e2e-tests-windows (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338858",
+          "name": "e2e-tests-exec-windows",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338887",
+          "name": "e2e-tests-windows (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338859",
+          "name": "git-ai-install-e2e (windows, blacksmith-4vcpu-windows-2025)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773668/job/82448340934",
+          "name": "signal-build",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338907",
+          "name": "e2e-tests (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338854",
+          "name": "e2e-tests-acp",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338868",
+          "name": "e2e-tests (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338903",
+          "name": "e2e-tests (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338872",
+          "name": "e2e-tests (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338894",
+          "name": "e2e-tests (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338909",
+          "name": "e2e-tests (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773679/job/82448340022",
+          "name": "pack-smoke",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338846",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338861",
+          "name": "git-ai-install-e2e (linux, blacksmith-4vcpu-ubuntu-2404)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338848",
+          "name": "e2e-tests-exec",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338853",
+          "name": "e2e-tests-mission",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773663/job/82448340346",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338906",
+          "name": "e2e-tests (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338901",
+          "name": "e2e-tests (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338864",
+          "name": "e2e-tests (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448338867",
+          "name": "e2e-tests (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773603/job/82448315193",
+          "name": "qa-cli",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773603/job/82448315457",
+          "name": "qa-backend",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773603/job/82448315398",
+          "name": "qa-web",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773662/job/82448296230",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773669/job/82448296257",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773688/job/82448296263",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773684/job/82448296307",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773623/job/82448305103",
+          "name": "update-baseline",
+          "state": "SKIPPED",
+          "workflow": "CLI Performance Profile"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773664/job/82448296231",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773625/job/82448296082",
+          "name": "generate-base-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773679/job/82448303609",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773602/job/82448295944",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773678/job/82448296243",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773681/job/82448296218",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773605/job/82448296095",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773607/job/82448296047",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773612/job/82448296027",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773624/job/82448296062",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773626/job/82448296115",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773668/job/82448296145",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773663/job/82448296130",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773625/job/82448296053",
+          "name": "generate-head-manifest",
+          "state": "SUCCESS",
+          "workflow": "Protocol Manifest"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773603/job/82448296060",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773637/job/82448296063",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773593/job/82448296025",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448296179",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773595/job/82448296007",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773623/job/82448296147",
+          "name": "cli-perf",
+          "state": "SUCCESS",
+          "workflow": "CLI Performance Profile"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773679/job/82448296212",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773596/job/82448295968",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773615/job/82448296013",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773594/job/82448295990",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773610/job/82448296080",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773630/job/82448296121",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773604/job/82448296104",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773636/job/82448296069",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773635/job/82448296098",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773588/job/82448295933",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773600/job/82448296199",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773633/job/82448296192",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773676/job/82448301984",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773687/job/82448302242",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773635/job/82448296402",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773687/job/82448296948",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773687/job/82448296915",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773687/job/82448296926",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773687/job/82448296795",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857773687/job/82448296916",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27857772390/job/82448294240",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/D8v5jbVy95t4Qc8wSHLpDx2JUNAc",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/96EUsd76BpT8Peb17HttHaC7mctx",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/A8bMoztVE5c3FLNM2acUu5etpzHB",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/38a97bbf-cada-43d0-a030-ea689f8e01f0/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/38a97bbf-cada-43d0-a030-ea689f8e01f0",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [],
+      "pr_description": "## Description\r\n\r\nMakes the \"how to enter a mission\" hint in the system reminder surface-aware. A `sessionOriginHint` is now plumbed through the `LoadSession` flow (client schema \u2192 daemon handler \u2192 worker `SessionController.loadSession` \u2192 `SessionService`) so the worker knows which client surface a session belongs to. `formatSystemReminder` then renders the appropriate guidance:\r\n\r\n- **TUI** (`cli_tui`): \"run the `/missions` slash command\"\r\n- **Desktop / Web**: \"open Mission Control, or select Mission mode from the mode dropdown in the chat input\"\r\n- **Headless / delegated surfaces** (`cli_exec`, `cli_acp`, Slack, Linear, unknown): hint suppressed\r\n\r\nThe daemon derives the origin from the connection's tracing surface when no explicit hint is supplied, and the in-process daemon defaults `LoadSession` to `cli_tui`. The new-session (`CreateSession`) origin path already existed; this brings the load path to parity.\r\n\r\n<img width=\"1194\" height=\"795\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c86e869e-f3e0-4be7-b7bf-352ac45e899d\" />\r\n\r\n<img width=\"859\" height=\"568\" alt=\"image\" src=\"https://github.com/user-attachments/assets/04d289a3-1591-4d67-aeaa-6c803f8c46d3\" />\r\n\r\n## Related Issue\r\n\r\nFixes AC-509\r\n\r\n## Potential Risk & Impact\r\n\r\n- Behavior change: the mission hint was previously shown unconditionally for non-mission sessions; it is now gated on a recognized UI surface. For surfaces where the origin cannot be resolved (e.g. an external client that does not set `tracing.app`), the hint is intentionally suppressed.\r\n- `sessionOriginHint` is an optional schema field, so the change is backward compatible with older clients.\r\n- No runtime impact on non-CLI workspaces.\r\n\r\n## How Has This Been Tested?\r\n\r\n- `npm run test` for `@factory/cli` (574 tests across the 7 affected files, incl. the new surface-matrix tests in `systemInfo.test.ts` and origin-forwarding tests in `InProcessDaemonRuntime`/`SessionController`/`droid-request-handler`), `@factory/daemon-core`, and `@factory/droid-sdk-ext` \u2014 all passing.\r\n- `npm run typecheck` for the three workspaces: the only failures are two pre-existing `Buffer`/`BodyInit` errors in `wiki-upload/handler.ts` and `slack-post-file-cli.ts`, unrelated to this change.\r\n- Lint was not runnable locally (`eslint-plugin-factory` not installed in this environment); CI will cover it.\r\n\r\n\r\n\r\n---\r\n\r\n<!-- FACTORY_SEMANTIC_DIFF_START -->\r\n<details>\r\n<summary>Semantic Diff</summary>\r\n\r\n# Surface-Aware Mission Entry Hint\r\n\r\n**Comparing `luke/surface-mission-hint` \u2192 `dev`**\r\n\r\n## Overview\r\n\r\nThis change threads a \"session origin\" (the client surface a session belongs to: TUI, desktop, web, etc.) through the session load pipeline so that the system reminder can render a mission-entry hint tailored to where the user is actually working. Previously, the system reminder always told users to run the `/missions` slash command, which is only correct in the CLI TUI. Now the worker receives a `sessionOriginHint` on `loadSession`, stores it in `SessionService`, and `formatSystemReminder` uses it to choose between the TUI hint, a Mission Control / chat-input hint (desktop and web), or no hint at all (headless CLI, delegations, unknown origins, or while already inside a mission). The origin is sourced two ways: the daemon request handler derives it from the connection's tracing metadata (with an explicit hint taking precedence), and the in-process runtime defaults it to `cli_tui`. The change is plumbing-heavy, touching the protocol schema, daemon handler, runtime, controller, service, and the two places that build system reminders (`AgentLoop` and `CompactionManager`), with extensive test coverage at each layer.\r\n\r\n## Diagram\r\n\r\n```mermaid\r\ngraph TD\r\n    subgraph Client_Surface\r\n        A[Desktop / Web / TUI Client] -->|loadSession + tracingMetadata| B[DroidRequestHandler]\r\n    end\r\n    subgraph Daemon\r\n        B -->|getSessionOriginHintForLoad| C{Explicit hint?}\r\n        C -->|yes| E[Use explicit hint]\r\n        C -->|no| D[deriveSessionOriginFromContextSurface]\r\n        D --> F[sessionOriginHint]\r\n        E --> F\r\n    end\r\n    subgraph Worker_Process\r\n        F -->|LoadSessionRequestParams| G[InProcessDaemonRuntime]\r\n        G -->|defaults to cli_tui| H[SessionController.loadSession]\r\n        H -->|setCurrentSessionOrigin| I[SessionService]\r\n        I -->|getCurrentSessionOrigin| J[formatSystemReminder]\r\n        J --> K{renderMissionHint}\r\n        K -->|cli_tui| L[/missions slash command hint/]\r\n        K -->|desktop / web| M[Mission Control / chat input hint]\r\n        K -->|other / undefined / in mission| N[no hint]\r\n    end\r\n```\r\n\r\n## Contents\r\n\r\n- **Section 1: Protocol Schema** - New `sessionOriginHint` field on the load-session request params\r\n- **Section 2: Daemon Request Handler** - Derives origin from tracing surface, prefers explicit hint\r\n- **Section 3: In-Process Runtime** - Defaults the origin hint to `cli_tui` when spawning/reusing clients\r\n- **Section 4: Session Controller & Service** - Stores origin on create/load and exposes get/set accessors\r\n- **Section 5: Surface-Aware Reminder Rendering** - `renderMissionHint` chooses the per-surface mission hint\r\n- **Section 6: Reminder Call Sites** - `AgentLoop` and `CompactionManager` pass the origin through\r\n- **How It Fits Together** - End-to-end origin flow from client to rendered hint\r\n\r\n## Section 1: Protocol Schema\r\n\r\n**Files:** `packages/droid-sdk-ext/src/protocol/droid/schemas/client.ts`\r\n\r\nThe contract starts at the wire schema. A new optional `sessionOriginHint` is added to `LoadSessionRequestParamsSchema`, validated against the existing `SessionOrigin` enum. This is the single source of truth that lets the worker know which surface a load originates from so it can tailor surface-specific guidance.\r\n\r\n#### [`packages/droid-sdk-ext/src/protocol/droid/schemas/client.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/packages/droid-sdk-ext/src/protocol/droid/schemas/client.ts)\r\n```diff\r\n@@ -215,6 +215,9 @@\r\n   loadAllMessages: z.boolean().optional(),\r\n   // OAuth callback URI for MCP auth relay (set by frontend based on web vs desktop client)\r\n   mcpOAuthCallbackUri: z.string().optional(),\r\n+  // Client surface this load originates from (TUI, desktop, web, ...). Lets the\r\n+  // worker tailor surface-specific guidance (e.g. how to enter a mission).\r\n+  sessionOriginHint: z.nativeEnum(SessionOrigin).optional(),  // <-- optional, backward compatible\r\n });\r\n```\r\n\r\nBecause the field is `.optional()`, older clients that omit it remain valid; the receiving layers supply sensible defaults.\r\n\r\n**Breaking Change** *Low risk*: Adding an optional schema field is backward compatible; existing callers continue to validate.\r\n\r\n## Section 2: Daemon Request Handler\r\n\r\n**Files:** `packages/daemon-core/src/server/handlers/droid-request-handler.ts`, `packages/daemon-core/src/server/handlers/droid-request-handler.test.ts`\r\n\r\nThe daemon is responsible for figuring out which surface a load came from when the client doesn't say so explicitly. Two new helpers handle this. `deriveSessionOriginFromContextSurface` maps the connection's tracing metadata `app` value through the existing `CLIENT_UI_SURFACE_TO_SESSION_ORIGIN` map, returning `undefined` for unrecognized surfaces.\r\n\r\n#### [`packages/daemon-core/src/server/handlers/droid-request-handler.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/packages/daemon-core/src/server/handlers/droid-request-handler.ts)\r\n```diff\r\n@@ -1070,6 +1071,40 @@\r\n+  private deriveSessionOriginFromContextSurface(\r\n+    context: IAuthedDaemonConnection\r\n+  ): SessionOrigin | undefined {\r\n+    const app = context.tracingMetadata?.app;\r\n+    if (app !== undefined) {\r\n+      const origin = CLIENT_UI_SURFACE_TO_SESSION_ORIGIN.get(app);\r\n+      if (origin !== undefined) {\r\n+        return origin;\r\n+      }\r\n+    }\r\n+    return undefined;  // <-- non-UI / unknown surfaces get no hint\r\n+  }\r\n```\r\n\r\n`getSessionOriginHintForLoad` layers precedence on top: an explicit `sessionOriginHint` in the request params wins, otherwise it falls back to the derived tracing surface. This matters because load params (unlike create params) carry no `sessionSource`.\r\n\r\n```diff\r\n@@ -1070,6 +1071,40 @@\r\n+  private getSessionOriginHintForLoad(\r\n+    context: IAuthedDaemonConnection,\r\n+    params: DaemonLoadSessionRequest['params']\r\n+  ): SessionOrigin | undefined {\r\n+    if (params.sessionOriginHint) {\r\n+      return params.sessionOriginHint;  // <-- explicit hint takes precedence\r\n+    }\r\n+    return this.deriveSessionOriginFromContextSurface(context);\r\n+  }\r\n```\r\n\r\nThe resolved hint is computed once at the top of the load handler and forwarded into every `createDroidClientForLoadSession` path, including the retry path and the two recovery paths that spawn a fresh client.\r\n\r\n```diff\r\n@@ -3095,6 +3130,10 @@\r\n     const sessionId = typedParams.sessionId;\r\n+    const sessionOriginHint = this.getSessionOriginHintForLoad(\r\n+      context,\r\n+      typedParams\r\n+    );\r\n@@ -420,6 +420,7 @@\r\n   loadAllMessages?: boolean;\r\n   mcpOAuthCallbackUri?: string;\r\n+  sessionOriginHint?: SessionOrigin;\r\n@@ -3594,6 +3638,7 @@\r\n       const { client: newClient } = await this.createDroidClientForLoadSession({\r\n         sessionId,\r\n         mcpServers: [],\r\n+        sessionOriginHint: this.deriveSessionOriginFromContextSurface(context),\r\n```\r\n\r\nThe accompanying tests assert all three branches: derivation from a `Desktop` tracing surface, explicit hint (`CliTui`) overriding a `Web` surface, and `undefined` for an `unknown-app` surface.\r\n\r\n#### [`packages/daemon-core/src/server/handlers/droid-request-handler.test.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/packages/daemon-core/src/server/handlers/droid-request-handler.test.ts)\r\n```diff\r\n@@ -2167,6 +2167,89 @@\r\n+      it('prefers an explicit sessionOriginHint over the tracing surface on load', async () => {\r\n+        await loadExistingSessionWithContext(\r\n+          'load-origin-explicit',\r\n+          createLoadTracingContext(SessionOrigin.Web),\r\n+          { sessionOriginHint: SessionOrigin.CliTui }\r\n+        );\r\n+        expect(mockClient.loadSession).toHaveBeenCalledWith(\r\n+          expect.objectContaining({ sessionOriginHint: SessionOrigin.CliTui })\r\n+        );\r\n+      });\r\n```\r\n\r\n**Network** *Low risk*: The origin is derived from already-present connection tracing metadata; no new data is collected from the client beyond the optional hint.\r\n\r\n## Section 3: In-Process Runtime\r\n\r\n**Files:** `apps/cli/src/services/daemon/InProcessDaemonRuntime.ts`, `apps/cli/src/services/daemon/InProcessDaemonRuntime.test.ts`\r\n\r\nThe in-process runtime backs the CLI TUI, where there is no remote tracing surface to derive from. Both code paths (spawning a new process and reusing an existing client) default the hint to `SessionOrigin.CliTui` when the caller doesn't provide one.\r\n\r\n#### [`apps/cli/src/services/daemon/InProcessDaemonRuntime.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/services/daemon/InProcessDaemonRuntime.ts)\r\n```diff\r\n@@ -890,6 +890,7 @@\r\n         loadAllMessages: params.loadAllMessages,\r\n         mcpOAuthCallbackUri: params.mcpOAuthCallbackUri,\r\n+        sessionOriginHint: params.sessionOriginHint ?? SessionOrigin.CliTui,  // <-- TUI default\r\n@@ -975,6 +976,7 @@\r\n           loadAllMessages: params.loadAllMessages,\r\n           mcpOAuthCallbackUri: params.mcpOAuthCallbackUri,\r\n+          sessionOriginHint: params.sessionOriginHint ?? SessionOrigin.CliTui,\r\n```\r\n\r\nNew tests confirm `cli_tui` is forwarded in both the spawn-new and reuse-existing-client scenarios.\r\n\r\n#### [`apps/cli/src/services/daemon/InProcessDaemonRuntime.test.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/services/daemon/InProcessDaemonRuntime.test.ts)\r\n```diff\r\n@@ -1150,6 +1150,32 @@\r\n+    it('forwards a TUI session origin hint when spawning a new process', async () => {\r\n+      mockClientLoadSession.mockResolvedValue(makeLoadResult(sessionId));\r\n+      await client.loadSession({ sessionId } as ...);\r\n+      expect(mockClientLoadSession).toHaveBeenCalledWith(\r\n+        expect.objectContaining({ sessionOriginHint: 'cli_tui' })\r\n+      );\r\n+    });\r\n```\r\n\r\n## Section 4: Session Controller & Service\r\n\r\n**Files:** `apps/cli/src/controllers/SessionController.ts`, `apps/cli/src/services/SessionService.ts`, `apps/cli/src/controllers/SessionController.test.ts`, `apps/cli/src/exec/streamingJsonRpcExecRunner.ts`, `apps/cli/src/exec/streamingJsonRpcExecRunner.test.ts`\r\n\r\nInside the worker, the controller is where the hint becomes session state. `LoadSessionParams` gains the optional `sessionOriginHint`, and both `createSession` and `loadSession` derive the runtime origin and persist it via the new `setCurrentSessionOrigin`.\r\n\r\n#### [`apps/cli/src/controllers/SessionController.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/controllers/SessionController.ts)\r\n```diff\r\n@@ -186,6 +186,8 @@\r\n   sessionId: string;\r\n   loadAllMessages?: boolean;\r\n+  /** Client surface this load originates from (TUI, desktop, web, ...). */\r\n+  sessionOriginHint?: SessionOrigin;\r\n@@ -585,6 +588,11 @@\r\n   async loadSession(params: LoadSessionParams): Promise<LoadedSessionResult> {\r\n     const sessionService = getSessionService();\r\n+    sessionService.setCurrentSessionOrigin(\r\n+      SessionController.deriveSessionOriginFromRuntime(\r\n+        params.sessionOriginHint\r\n+      ) ?? undefined\r\n+    );\r\n```\r\n\r\n`SessionService` holds the new private field plus matching accessor methods, documented as set on create/load so prompting can be tailored per surface.\r\n\r\n#### [`apps/cli/src/services/SessionService.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/services/SessionService.ts)\r\n```diff\r\n@@ -437,6 +437,10 @@\r\n+  // Client surface the current session belongs to (TUI, desktop, web, ...).\r\n+  // Set on create/load so prompting can be tailored per surface.\r\n+  private currentSessionOrigin: SessionOrigin | undefined = undefined;\r\n@@ -4264,6 +4268,14 @@\r\n+  public setCurrentSessionOrigin(origin: SessionOrigin | undefined): void {\r\n+    this.currentSessionOrigin = origin;\r\n+  }\r\n+  public getCurrentSessionOrigin(): SessionOrigin | undefined {\r\n+    return this.currentSessionOrigin;\r\n+  }\r\n```\r\n\r\nThe streaming exec runner simply forwards `request.params.sessionOriginHint` into the controller's `loadSession`, and a controller test verifies the origin is stored for a `Desktop` load.\r\n\r\n#### [`apps/cli/src/exec/streamingJsonRpcExecRunner.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/exec/streamingJsonRpcExecRunner.ts)\r\n```diff\r\n@@ -1777,6 +1777,7 @@\r\n     const loadedSessionPromise = this.sessionController.loadSession({\r\n       sessionId,\r\n       loadAllMessages: request.params.loadAllMessages,\r\n+      sessionOriginHint: request.params.sessionOriginHint,\r\n     });\r\n```\r\n\r\n**Config** *Low risk*: `currentSessionOrigin` is in-memory per-session state; it is reset on each create/load and never persisted to disk.\r\n\r\n## Section 5: Surface-Aware Reminder Rendering\r\n\r\n**Files:** `apps/cli/src/utils/systemInfo.ts`, `apps/cli/src/utils/systemInfo.test.ts`\r\n\r\nThis is the behavioral heart of the change. A new `renderMissionHint` helper replaces the old unconditional `/missions` string. It returns an empty string when the user is already inside a mission or on surfaces with no interactive mission entry point, and otherwise picks the wording appropriate to the surface.\r\n\r\n#### [`apps/cli/src/utils/systemInfo.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/utils/systemInfo.ts)\r\n```diff\r\n@@ -422,10 +423,32 @@\r\n+function renderMissionHint(\r\n+  isInsideMission: boolean,\r\n+  sessionOrigin?: SessionOrigin\r\n+): string {\r\n+  if (isInsideMission) return '';\r\n+  switch (sessionOrigin) {\r\n+    case SessionOrigin.CliTui:\r\n+      return '\\n- To enter a mission, the user needs to run the `/missions` slash command.';\r\n+    case SessionOrigin.Desktop:\r\n+    case SessionOrigin.Web:\r\n+      return '\\n- To enter a mission, open Mission Control, or select Mission mode from the mode dropdown in the chat input.';\r\n+    default:\r\n+      return '';  // <-- headless CLI, delegations, unknown origin: no hint\r\n+  }\r\n+}\r\n```\r\n\r\n`formatSystemReminder` gains a fourth optional `sessionOrigin` parameter and delegates the hint decision to the new helper, removing the previously hardcoded TUI-only string.\r\n\r\n```diff\r\n@@ -422,10 +423,32 @@\r\n export function formatSystemReminder(\r\n   systemInfo: SystemInfo,\r\n   modelName?: string,\r\n-  sessionTags?: SessionTag[]\r\n+  sessionTags?: SessionTag[],\r\n+  sessionOrigin?: SessionOrigin\r\n ): string {\r\n@@ -479,9 +502,7 @@\r\n   const isInsideMission =\r\n     isMissionOrchestratorSession(sessionTags) ||\r\n     isMissionWorkerSession(sessionTags);\r\n-  const missionHint = isInsideMission\r\n-    ? ''\r\n-    : '\\n- To enter a mission, the user needs to run the `/missions` slash command.';\r\n+  const missionHint = renderMissionHint(isInsideMission, sessionOrigin);\r\n```\r\n\r\nA thorough new test suite covers every branch: `cli_tui` shows the slash-command hint; `Desktop` and `Web` show the Mission Control hint; `CliExec`, `CliAcp`, `Slack`, and `Linear` suppress all hints; and an undefined origin suppresses the hint as well.\r\n\r\n#### [`apps/cli/src/utils/systemInfo.test.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/utils/systemInfo.test.ts)\r\n```diff\r\n@@ -383,6 +384,67 @@\r\n+    test.each([SessionOrigin.Desktop, SessionOrigin.Web])(\r\n+      '%s surface shows the Mission Control / chat input hint',\r\n+      async (origin) => {\r\n+        const out = formatSystemReminder(synthetic, undefined, undefined, origin);\r\n+        expect(out).toContain(UI_HINT);\r\n+        expect(out).not.toContain(TUI_HINT);\r\n+      }\r\n+    );\r\n```\r\n\r\n**Breaking Change** *Medium risk*: The default behavior changed; surfaces that previously received the `/missions` hint now receive no hint unless their origin resolves to `cli_tui`, `desktop`, or `web`. Misconfigured origin plumbing would silently drop the hint.\r\n\r\n## Section 6: Reminder Call Sites\r\n\r\n**Files:** `apps/cli/src/core/AgentLoop.ts`, `apps/cli/src/hooks/compaction/CompactionManager.ts`, plus tests `AgentLoop.test.ts`, `AgentLoop.integration.test.ts`, `CompactionManager.test.ts`\r\n\r\nThe two places that actually build system reminders must now supply the origin. `AgentLoop` passes `sessionService.getCurrentSessionOrigin()` as the new fourth argument.\r\n\r\n#### [`apps/cli/src/core/AgentLoop.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/core/AgentLoop.ts)\r\n```diff\r\n@@ -1827,7 +1827,8 @@\r\n             systemNotificationContent = formatSystemReminder(\r\n               systemInfo,\r\n               modelName,\r\n-              sessionService.getCurrentSessionTags()\r\n+              sessionService.getCurrentSessionTags(),\r\n+              sessionService.getCurrentSessionOrigin()\r\n             );\r\n```\r\n\r\n`CompactionManager` does the same at both reminder-building sites (the serialized-transcript prefix and the summary suffix), keeping compacted conversations surface-consistent.\r\n\r\n#### [`apps/cli/src/hooks/compaction/CompactionManager.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/hooks/compaction/CompactionManager.ts)\r\n```diff\r\n@@ -155,7 +155,7 @@\r\n-      ? `${formatSystemReminder(systemInfo, undefined, getSessionService().getCurrentSessionTags())}\\n\\n...\r\n+      ? `${formatSystemReminder(systemInfo, undefined, getSessionService().getCurrentSessionTags(), getSessionService().getCurrentSessionOrigin())}\\n\\n...\r\n```\r\n\r\nThe supporting test changes are mechanical: the minimal/mock session services gain a `getCurrentSessionOrigin` stub returning `undefined`, the exec runner mock adds both `set`/`get` origin stubs, and `CompactionManager` tests add a third `undefined` argument to the `formatSystemReminder` call expectations.\r\n\r\n#### [`apps/cli/src/core/AgentLoop.test.ts`](https://github.com/Factory-AI/factory-mono/blob/luke/surface-mission-hint/apps/cli/src/core/AgentLoop.test.ts)\r\n```diff\r\n@@ -536,6 +536,7 @@\r\n     getCurrentSessionTags: vi.fn<any>(() => undefined),\r\n+    getCurrentSessionOrigin: vi.fn<any>(() => undefined),\r\n```\r\n\r\n**Performance** *Low risk*: Adds a single in-memory getter call per reminder build; negligible cost.\r\n\r\n## How It Fits Together\r\n\r\nThe story begins at the **Protocol Schema (Section 1)**, which defines the optional `sessionOriginHint` carried on every load request. When a remote client loads a session, the **Daemon Request Handler (Section 2)** resolves that hint via `getSessionOriginHintForLoad`, preferring an explicit value and otherwise deriving the surface from connection tracing metadata, then forwards it through all client-creation paths. For the local CLI, the **In-Process Runtime (Section 3)** fills the same field, defaulting to `cli_tui`. Once the request reaches the worker, the **Session Controller & Service (Section 4)** translate the hint into the runtime origin and stash it on `SessionService` as `currentSessionOrigin`.\r\n\r\nFrom there, every time a reminder is constructed, the **Reminder Call Sites (Section 6)** in `AgentLoop` and `CompactionManager` read `getCurrentSessionOrigin()` and hand it to `formatSystemReminder`, whose **Surface-Aware Rendering (Section 5)** `renderMissionHint` selects the right guidance: a slash-command hint in the TUI, a Mission Control hint on desktop/web, and silence everywhere else (or inside an active mission). The net effect is that the trigger (a client load), the processing (origin derivation and storage), and the output (a surface-correct mission hint) are connected end to end, so users are no longer told to run a `/missions` command that only exists in the CLI.\r\n\r\n</details>\r\n<!-- FACTORY_SEMANTIC_DIFF_END -->\r\n",
+      "review_comments": []
+    },
+    "base_sha": "82290edd1903d7b6aa512a9d6b558ee398cdc99b",
+    "final_sha": "37d767d41040bda53ecd635dc9c9f45326e84076",
+    "head_branch": "luke/surface-mission-hint",
+    "kind": "github_pr",
+    "linear_issue_urls": [],
+    "merged_at": "2026-06-22T02:19:55Z",
+    "pr_number": 15072,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15072",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "cd apps/cli && NODE_ENV=test npx vitest run src/controllers/SessionController.test.ts src/core/AgentLoop.integration.test.ts src/core/AgentLoop.test.ts src/exec/streamingJsonRpcExecRunner.test.ts src/hooks/compaction/CompactionManager.test.ts src/services/daemon/InProcessDaemonRuntime.test.ts src/utils/systemInfo.test.ts --coverage.enabled=false && cd ../../packages/daemon-core && npx vitest run src/server/handlers/droid-request-handler.test.ts --coverage.enabled=false && cd ../droid-sdk-ext && npx vitest run tests/schemas.test.ts --coverage.enabled=false"
+}

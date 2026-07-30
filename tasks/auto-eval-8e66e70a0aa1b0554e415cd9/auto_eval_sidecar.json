@@ -1,0 +1,1188 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-8e66e70a0aa1b0554e415cd9.json",
+  "changed_files": [
+    "packages/daemon-core/src/automations/poller.test.ts",
+    "packages/daemon-core/src/automations/poller.ts",
+    "packages/logging/src/metrics/enums.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15089,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-8e66e70a0aa1b0554e415cd9",
+    "validator_command": "cd packages/daemon-core && npx vitest run src/automations/poller.test.ts --coverage.enabled=false && npm run typecheck"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27992611101/job/82848005898",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27992610987/job/82848005836",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27992610987/job/82848006547",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27992451552/job/82847541136",
+          "name": "droid",
+          "state": "SKIPPED",
+          "workflow": "Droid Tag"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27992451565/job/82847523873",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82837178515",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82837087567",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665171/job/82837069542",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665019/job/82837022085",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665234/job/82836999265",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665219/job/82836969702",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665184/job/82836568732",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665250/job/82836546206",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665163/job/82836496777",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665233/job/82836411233",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665227/job/82836378774",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665062/job/82836352709",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665062/job/82836352904",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665238/job/82836320682",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665238/job/82836320019",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665171/job/82836312389",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665171/job/82836312366",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665184/job/82836290941",
+          "name": "test-cli-shard (2)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665184/job/82836290987",
+          "name": "test-cli-shard (3)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665184/job/82836290967",
+          "name": "test-cli-shard (1)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665184/job/82836290950",
+          "name": "test-cli-shard (4)",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665163/job/82836282808",
+          "name": "test-auto-update (production)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665163/job/82836282760",
+          "name": "test-auto-update (development)",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665163/job/82836283331",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665250/job/82836271652",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665234/job/82836260560",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248317",
+          "name": "e2e-tests (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248117",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248347",
+          "name": "e2e-tests (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248374",
+          "name": "e2e-tests-windows (14)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248335",
+          "name": "e2e-tests-windows (13)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248309",
+          "name": "e2e-tests-windows (12)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248325",
+          "name": "e2e-tests-windows (11)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248322",
+          "name": "e2e-tests (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248312",
+          "name": "e2e-tests (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248330",
+          "name": "e2e-tests (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248295",
+          "name": "e2e-tests (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248297",
+          "name": "e2e-tests-windows (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248314",
+          "name": "e2e-tests-windows (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248352",
+          "name": "e2e-tests-windows (7)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248311",
+          "name": "e2e-tests (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248331",
+          "name": "e2e-tests (8)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248336",
+          "name": "e2e-tests (9)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248363",
+          "name": "e2e-tests (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248250",
+          "name": "e2e-tests-windows (5)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248246",
+          "name": "e2e-tests-windows (4)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248254",
+          "name": "e2e-tests-windows (3)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248077",
+          "name": "e2e-tests-exec",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665233/job/82836248669",
+          "name": "smoke",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248224",
+          "name": "e2e-tests-windows (2)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248226",
+          "name": "e2e-tests-windows (1)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248220",
+          "name": "e2e-tests-windows (6)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248090",
+          "name": "git-ai-install-e2e (macos, blacksmith-6vcpu-macos-latest)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248036",
+          "name": "e2e-tests-acp",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248060",
+          "name": "git-ai-install-e2e (windows, blacksmith-4vcpu-windows-2025)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248055",
+          "name": "e2e-tests-exec-windows",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248062",
+          "name": "git-ai-install-e2e (linux, blacksmith-4vcpu-ubuntu-2404)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248291",
+          "name": "e2e-tests-windows (10)",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836248067",
+          "name": "e2e-tests-mission",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665219/job/82836243295",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218271",
+          "name": "desktop-e2e (6)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218255",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218259",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218264",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218272",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218288",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218265",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836218251",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665227/job/82836212826",
+          "name": "signal-build",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665019/job/82836047972",
+          "name": "qa-backend",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665019/job/82836047980",
+          "name": "qa-web",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665019/job/82836047990",
+          "name": "qa-cli",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836039794",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665182/job/82836036312",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665055/job/82836013975",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988664992/job/82836013445",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665227/job/82836014046",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988664993/job/82836013431",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665042/job/82836013628",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665163/job/82836014078",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665000/job/82836013423",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665250/job/82836014364",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665187/job/82836014368",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665104/job/82836014071",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988662435/job/82836009319",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665062/job/82836013908",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665259/job/82836014266",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665233/job/82836014350",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665034/job/82836014070",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665011/job/82836013537",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665184/job/82836014290",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665182/job/82836015861",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665116/job/82836013930",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665171/job/82836014225",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665182/job/82836015737",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665026/job/82836014025",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665020/job/82836013554",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665219/job/82836014302",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665059/job/82836014059",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665234/job/82836014272",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988664981/job/82836013393",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665071/job/82836014041",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988664996/job/82836013363",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665030/job/82836013501",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665043/job/82836014181",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665010/job/82836013513",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665238/job/82836014428",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665019/job/82836013664",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665032/job/82836013489",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665238/job/82836015153",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665182/job/82836015498",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665182/job/82836014866",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988665182/job/82836015366",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27988664981/job/82836013940",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/9kad3e3YhKdRzKiyPji7V2vx2hfm",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/D33oK15ZVzCyTd99KmqLbFZ27N8n",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/5Fvboh3eyRR4AFpTWjY7EomyvBw8",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/52073f08-376c-460d-9685-1a2cd4856fdc/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/52073f08-376c-460d-9685-1a2cd4856fdc",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/AUT-737"
+      ],
+      "pr_description": "## Summary\n\n`dispatch_skipped` is emitted when a due local scheduled automation can't be dispatched because the daemon has **no authenticated client connection**. This is a transient deferral: the poller deliberately doesn't set `lastDispatched` and retries on the next ~60s cycle.\n\nThe poller was treating it as a failure: `emitFailure('dispatch_skipped')` both incremented `AUTOMATION_RUN_FAILED` **and** persisted a failed run record (`recordDispatchFailure` \u2192 backend \u2192 Firestore/BigQuery). Because it re-fires every poll, a single stuck org generated ~1,440 phantom failed-run records per automation per day, which land in `run_counts_toward_success` and collapsed the local execution success rate on the [Scheduled Automations KPIs dashboard](https://factory.metabaseapp.com/dashboard/562-scheduled-automations-kpis?trigger_source=scheduled) (100% \u2192 ~0.1%, 06-12 to 06-19).\n\n## Changes\n\n- **`logging/enums.ts`**: new `AUTOMATION_RUN_SKIPPED` counter, documented as a transient deferral that is never persisted.\n- **`daemon-core/poller.ts`**: add a metric-only `emitSkipped()` (increments `AUTOMATION_RUN_SKIPPED`, label `reason: dispatch_skipped`, no persistence). The no-connection branch now calls it instead of `emitFailure('dispatch_skipped')`. `emitFailure` is narrowed to terminal reasons (`dispatch_failed` | `dispatch_exception`), which still emit `AUTOMATION_RUN_FAILED` and persist.\n- **`daemon-core/poller.test.ts`**: skip test now asserts no run record is persisted; the persistence-resilience test was repointed at the `dispatch_exception` path.\n\n## Effect\n\nTransient skips no longer pollute the success-rate denominator, and \"couldn't dispatch\" is no longer conflated with \"agent ran and failed.\" Terminal dispatch failures are unchanged.\n\n## Out of scope / follow-ups\n\n- Leaves `dispatch_skipped` in the shared `recordDispatchFailure` union types and backend `runs/failure` route (no longer emitted by the poller). Could be narrowed in a follow-up.\n- dbt defense-in-depth (exclude `dispatch_skipped` from `run_counts_toward_success`) and historical backfill are tracked separately in AUT-737.\n\n## Testing\n\n- `typecheck`: logging + daemon-core clean\n- `eslint` (changed files): clean\n- `vitest` poller suite: 27/27 pass\n\nCloses AUT-737.\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Fix Phantom Failures from Skipped Automation Dispatches\n\nComparing aut-737-dispatch-skipped-fix \u2192 dev\n\nThis change corrects how the automation due-run poller treats a dispatch that cannot proceed because no authenticated client connection is available. Previously, this \"skip\" condition was treated identically to a real execution failure: it incremented the `AUTOMATION_RUN_FAILED` counter and persisted a dispatch-failure run record. Because the poller runs on a tight loop (roughly once per minute), a persistently disconnected automation would re-fire that failure record on every poll, flooding the success-rate denominator with phantom failures and making genuinely healthy automations appear broken. The fix introduces a distinct concept of a *transient skip* versus a *terminal failure*: skips now emit a new dedicated `AUTOMATION_RUN_SKIPPED` metric and are never persisted, while real dispatch failures and exceptions retain their existing persistence behavior. The change spans the poller logic, its test suite, and the central metrics enum.\n\n```mermaid\ngraph TD\n    A[checkDueAutomations poll loop] --> B{Dispatch due run}\n    B -->|No authenticated connection| C(emitSkipped)\n    B -->|Returns null / falsy| D(emitFailure: dispatch_failed)\n    B -->|Throws| E(emitFailure: dispatch_exception)\n    C --> F[Increment AUTOMATION_RUN_SKIPPED metric only]\n    D --> G[Increment AUTOMATION_RUN_FAILED + persist run record]\n    E --> G\n    F --> H[Retry on next poll, no persisted record]\n```\n\n## Contents\n- **Section 1: Distinguishing Skips from Failures in the Poller** - New `emitSkipped` path that emits a metric without persisting\n- **Section 2: New Metric Definition** - Adds `AUTOMATION_RUN_SKIPPED` to the metrics enum\n- **Section 3: Test Coverage Updates** - Reworks tests to assert non-persistence of skips and persistence of exceptions\n- **How It Fits Together** - End-to-end view of the dispatch outcome flow\n\n## Section 1: Distinguishing Skips from Failures in the Poller\n\n**Files**: `packages/daemon-core/src/automations/poller.ts`\n\nThe core of the change lives in the per-automation dispatch logic. The existing `emitFailure` helper handled three reason codes, including `dispatch_skipped`. That coupling was the root of the bug: a skip went through the same path as a real failure, incrementing `AUTOMATION_RUN_FAILED` and persisting a run record via the `recordDispatchFailure` callback. The first part of the fix narrows `emitFailure` so it can only ever be called with genuine failure reasons.\n\n#### [`packages/daemon-core/src/automations/poller.ts`](https://github.com/Factory-AI/factory-mono/blob/aut-737-dispatch-skipped-fix/packages/daemon-core/src/automations/poller.ts)\n```diff\n@@ -561,7 +561,7 @@\n       scheduledRunLabels\n     );\n     const emitFailure = async (\n-      reason: 'dispatch_skipped' | 'dispatch_failed' | 'dispatch_exception'\n+      reason: 'dispatch_failed' | 'dispatch_exception'\n     ): Promise<void> => {\n       Metrics.addToCounter(Metric.AUTOMATION_RUN_FAILED, 1, {\n         ...scheduledRunLabels,\n```\n\nA new `emitSkipped` helper is introduced specifically for the transient-deferral case. Unlike `emitFailure`, it is synchronous, increments the new `AUTOMATION_RUN_SKIPPED` counter, and deliberately does *not* invoke the persistence callback. The inline comment captures the rationale: persisting on every ~1-minute poll would inflate the failure denominator.\n\n#### [`packages/daemon-core/src/automations/poller.ts`](https://github.com/Factory-AI/factory-mono/blob/aut-737-dispatch-skipped-fix/packages/daemon-core/src/automations/poller.ts)\n```diff\n@@ -583,6 +583,18 @@\n       }\n     };\n \n+    // A skip is a transient deferral, not an execution failure: the run could\n+    // not be dispatched yet and is retried on the next poll. Emit a metric only\n+    // and never persist a run record -- persisting would re-fire every poll\n+    // (~once/minute) and flood the success-rate denominator with phantom\n+    // failures.\n+    const emitSkipped = (): void => {        // <-- synchronous, metric-only\n+      Metrics.addToCounter(Metric.AUTOMATION_RUN_SKIPPED, 1, {\n+        ...scheduledRunLabels,\n+        reason: 'dispatch_skipped',\n+      });\n+    };\n+\n     const result: PollerDispatchResult = {\n       automationId,\n       success: false,\n```\n\nFinally, the \"no authenticated connection\" branch is switched from `emitFailure('dispatch_skipped')` to `emitSkipped()`. Note that `result.failureReason` is still set to `'dispatch_skipped'`, so callers can still observe the outcome in the returned dispatch result; only the persistence and metric channel changed.\n\n#### [`packages/daemon-core/src/automations/poller.ts`](https://github.com/Factory-AI/factory-mono/blob/aut-737-dispatch-skipped-fix/packages/daemon-core/src/automations/poller.ts)\n```diff\n@@ -608,7 +620,7 @@\n           result.success = false;\n           result.error = 'No authenticated connection available';\n           result.failureReason = 'dispatch_skipped';\n-          await emitFailure('dispatch_skipped');\n+          emitSkipped();                       // <-- metric only, no persistence\n           logWarn('[poller] Automation dispatch skipped - no connection', {\n             automationId,\n           });\n```\n\n**Impact & Risks**\n- **Database** *Medium risk*: Skipped dispatches no longer write run records, which is the intended fix but changes historical persistence behavior; any downstream consumer that relied on skip records will no longer see them.\n- **Observability** *Low risk*: Skips now surface on a separate `AUTOMATION_RUN_SKIPPED` counter rather than `AUTOMATION_RUN_FAILED`; dashboards/alerts keying off the failed counter will see lower numbers.\n- **Breaking Change** *Low risk*: The `emitFailure` reason union narrowed, but it is a local closure with no external callers.\n\n## Section 2: New Metric Definition\n\n**Files**: `packages/logging/src/metrics/enums.ts`\n\nA new enum member `AUTOMATION_RUN_SKIPPED` is added alongside the existing `AUTOMATION_RUN_SUCCEEDED` and `AUTOMATION_RUN_FAILED` members. The accompanying comment documents that this metric exists specifically to keep \"couldn't dispatch\" distinct from \"agent ran and failed,\" reinforcing the separation introduced in the poller.\n\n#### [`packages/logging/src/metrics/enums.ts`](https://github.com/Factory-AI/factory-mono/blob/aut-737-dispatch-skipped-fix/packages/logging/src/metrics/enums.ts)\n```diff\n@@ -531,6 +531,12 @@\n   // is AUTOMATION_VISUAL_COMPLIANT / AUTOMATION_VISUAL_NON_COMPLIANT.\n   AUTOMATION_RUN_SUCCEEDED = 'automation_run_succeeded',\n   AUTOMATION_RUN_FAILED = 'automation_run_failed',\n+  // Transient deferral, not an execution failure: a due run could not be\n+  // dispatched (e.g. no authenticated client connection) and is retried on the\n+  // next poll. Emitted instead of AUTOMATION_RUN_FAILED so \"couldn't dispatch\"\n+  // is not conflated with \"agent ran and failed\", and never persisted as a run\n+  // record (it would otherwise re-fire every poll and skew success rates).\n+  AUTOMATION_RUN_SKIPPED = 'automation_run_skipped',   // <-- new metric key\n   // Artifact signal: did a run produce/refresh a visual? Label\n   // `artifact: visual_present | visual_missing | visual_unchanged`.\n   AUTOMATION_RUN_VISUAL_ARTIFACT = 'automation_run_visual_artifact',\n```\n\n**Impact & Risks**\n- **Config** *Low risk*: Adding an enum member is additive; existing metric keys are unchanged. Metrics backends should auto-register the new `automation_run_skipped` series, though dashboards must be updated to display it.\n\n## Section 3: Test Coverage Updates\n\n**Files**: `packages/daemon-core/src/automations/poller.test.ts`\n\nThe test suite is updated to lock in the new behavior. The first affected test was renamed from \"persists a dispatch failure record when no connection is available\" to \"does not persist a run record when no connection is available,\" inverting its central assertion. It now confirms that the returned dispatch still reports `success: false` with `failureReason` of `dispatch_skipped`, but that `recordDispatchFailure` is never called.\n\n#### [`packages/daemon-core/src/automations/poller.test.ts`](https://github.com/Factory-AI/factory-mono/blob/aut-737-dispatch-skipped-fix/packages/daemon-core/src/automations/poller.test.ts)\n```diff\n@@ -324,7 +324,7 @@\n       expect(state?.lastRunSessionId).toBe('session-run-1');\n     });\n \n-    it('persists a dispatch failure record when no connection is available', async () => {\n+    it('does not persist a run record when no connection is available', async () => {\n@@ -345,10 +345,10 @@\n       const result = await poller.checkDueAutomations();\n \n       expect(result.dispatches[0]?.success).toBe(false);\n-      expect(recordDispatchFailure).toHaveBeenCalledWith(\n-        'skipped-run',\n-        'dispatch_skipped'\n-      );\n+      expect(result.dispatches[0]?.failureReason).toBe('dispatch_skipped');\n+      // A skip is a transient deferral, not a failure: it must not be persisted\n+      // as a run record (doing so floods the success-rate denominator).\n+      expect(recordDispatchFailure).not.toHaveBeenCalled();   // <-- key assertion\n     });\n```\n\nA second test, which verifies the poller still succeeds even when the failure-record callback throws, was repurposed to cover the *terminal exception* path instead of the skip path. The automation was renamed (`skipped-run-throws` \u2192 `exception-run-throws`), and crucially the mock `dispatchFn` was changed from returning `null` (a falsy/skip-style outcome) to throwing a `MetaError`. This models a `dispatch_exception`, which *is* persisted, so the test now asserts `recordDispatchFailure` is called with `'dispatch_exception'`.\n\n#### [`packages/daemon-core/src/automations/poller.test.ts`](https://github.com/Factory-AI/factory-mono/blob/aut-737-dispatch-skipped-fix/packages/daemon-core/src/automations/poller.test.ts)\n```diff\n@@ -398,8 +398,8 @@\n     it('still succeeds when the failure-record callback throws', async () => {\n       const automationPath = createValidAutomation(\n         automationsPath,\n-        'skipped-run-throws',\n-        { name: 'Skipped Run Throws', schedule: '0 * * * *' }\n+        'exception-run-throws',\n+        { name: 'Exception Run Throws', schedule: '0 * * * *' }\n       );\n@@ -410,15 +410,19 @@\n       });\n       const poller = new DueRunPoller({\n         basePath: tempDir,\n-        dispatchFn: vi.fn(async () => null),\n+        // Throwing dispatch models a terminal dispatch_exception, which is\n+        // persisted (unlike a transient skip).\n+        dispatchFn: vi.fn(async () => {\n+          throw new MetaError('dispatch blew up');   // <-- now exercises exception path\n+        }),\n         recordDispatchFailure,\n       });\n \n       const result = await poller.checkDueAutomations();\n \n       expect(recordDispatchFailure).toHaveBeenCalledWith(\n-        'skipped-run-throws',\n-        'dispatch_skipped'\n+        'exception-run-throws',\n+        'dispatch_exception'\n       );\n       expect(result.dispatches[0]?.success).toBe(false);\n     });\n```\n\n**Impact & Risks**\n- **Testing** *Low risk*: Tests are updated to match the new semantics. The exception test relies on `MetaError` being in scope; if it is not already imported in the test file, the suite would fail to compile (worth verifying during review).\n\n## How It Fits Together\n\nWhen `checkDueAutomations` runs on its periodic poll loop, each due automation attempts a dispatch. The poller logic from **Section 1** now routes the three possible outcomes down two separate channels: a missing authenticated connection is a *transient skip* handled by the new `emitSkipped` helper (metric-only, no persistence), while a falsy dispatch result or a thrown error remains a *terminal failure* handled by `emitFailure` (metric plus a persisted run record). The new `emitSkipped` helper depends on the `AUTOMATION_RUN_SKIPPED` enum key added in **Section 2**, giving skips their own observable counter so they no longer pollute the `AUTOMATION_RUN_FAILED` series.\n\nThe net effect is that a persistently disconnected automation is now silently deferred and retried each poll without leaving a trail of phantom failure records, while genuine execution failures and exceptions still get recorded and surfaced. The **Section 3** tests pin this contract from both directions: skips assert non-persistence, and the repurposed exception test confirms that real terminal failures are still persisted with the correct `dispatch_exception` reason.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Throttle dispatch_exception retries within the same minute\n\nThe `dispatch_exception` path persists a failure run record via `emitFailure('dispatch_exception')`, but the catch block does not update `lastDispatched`, so when `pollIntervalMs` is configured below 60s (min is 1s) the poller can re-attempt and persist multiple `dispatch_exception` failures for the same due window within a single cron minute; consider setting `this.lastDispatched.set(automationId, now)` in the catch path (mirroring the control-plane `dispatch_failed` path) so terminal dispatch failures are recorded at most once per minute while still allowing the next scheduled minute to retry.",
+          "diff_hunk": "@@ -561,7 +561,7 @@ export class DueRunPoller {\n       scheduledRunLabels\n     );\n     const emitFailure = async (",
+          "line": 575,
+          "path": "packages/daemon-core/src/automations/poller.ts",
+          "start_line": null
+        },
+        {
+          "author": "mike-factory",
+          "body": "Addressed in 2c5eba4eb4. The catch path now sets `this.lastDispatched.set(automationId, now)` before `emitFailure('dispatch_exception')`, mirroring the control-plane `dispatch_failed` path, so a thrown dispatch is recorded at most once per cron minute even with a sub-60s poll interval (skips deliberately do not set it so they retry immediately). See poller.ts catch block (~L691).",
+          "diff_hunk": "@@ -561,7 +561,7 @@ export class DueRunPoller {\n       scheduledRunLabels\n     );\n     const emitFailure = async (",
+          "line": 575,
+          "path": "packages/daemon-core/src/automations/poller.ts",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "50e063198e0faa2bc77aa817a1670c919150595b",
+    "final_sha": "8f3248face18e389feb2618ad4df173ab3ccf1aa",
+    "head_branch": "aut-737-dispatch-skipped-fix",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/AUT-737"
+    ],
+    "merged_at": "2026-06-23T00:04:39Z",
+    "pr_number": 15089,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15089",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "cd packages/daemon-core && npx vitest run src/automations/poller.test.ts --coverage.enabled=false && npm run typecheck"
+}

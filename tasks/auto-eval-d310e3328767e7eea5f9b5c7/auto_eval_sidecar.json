@@ -1,0 +1,881 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-d310e3328767e7eea5f9b5c7.json",
+  "changed_files": [
+    "apps/backend/src/app/api/organization/members/bulk-invite/route.test.ts",
+    "apps/backend/src/app/api/organization/members/bulk-invite/route.ts",
+    "apps/backend/src/app/api/organization/members/bulk-invite/service.test.ts",
+    "apps/backend/src/app/api/organization/members/bulk-invite/service.ts",
+    "apps/backend/src/app/api/organization/members/check-emails/route.test.ts",
+    "apps/backend/src/app/api/organization/members/check-emails/route.ts",
+    "apps/backend/src/app/api/organization/members/invite/route.ts",
+    "apps/backend/src/app/api/v0/organization/users/handlers.ts",
+    "apps/backend/src/app/api/v0/organization/users/invite/route.ts",
+    "apps/backend/src/clients/workos/index.ts",
+    "apps/backend/src/data/models/organization/creation/handlers.test.ts",
+    "apps/backend/src/data/models/organization/creation/handlers.ts",
+    "apps/backend/src/lib/workos/invitations.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15127,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-d310e3328767e7eea5f9b5c7",
+    "validator_command": "npm -w apps/backend run test -- src/app/api/organization/members/bulk-invite/route.test.ts src/app/api/organization/members/bulk-invite/service.test.ts src/data/models/organization/creation/handlers.test.ts && npm -w apps/backend run typecheck"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279498/job/82871756362",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000525227/job/82871753502",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000525237/job/82871753850",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000525237/job/82871754227",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279533/job/82871508954",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279373/job/82871404811",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279508/job/82871282245",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279293/job/82871242274",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279293/job/82871242310",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279498/job/82871119450",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279498/job/82871119455",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279533/job/82871111856",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279496/job/82871118309",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279496/job/82871118892",
+          "name": "signal-build",
+          "state": "SKIPPED",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279435/job/82871113173",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279473/job/82871112653",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279473/job/82871112984",
+          "name": "test-cli-shard",
+          "state": "SKIPPED",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279435/job/82871113291",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279499/job/82871109432",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279499/job/82871109612",
+          "name": "smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279502/job/82871105881",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279502/job/82871106205",
+          "name": "desktop-build",
+          "state": "SKIPPED",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279508/job/82871103392",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103429",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279458/job/82871101959",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279482/job/82871103233",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103701",
+          "name": "e2e-tests-mission",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279482/job/82871103374",
+          "name": "test-auto-update",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103636",
+          "name": "e2e-tests",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279482/job/82871103658",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103652",
+          "name": "git-ai-install-e2e",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103668",
+          "name": "e2e-tests-exec",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103710",
+          "name": "e2e-tests-acp",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279458/job/82871102392",
+          "name": "desktop-e2e",
+          "state": "SKIPPED",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103650",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103752",
+          "name": "e2e-tests-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871103615",
+          "name": "e2e-tests-exec-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279373/job/82871061751",
+          "name": "qa-backend",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279373/job/82871061951",
+          "name": "qa-web",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279373/job/82871062106",
+          "name": "qa-cli",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279462/job/82871040587",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279372/job/82871025033",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279439/job/82871025342",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279373/job/82871025036",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279374/job/82871025016",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279533/job/82871025758",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279498/job/82871025490",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279508/job/82871025415",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279499/job/82871025470",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279502/job/82871025476",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279496/job/82871025285",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279482/job/82871025601",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279357/job/82871025068",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279435/job/82871025324",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871025463",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279462/job/82871039828",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279303/job/82871024965",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279293/job/82871024949",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279473/job/82871025443",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279458/job/82871025359",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279302/job/82871024991",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279330/job/82871025097",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279328/job/82871025040",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279382/job/82871025072",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279356/job/82871025001",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279462/job/82871038074",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279402/job/82871025034",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279462/job/82871036100",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000278405/job/82871024677",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279355/job/82871024937",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279323/job/82871025010",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279462/job/82871026321",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279352/job/82871024990",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279316/job/82871024974",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279300/job/82871024988",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279398/job/82871025025",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279322/job/82871024942",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279309/job/82871024909",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279462/job/82871026087",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279435/job/82871026009",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279475/job/82871026034",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28000279357/job/82871025486",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/2k5WWgbn5CqjqRyoySCia48eMfVo",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/3xaUX8NeWVvrngbn81ZS3FW7P9t2",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/5PL8XcPTDpeBNpjZzgqUq39bWksk",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/af2ad900-a454-4a8d-8aa5-f964eb0af0ba/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/af2ad900-a454-4a8d-8aa5-f964eb0af0ba",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/QOL-2"
+      ],
+      "pr_description": "## Description\nQuality-of-life improvements (part 2) for sub-organization membership management in the backend, covering two behaviors:\n- **Allow invites from outside the sub org (PLT-409):** Sub-organization adds no longer require the user to already be a member of the root WorkOS org. New emails are now sent a WorkOS invite scoped directly to the sub-organization role, while existing root members continue to receive a scoped sub-org role.\n- **Role maximum (PLT-424):** Enforces a maximum of 10 WorkOS membership roles per user. Both bulk invites into sub-organizations and sub-organization creation now check the user's current role count and skip/error out gracefully when the limit would be exceeded.\n## Related Issue\nCloses PLT-409\nCloses PLT-424\n## Changes\n- **`bulk-invite/service.ts`**\n  - Replaced the `canInviteNewUsers` gating with `isSubOrg` + `firestoreOrgId` parameters so sub-org invites are handled directly rather than blocked.\n  - New emails added to a sub-org are now invited with a scoped role slug via `getScopedWorkosSubOrganizationRoleSlug` instead of returning an \"invite to root org first\" error.\n  - Existing root WorkOS members are assigned a scoped sub-org role; before doing so, their current membership roles are fetched and validated against `MAX_WORKOS_MEMBERSHIP_ROLES` (10), returning an error result when exceeded.\n  - Added `existingWorkosMemberIdsByEmail` to resolve the WorkOS user id for membership lookups.\n  - Removed the `canInviteNewUsers` short-circuit in `assertSeatsAvailableForInvites`.\n- **`bulk-invite/route.ts`**: Builds the email\u2192WorkOS-member-id map and passes `isSubOrg`, `firestoreOrgId`, and the full member email/id maps into `executeBulkInvite`.\n- **`invite/route.ts`** and **`v0/organization/users/handlers.ts`**: Pass `firestoreOrgId` through to `executeBulkInvite`.\n- **`organization/creation/handlers.ts`**: `creatorUserId` is now required. Creator role seeding fetches the latest membership, throws if missing, computes the next scoped role slugs, and skips seeding (with a log) when the creator would exceed the 10-role limit.\n- **`clients/workos/index.ts`** and **`lib/workos/invitations.ts`**: `sendWorkosInvite` now accepts `WorkosMembershipRole | ScopedWorkosOrganizationRoleSlug` for `roleSlug`.\n## Potential Risk & Impact\n- Changes sub-organization invite behavior: previously-blocked invites for users outside the root WorkOS org now succeed with a scoped role. Confirm this matches the intended access model.\n- The new 10-role cap (`MAX_WORKOS_MEMBERSHIP_ROLES`) will block adding/seeding users who already belong to the maximum number of organizations; affected users must be removed from another org first.\n- `creatorUserId` is now required on `createSubOrganizationService`; callers that previously omitted it will fail to compile / error at runtime.\n## How Has This Been Tested?\nUpdated and added unit tests:\n- `bulk-invite/route.test.ts`: scoped-role assignment for existing members, role-limit error for users with 10 roles, and inviting emails outside the root WorkOS org with a scoped sub-org role (previously expected to be blocked).\n- `bulk-invite/service.test.ts`: \"added\" for existing root members, role-limit error before side effects, and scoped-role invites for new sub-org users.\n- `creation/handlers.test.ts`: sub-org is created but creator seeding is skipped when the creator already has 10 roles, plus updated cases to pass `creatorUserId`.\n## Backwards Compatibility\nAPI request/response shapes for the bulk-invite endpoint are unchanged; only the resulting status for sub-org invites changes (formerly `error`, now `invited`/`added`). No protocol or persisted-data format changes.\n## E2E Coverage\n[To be filled by author]\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Sub-Organization Invitations & WorkOS Role-Limit Handling\n\nComparing `nikita/so-qol-2` \u2192 `dev`\n\n## Overview\n\nThis change reworks how members are added to sub-organizations through the bulk-invite flow and tightens handling around WorkOS's per-membership role limit. Previously, sub-organizations could only attach a scoped role to users who *already* existed in the root WorkOS organization, while brand-new email addresses were rejected with an \"invite to the root organization first\" error. This branch removes that restriction: new users can now be invited directly to a sub-organization with a scoped sub-org role slug, and existing root members continue to get a scoped role added to their membership. Layered on top of both paths is a guard against WorkOS's hard limit of 10 roles per organization membership, returning a clear, user-facing error (or silently skipping seeding during org creation) when adding another role would exceed that cap. Supporting type widenings allow `ScopedWorkosOrganizationRoleSlug` values to flow through the invitation client, and `creatorUserId` becomes a required field for sub-organization creation so the role-limit check always has a subject.\n\n```mermaid\ngraph TD\n    subgraph Routes\n        A[bulk-invite/route.ts] --> S[executeBulkInvite]\n        B[invite/route.ts] --> S\n        C[v0 users/handlers.ts] --> S\n    end\n    subgraph Service\n        S --> P{processInviteEntry}\n        P -->|existing root member<br/>+ isSubOrg| R[Role-limit check]\n        P -->|new email| I[sendWorkosInvite<br/>scoped role slug]\n    end\n    R -->|<= 10 roles| ADD[(status: added)]\n    R -->|> 10 roles| ERR[(status: error)]\n    I --> WO[WorkOS client]\n    subgraph OrgCreation\n        D[createSubOrganizationService] --> RL[Role-limit check]\n        RL -->|<= 10| SEED[Seed creator role]\n        RL -->|> 10| SKIP[Skip seeding, log]\n    end\n```\n\n## Contents\n\n- **Section 1: Sub-Org Invite Logic Rewrite** - New users invited with scoped roles, removed `canInviteNewUsers` gate\n- **Section 2: Role-Limit Enforcement** - 10-role cap checks in bulk invite and sub-org creation\n- **Section 3: Route Wiring** - Passing `isSubOrg`, `firestoreOrgId`, and member-id maps into the service\n- **Section 4: WorkOS Client Type Widening** - Accepting scoped role slugs in invitations\n- **Section 5: Sub-Org Creation `creatorUserId`** - Required creator and skip-on-limit seeding\n- **Section 6: Test Coverage** - New and revised tests across service, route, and creation\n- **How It Fits Together** - End-to-end integration overview\n\n## Section 1: Sub-Org Invite Logic Rewrite\n\n**Files:** `apps/backend/src/app/api/organization/members/bulk-invite/service.ts`\n\nThe heart of this change is in `processInviteEntry`. The old behavior treated sub-organizations as closed: existing root members were silently given a scoped role, and any unknown email was rejected via the `canInviteNewUsers` flag. The new logic scopes the \"existing member\" branch explicitly to sub-orgs and, critically, allows new users to be invited with a sub-org-scoped role slug.\n\nFirst, new imports bring in helpers for scoped role slugs and membership inspection, along with the role-limit constant and message:\n\n#### [`apps/backend/src/app/api/organization/members/bulk-invite/service.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/bulk-invite/service.ts)\n```diff\n@@ -16,9 +16,18 @@\n } from '@factory/utils/organization/subscription/utils';\n \n import { sendWorkosInvite } from '@/lib/workos/invitations';\n+import { getWorkOsOrganizationMembership } from '@/lib/workos/memberships';\n+import {\n+  getScopedWorkosSubOrganizationRoleSlug,\n+  getWorkosMembershipRoleSlugs,\n+  withScopedWorkosOrganizationRole,\n+} from '@/lib/workos/roles';\n import { sendInviteSentEvent } from '@/services/loops';\n \n const CONCURRENCY = 10;\n+const MAX_WORKOS_MEMBERSHIP_ROLES = 10;\n+const WORKOS_MEMBERSHIP_ROLE_LIMIT_MESSAGE =\n+  'This user already belongs to the maximum number of organizations. Remove them from another organization before adding them to this sub-organization.';\n```\n\nThe `ProcessInviteParams` interface is reshaped: `canInviteNewUsers` is dropped in favor of `isSubOrg` and `firestoreOrgId`, and a new `existingWorkosMemberIdsByEmail` map lets the service resolve a WorkOS user id from an email:\n\n#### [`apps/backend/src/app/api/organization/members/bulk-invite/service.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/bulk-invite/service.ts)\n```diff\n@@ -64,9 +73,11 @@\n interface ProcessInviteParams {\n   entry: BulkInviteEmailEntry;\n   memberEmails: Set<string>;\n+  isSubOrg: boolean;\n+  firestoreOrgId: string;\n   existingWorkosMemberEmails?: Set<string>;\n+  existingWorkosMemberIdsByEmail?: Map<string, string>;\n   invitedEmails: Map<string, string>;\n-  canInviteNewUsers: boolean;\n   workosOrgId: string;\n```\n\nFor new (non-member, non-invited) emails, the invite now picks a scoped sub-org role slug when `isSubOrg` is true, otherwise falls back to the plain role slug. The hard rejection of new users is removed entirely:\n\n#### [`apps/backend/src/app/api/organization/members/bulk-invite/service.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/bulk-invite/service.ts)\n```diff\n@@ -102,22 +152,18 @@\n     return { email, role: roleSlug, status: BulkInviteStatus.AlreadyInvited };\n   }\n \n-  if (!canInviteNewUsers) {\n-    return {\n-      email,\n-      role: roleSlug,\n-      status: BulkInviteStatus.Error,\n-      error:\n-        'Invite this user to the root organization before adding them to a sub-organization.',\n-    };\n-  }\n-\n   try {\n+    const inviteRoleSlug = isSubOrg\n+      ? getScopedWorkosSubOrganizationRoleSlug({\n+          firestoreOrgId,\n+          role: roleSlug,\n+        })\n+      : roleSlug;\n     const invitation = await sendWorkosInvite({\n       organizationId: workosOrgId,\n       email,\n       inviterUserId,\n-      roleSlug,\n+      roleSlug: inviteRoleSlug,\n     });\n```\n\nThe seat-availability assertion is also simplified, since the `canInviteNewUsers` short-circuit no longer exists:\n\n#### [`apps/backend/src/app/api/organization/members/bulk-invite/service.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/bulk-invite/service.ts)\n```diff\n@@ -164,10 +210,8 @@\n   entries: BulkInviteEmailEntry[],\n   memberEmails: Set<string>,\n   invitedEmails: Map<string, string>,\n-  existingWorkosMemberEmails: Set<string> | undefined,\n-  canInviteNewUsers: boolean\n+  existingWorkosMemberEmails: Set<string> | undefined\n ): void {\n-  if (!canInviteNewUsers) return;\n   if (!hasSubscriptionSeatsLimit(organization)) return;\n```\n\n**[Breaking Change]** *Medium risk*: `executeBulkInvite` / `processInviteEntry` signatures changed (`canInviteNewUsers` removed, `firestoreOrgId` now required). All callers must pass `firestoreOrgId`.\n\n**[Auth]** *Medium risk*: New email addresses can now be invited directly into a sub-organization with a scoped role; previously this was blocked, expanding who can be onboarded without root-org membership.\n\n## Section 2: Role-Limit Enforcement\n\n**Files:** `apps/backend/src/app/api/organization/members/bulk-invite/service.ts`, `apps/backend/src/data/models/organization/creation/handlers.ts`\n\nWorkOS caps a single organization membership at 10 roles. Because each sub-org adds a scoped role to an existing root member's membership, adding to too many sub-orgs would silently fail at the WorkOS layer. This branch surfaces that limit up front.\n\nIn the bulk-invite service, the existing-member branch now resolves the user's WorkOS membership, computes the prospective role set, and returns a clear error before any side effects if it would exceed the cap:\n\n#### [`apps/backend/src/app/api/organization/members/bulk-invite/service.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/bulk-invite/service.ts)\n```diff\n@@ -93,7 +106,44 @@\n   }\n \n   // Existing root WorkOS members should get a scoped sub-org role, not a new invite.\n-  if (existingWorkosMemberEmails?.has(email)) {\n+  if (isSubOrg && existingWorkosMemberEmails?.has(email)) {\n+    const userId = existingWorkosMemberIdsByEmail?.get(email);\n+    if (!userId) {\n+      return {\n+        email, role: roleSlug, status: BulkInviteStatus.Error,\n+        error: 'Root organization membership not found.',\n+      };\n+    }\n+\n+    const membership = await getWorkOsOrganizationMembership({\n+      organizationId: workosOrgId,\n+      userId,\n+    });\n+    if (!membership) {\n+      return {\n+        email, role: roleSlug, status: BulkInviteStatus.Error,\n+        error: 'Root organization membership not found.',\n+      };\n+    }\n+\n+    const nextRoleSlugs = withScopedWorkosOrganizationRole({\n+      roleSlugs: getWorkosMembershipRoleSlugs(membership),\n+      firestoreOrgId,\n+      role: roleSlug,\n+    });\n+    if (nextRoleSlugs.length > MAX_WORKOS_MEMBERSHIP_ROLES) {  // <-- 10-role cap\n+      return {\n+        email, role: roleSlug, status: BulkInviteStatus.Error,\n+        error: WORKOS_MEMBERSHIP_ROLE_LIMIT_MESSAGE,\n+      };\n+    }\n+\n     return { email, role: roleSlug, status: BulkInviteStatus.Added };\n   }\n```\n\nThe same cap is enforced during sub-organization creation in `createSubOrganizationService`. Rather than failing the whole creation, it logs and skips seeding the creator's scoped role when the limit would be exceeded:\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/data/models/organization/creation/handlers.ts)\n```diff\n@@ -357,26 +358,34 @@\n+  const latestRoleSlugs = withScopedWorkosOrganizationRole({\n+    roleSlugs: getWorkosMembershipRoleSlugs(latestCreatorMembership),\n+    firestoreOrgId,\n+    role: WorkosMembershipRole.Owner,\n+  });\n+  if (latestRoleSlugs.length > MAX_WORKOS_MEMBERSHIP_ROLES) {\n+    logInfo('Skipped seeding sub-organization creator WorkOS role', {\n+      orgId: firestoreOrgId, rootOrgId,\n+      workosOrgId: resolvedWorkosOrgId, userId: creatorUserId,\n+    });\n+  } else {\n     await updateOrganizationMembership({\n-      organizationMembershipId: creatorMembership.id,\n-      roleSlugs: withScopedWorkosOrganizationRole({ ... }),\n+      organizationMembershipId: latestCreatorMembership.id,\n+      roleSlugs: latestRoleSlugs,\n     });\n```\n\n**[Database/External API]** *Medium risk*: The bulk-invite path now makes an additional `getWorkOsOrganizationMembership` call per existing member, adding WorkOS API round-trips during large bulk operations.\n\n**[Breaking Change]** *Low risk*: Sub-org creation no longer throws on role overflow; instead it proceeds and skips seeding, changing the side-effect contract for the creator's role.\n\n## Section 3: Route Wiring\n\n**Files:** `apps/backend/src/app/api/organization/members/bulk-invite/route.ts`, `apps/backend/src/app/api/organization/members/invite/route.ts`, `apps/backend/src/app/api/v0/organization/users/handlers.ts`\n\nThe bulk-invite route now builds a lowercase-email-to-WorkOS-id map and always forwards the existing-member set, along with the new `isSubOrg` and `firestoreOrgId` flags:\n\n#### [`apps/backend/src/app/api/organization/members/bulk-invite/route.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/bulk-invite/route.ts)\n```diff\n@@ -85,18 +85,23 @@\n+      const workosMemberIdsByEmail = new Map(\n+        users.map((member) => [member.email.toLowerCase(), member.id])\n+      );\n \n       const results = await executeBulkInvite({\n         entries, memberEmails, invitedEmails,\n+        isSubOrg,\n+        firestoreOrgId,\n         workosOrgId: user.workosOrgId,\n         ...\n-        existingWorkosMemberEmails: isSubOrg ? workosMemberEmails : undefined,\n-        canInviteNewUsers: !isSubOrg,\n+        existingWorkosMemberEmails: workosMemberEmails,\n+        existingWorkosMemberIdsByEmail: workosMemberIdsByEmail,\n       });\n```\n\nThe single-invite route and the v0 users handler are updated to satisfy the now-required `firestoreOrgId` parameter:\n\n#### [`apps/backend/src/app/api/organization/members/invite/route.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/invite/route.ts)\n```diff\n@@ -82,6 +82,7 @@\n         entries: [{ email: lookupEmail, role }],\n         memberEmails, invitedEmails,\n+        firestoreOrgId,\n         workosOrgId: user.workosOrgId,\n```\n\n#### [`apps/backend/src/app/api/v0/organization/users/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/v0/organization/users/handlers.ts)\n```diff\n@@ -134,6 +134,7 @@\n     entries, memberEmails, invitedEmails,\n+    firestoreOrgId: user.firestoreOrgId,\n     workosOrgId: user.workosOrgId,\n```\n\n**[Config]** *Low risk*: Email keys are lowercased when building the id map, matching the existing email-normalization convention used elsewhere in the flow.\n\n## Section 4: WorkOS Client Type Widening\n\n**Files:** `apps/backend/src/clients/workos/index.ts`, `apps/backend/src/lib/workos/invitations.ts`\n\nTo let scoped sub-org role slugs (e.g. `org-sub-org-123-user`) flow through to WorkOS, the `roleSlug` parameter type is widened in both the low-level client and the `lib` wrapper:\n\n#### [`apps/backend/src/clients/workos/index.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/clients/workos/index.ts)\n```diff\n@@ -1,6 +1,9 @@\n-import { WorkosMembershipRole } from '@factory/common/organization';\n+import {\n+  type ScopedWorkosOrganizationRoleSlug,\n+  WorkosMembershipRole,\n+} from '@factory/common/organization';\n@@ -330,7 +333,7 @@\n-  roleSlug?: WorkosMembershipRole;\n+  roleSlug?: WorkosMembershipRole | ScopedWorkosOrganizationRoleSlug;\n```\n\n#### [`apps/backend/src/lib/workos/invitations.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/lib/workos/invitations.ts)\n```diff\n@@ -18,7 +21,7 @@\n-  roleSlug?: WorkosMembershipRole;\n+  roleSlug?: WorkosMembershipRole | ScopedWorkosOrganizationRoleSlug;\n```\n\n**[Breaking Change]** *Low risk*: Type-only widening; existing callers passing `WorkosMembershipRole` remain valid.\n\n## Section 5: Sub-Org Creation `creatorUserId`\n\n**Files:** `apps/backend/src/data/models/organization/creation/handlers.ts`\n\n`creatorUserId` becomes required (no longer optional) on `CreateSubOrganizationServiceParams`, and the conditional `if (creatorUserId)` wrapper is replaced by an unconditional membership lookup that throws when the creator's membership is missing:\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/data/models/organization/creation/handlers.ts)\n```diff\n@@ -150,7 +151,7 @@\n   region?: FactoryRegion;\n-  creatorUserId?: string;\n+  creatorUserId: string;\n }\n@@ -357,26 +358,34 @@\n-  if (creatorUserId) {\n-    const creatorMembership = await getWorkOsOrganizationMembership({ ... });\n-    if (!creatorMembership) { throw new MetaError(...); }\n+  const latestCreatorMembership = await getWorkOsOrganizationMembership({\n+    organizationId: resolvedWorkosOrgId,\n+    userId: creatorUserId,\n+  });\n+  if (!latestCreatorMembership) {\n+    throw new MetaError('Creator WorkOS membership not found', { ... });\n+  }\n```\n\n**[Breaking Change]** *Medium risk*: `creatorUserId` is now mandatory; any caller that previously omitted it will fail type-checking and must supply a creator id.\n\n## Section 6: Test Coverage\n\n**Files:** `apps/backend/src/app/api/organization/members/bulk-invite/route.test.ts`, `apps/backend/src/app/api/organization/members/bulk-invite/service.test.ts`, `apps/backend/src/data/models/organization/creation/handlers.test.ts`\n\nThe tests mirror each behavioral change. Both bulk-invite test files mock `getWorkOsOrganizationMembership`, default it to a single-role membership, and add cases for the new flows. The most telling change is the renamed route test: what used to *block* out-of-root emails now *invites* them with a scoped role.\n\n#### [`apps/backend/src/app/api/organization/members/bulk-invite/route.test.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-2/apps/backend/src/app/api/organization/members/bulk-invite/route.test.ts)\n```diff\n@@ -648,7 +731,7 @@\n-  it('blocks sub-organization adds for emails outside the root WorkOS org', async () => {\n+  it('invites emails outside the root WorkOS org with a scoped sub-organization role', async () => {\n@@ -674,7 +757,12 @@\n-    expect(sendWorkosInvite).not.toHaveBeenCalled();\n+    expect(sendWorkosInvite).toHaveBeenCalledWith(\n+      expect.objectContaining({\n+        email: '[email redacted]',\n+        roleSlug: 'org-sub-org-123-user',\n+      })\n+    );\n```\n\nNew service tests assert the scoped-invite slug for new sub-org users, the \"added\" status for existing root members, and the role-limit error fired before any side effects (using a mocked membership with nine existing scoped roles). The creation test adds a case verifying that hitting the 10-role limit still creates the sub-org (`set` and `createWorkosSubOrganizationRoles` called) while skipping `updateOrganizationMembership`, and threads `creatorUserId` through the `createSubOrganization` helper.\n\n**[Testing]** *Low risk*: Tests broaden several exact-match assertions to `expect.objectContaining(...)`, which is appropriate given new fields now flow into `assignScopedOrganizationRole`.\n\n## How It Fits Together\n\nA bulk or single invite enters through one of the routes in **Section 3**, which now always hands the service a complete picture: whether the target is a sub-org (`isSubOrg`), its `firestoreOrgId`, the set of existing WorkOS member emails, and a map from those emails to WorkOS user ids. `executeBulkInvite` then dispatches each entry to `processInviteEntry` (**Section 1**), which splits into two paths. Existing root members take the \"add scoped role\" branch, where the **Section 2** role-limit guard resolves their membership and rejects with a friendly message if a tenth role would overflow WorkOS's cap. Brand-new emails take the invite branch and, for sub-orgs, are sent a scoped role slug, made possible by the type widening in **Section 4** so that `ScopedWorkosOrganizationRoleSlug` values pass cleanly through `sendWorkosInvite`.\n\nThe same 10-role ceiling shows up at organization birth: **Section 5**'s `createSubOrganizationService` now demands a `creatorUserId` and, sharing the **Section 2** logic, seeds the creator's owner-scoped role only when it fits, otherwise logging and moving on so creation never hard-fails on a full membership. The tests in **Section 6** lock in this trigger \u2192 check \u2192 side-effect arc end to end, most visibly by flipping the old \"block out-of-root emails\" expectation into a \"scoped invite sent\" assertion.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Catch WorkOS membership lookup errors per email\n\n`processInviteEntry` awaits `getWorkOsOrganizationMembership` without a `try/catch`, so a transient WorkOS failure will reject `executeBulkInvite` and fail the whole request (potentially after other invites were already sent) instead of returning a per-email `status: \"error\"` result; wrapping that lookup and converting failures into a single-entry error keeps bulk semantics consistent.",
+          "diff_hunk": "@@ -93,7 +106,44 @@ async function processInviteEntry({\n   }\n \n   // Existing root WorkOS members should get a scoped sub-org role, not a new invite.\n-  if (existingWorkosMemberEmails?.has(email)) {\n+  if (isSubOrg && existingWorkosMemberEmails?.has(email)) {\n+    const userId = existingWorkosMemberIdsByEmail?.get(email);\n+    if (!userId) {\n+      return {\n+        email,\n+        role: roleSlug,\n+        status: BulkInviteStatus.Error,\n+        error: 'Root organization membership not found.',\n+      };\n+    }\n+\n+    const membership = await getWorkOsOrganizationMembership({",
+          "line": 120,
+          "path": "apps/backend/src/app/api/organization/members/bulk-invite/service.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Guard scoped-role assignment/audit failures in bulk response\n\nIn the sub-org `Added` branch, `assignScopedOrganizationRole` and `recordAuditEvent` are awaited without guarding, so a single WorkOS or audit failure will throw and abort the entire bulk response even though earlier entries may have succeeded; catching and converting these to `status: \"error\"` for just that email (then continuing) avoids partial side effects plus a 500/empty response.",
+          "diff_hunk": "@@ -85,18 +85,23 @@ export async function POST(\n           invitation.id,\n         ])\n       );\n+      const workosMemberIdsByEmail = new Map(\n+        users.map((member) => [member.email.toLowerCase(), member.id])\n+      );\n \n       const results = await executeBulkInvite({\n         entries,\n         memberEmails,\n         invitedEmails,\n+        isSubOrg,\n+        firestoreOrgId,\n         workosOrgId: user.workosOrgId,\n         inviterUserId: user.id,\n         inviterEmail: user.email,\n         inviterFirstName: user.firstName,\n         organization,\n-        existingWorkosMemberEmails: isSubOrg ? workosMemberEmails : undefined,\n-        canInviteNewUsers: !isSubOrg,\n+        existingWorkosMemberEmails: workosMemberEmails,\n+        existingWorkosMemberIdsByEmail: workosMemberIdsByEmail,\n       });\n \n       for (const result of results) {",
+          "line": 107,
+          "path": "apps/backend/src/app/api/organization/members/bulk-invite/route.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Ensure v0 invite respects active sub-organization context\n\n`handleV0RouteMiddleware` can scope human requests to a sub-organization via the active-org header, but `inviteUserHandler` always builds `memberEmails` from root `listWorkOsOrgUsers(...)` and calls `executeBulkInvite` with default `isSubOrg=false`, so sub-org-scoped requests will treat existing root members as `AlreadyMember` and update the root membership role instead of granting a scoped sub-org role (and new invites will use an unscoped `roleSlug`); either plumb `isSubOrg` plus the root-member sets, or explicitly set `disableSubOrgRoute: true` on the v0 invite route.",
+          "diff_hunk": "@@ -134,6 +134,7 @@ export async function inviteUserHandler(\n     entries,\n     memberEmails,\n     invitedEmails,\n+    firestoreOrgId: user.firestoreOrgId,",
+          "line": 137,
+          "path": "apps/backend/src/app/api/v0/organization/users/handlers.ts",
+          "start_line": null
+        },
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Avoid throwing after creating sub-org resources on creator membership errors\n\n`createSubOrganizationService` writes the Firestore org doc and creates WorkOS roles before fetching/updating the creator\u2019s WorkOS membership; if that lookup/update fails, the request throws after side effects, leaving a partially-created sub-org that a retry can duplicate, so the creator seeding step should be best-effort (log + continue) or moved before irreversible writes (or paired with compensating cleanup).",
+          "diff_hunk": "@@ -357,26 +358,34 @@ export async function createSubOrganizationService({\n     workosOrgId: resolvedWorkosOrgId,\n   });\n \n-  if (creatorUserId) {\n-    const creatorMembership = await getWorkOsOrganizationMembership({\n-      organizationId: resolvedWorkosOrgId,\n+  const latestCreatorMembership = await getWorkOsOrganizationMembership({",
+          "line": 361,
+          "path": "apps/backend/src/data/models/organization/creation/handlers.ts",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "23779b0f417bef480e9c20040bd900ec0158f8ee",
+    "final_sha": "54d43037a782354226ac389480ac9a97454cc4ed",
+    "head_branch": "nikita/so-qol-2",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/QOL-2"
+    ],
+    "merged_at": "2026-06-23T03:40:40Z",
+    "pr_number": 15127,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15127",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "npm -w apps/backend run test -- src/app/api/organization/members/bulk-invite/route.test.ts src/app/api/organization/members/bulk-invite/service.test.ts src/data/models/organization/creation/handlers.test.ts && npm -w apps/backend run typecheck"
+}

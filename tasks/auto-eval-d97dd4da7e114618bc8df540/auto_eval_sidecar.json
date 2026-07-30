@@ -1,0 +1,963 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-d97dd4da7e114618bc8df540.json",
+  "changed_files": [
+    "apps/backend/src/services/automations/ci-yaml-editor.test.ts",
+    "apps/backend/src/services/automations/ci-yaml-editor.ts",
+    "apps/backend/src/services/integrations/github/droid-action.test.ts",
+    "apps/backend/src/services/integrations/github/droid-action.ts",
+    "packages/frontend/src/features/automations-v2/utils/buildCITemplateYamlParams.test.ts",
+    "packages/frontend/src/features/automations-v2/utils/buildCITemplateYamlParams.ts"
+  ],
+  "readiness": {
+    "base_passed": false,
+    "final_passed": true,
+    "pr_number": 15055,
+    "status": "accepted_discriminative",
+    "task_id": "auto-eval-d97dd4da7e114618bc8df540",
+    "validator_command": "npm -w apps/backend run test -- src/services/automations/ci-yaml-editor.test.ts src/services/integrations/github/droid-action.test.ts && npm run test --workspace=@factory/frontend -- buildCITemplateYamlParams.test.ts && npm -w apps/backend run typecheck && npm run typecheck --workspace=@factory/frontend"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27847727206/job/82420391111",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27847727235/job/82420390777",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27847727206/job/82420391951",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "fail",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82416854848",
+          "name": "desktop-e2e-status",
+          "state": "FAILURE",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846481823/job/82416648798",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846481873/job/82416649132",
+          "name": "droid",
+          "state": "SKIPPED",
+          "workflow": "Droid Tag"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070359/job/82416129226",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070346/job/82416122335",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070371/job/82416117387",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070308/job/82416011068",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070305/job/82415723897",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070305/job/82415723713",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070349/job/82415722413",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070371/job/82415545800",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070371/job/82415545795",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070385/job/82415555124",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070395/job/82415554785",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070385/job/82415555461",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070395/job/82415555093",
+          "name": "smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070346/job/82415507794",
+          "name": "desktop-build",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415531756",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070349/job/82415530194",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070359/job/82415516976",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415532046",
+          "name": "e2e-tests-exec-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415532063",
+          "name": "e2e-tests-exec",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415531926",
+          "name": "e2e-tests-acp",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415531845",
+          "name": "e2e-tests-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415531973",
+          "name": "e2e-tests-mission",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415531946",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415531962",
+          "name": "git-ai-install-e2e",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415531992",
+          "name": "e2e-tests",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "fail",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509206",
+          "name": "desktop-e2e (6)",
+          "state": "FAILURE",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509236",
+          "name": "desktop-e2e (4)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509235",
+          "name": "desktop-e2e (2)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509201",
+          "name": "desktop-e2e (1)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509190",
+          "name": "desktop-e2e (3)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509203",
+          "name": "desktop-e2e (5)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509212",
+          "name": "desktop-e2e (7)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415509209",
+          "name": "desktop-e2e (8)",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070343/job/82415514650",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070343/job/82415514852",
+          "name": "test-cli-shard",
+          "state": "SKIPPED",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070367/job/82415503922",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070367/job/82415504419",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070367/job/82415504409",
+          "name": "test-auto-update",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070383/job/82415497607",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070383/job/82415497769",
+          "name": "signal-build",
+          "state": "SKIPPED",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070308/job/82415451911",
+          "name": "qa-web",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070308/job/82415451876",
+          "name": "qa-backend",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070308/job/82415452690",
+          "name": "qa-cli",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846076422/job/82415436492",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846076422/job/82415437085",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070280/job/82415413634",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070278/job/82415413504",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846076427/job/82415433546",
+          "name": "update",
+          "state": "SKIPPED",
+          "workflow": "Storybook Visual Update"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070423/job/82415432959",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070395/job/82415414287",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415414045",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070385/job/82415414330",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070371/job/82415414120",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070305/job/82415413785",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070423/job/82415430927",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070359/job/82415413978",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070367/job/82415414056",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070232/job/82415413517",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070292/job/82415413716",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070249/job/82415413680",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070349/job/82415413972",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070423/job/82415429144",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070283/job/82415413762",
+          "name": "droid-review",
+          "state": "SUCCESS",
+          "workflow": "Droid Auto Review"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070316/job/82415413780",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070343/job/82415413999",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070262/job/82415413743",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070308/job/82415413778",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070268/job/82415427623",
+          "name": "droid",
+          "state": "SKIPPED",
+          "workflow": "Droid Tag"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070245/job/82415413698",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070274/job/82415414439",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070277/job/82415413615",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070234/job/82415413458",
+          "name": "visual",
+          "state": "SUCCESS",
+          "workflow": "Storybook Visual"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070286/job/82415413605",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070357/job/82415413942",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070289/job/82415413728",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070383/job/82415413892",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070346/job/82415413977",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846069135/job/82415412307",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070213/job/82415413406",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070246/job/82415413617",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070241/job/82415413606",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070423/job/82415415308",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070254/job/82415413419",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070423/job/82415415193",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070287/job/82415413594",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070294/job/82415413681",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070358/job/82415414537",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070423/job/82415414903",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/27846070385/job/82415414797",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/4WF1bRd3dtCte3GyLsPKkSkYQQpG",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/6n1gx86Qq55ZoVCTtnwgdeSpFnER",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/BcSo3jc1GRGRfLAtvTGRuCt8sqLo",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/75542a80-a68b-49b1-b038-a86a9d9ccc4e/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/75542a80-a68b-49b1-b038-a86a9d9ccc4e",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [],
+      "pr_description": "## Description\n\nThe Software Factory \"Code Review\" automation templates generated a `droid-review.yml` whose `Factory-AI/droid-action` step passed inputs the action does not accept:\n\n- **Wrong input names** \u2014 emitted `depth` / `model` / `reasoning`, but the action reads `review_depth` / `review_model` / `reasoning_effort`, so all three were silently ignored.\n- **Dropped \"Shallow\" depth** \u2014 only `depth: deep` was ever written, so a user picking \"Shallow\" still got a deep review.\n- **Dead `prompt:` input** \u2014 `droid-action` has no `prompt` input, so the injected value was ignored.\n\nThis fixes all three across every surface that reads or writes these inputs:\n\n- `packages/frontend/.../utils/buildCITemplateYamlParams.ts` (create-page template builder): emit `review_depth` for both shallow and deep; rename `model`/`reasoning` \u2192 `review_model`/`reasoning_effort`.\n- `apps/backend/.../automations/ci-yaml-editor.ts` (edit-path mode handler): rename the same keys; stop injecting `prompt:` on both the create and edit paths.\n- `apps/backend/.../integrations/github/droid-action.ts` (workflow parser): read the new key names so existing automations round-trip correctly in the edit UI.\n\nOnly the Code Review / Code Review + Security automation type used these droid-action `with:` inputs. Wiki, QA, and Security Audit automations drive `droid exec` via CLI flags/slash-commands and are unaffected; session automations (Triage, Slack, Scheduled, Incident) use the prompt as real session input and are untouched.\n\n## Related Issue\n\nCloses AUT-721\n\n## Potential Risk & Impact\n\n- The emitted YAML keys now match the published `Factory-AI/droid-action` input contract; no shared types, API, or protocol changes.\n- Removing `prompt:` is behavior-preserving because the action already ignored it.\n- Existing automations created before this fix still carry the old (ignored) keys in their committed `droid-review.yml`. They keep running on the action's defaults exactly as before; opening and re-saving them in the edit UI migrates them to the correct keys.\n\n## How Has This Been Tested?\n\n- New + updated unit tests:\n  - `buildCITemplateYamlParams.test.ts` (new, 5 cases): `review_depth` emitted for both depths; correct `review_model`/`reasoning_effort` names; no legacy keys; custom template empty.\n  - `ci-yaml-editor.test.ts` (+2): `review_*` emission on code-review edits; no `prompt:` injected on create or edit.\n  - `droid-action.test.ts` (+1): parser round-trips `review_depth`/`review_model`/`reasoning_effort`.\n- `npm run test` (filtered) \u2014 backend (86) + frontend (11) green.\n- `npm run typecheck` \u2014 `@factory/frontend` and `backend` pass.\n- `npm run lint` (eslint, per-package) \u2014 changed files clean.\n\n## UI/UX Evidence\n\nN/A \u2014 no user-visible surface changes. The change only affects the YAML text that the existing Automations create/edit flow generates; no component, layout, or copy changes. (Eligible for the `no-ui-change` label.)\n\n## Backwards Compatibility\n\nPersisted `droid-review.yml` files generated by the old code contain the ignored `depth`/`model`/`reasoning`/`prompt` keys. Those workflows continue to run unchanged (the action was already falling back to its defaults for them). The parser now reads only the correct `review_*` keys, so a not-yet-migrated workflow will show default depth/model/reasoning in the edit UI until it is re-saved, at which point the correct keys are written. No API, protocol (`FACTORY_PROTOCOL_VERSION`), or Firestore schema changes.\n\n## E2E Coverage\n\nNo e2e harness exists for the Automations CI-YAML builder/parser; the fixed behavior is covered by the unit tests listed above. (Eligible for the `no-e2e-needed` label.)\n\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Align CI Review Inputs with `droid-action` Schema\n\nComparing eric/fix-ci-review-inputs \u2192 dev\n\n## Overview\n\nThis change fixes a mismatch between the input names that Factory's CI automation tooling generated and the input names that the `Factory-AI/droid-action` GitHub Action actually consumes for code review. Previously, both the backend YAML editor and the frontend template builder emitted the short keys `model`, `reasoning`, and `depth`, which the action ignored, meaning user-configured review settings silently had no effect. The fix renames these to the schema-correct `review_model`, `reasoning_effort`, and `review_depth` across the write path (backend `ci-yaml-editor.ts` and frontend `buildCITemplateYamlParams.ts`) and the read/parse path (`droid-action.ts`). It also removes the injection of `customPrompt` as a `prompt` input on the droid-action step, since that input is not part of the review contract. New and expanded unit tests lock in the corrected key names and assert the legacy keys are no longer emitted.\n\n## Diagram\n\n```mermaid\ngraph TD\n    subgraph Frontend\n        A[CITemplateConfig] --> B[buildCITemplateYamlParams.ts]\n    end\n    subgraph Backend Write Path\n        C[applyModeChangesToInputs] --> D[ci-yaml-editor.ts]\n        E[buildCreateContent / applyEditChanges] --> D\n    end\n    subgraph GitHub Workflow\n        F[\".github/workflows/*.yml<br/>review_depth / review_model / reasoning_effort\"]\n    end\n    subgraph Backend Read Path\n        G[parseDroidActionWorkflow] --> H[droid-action.ts]\n    end\n    B --> F\n    D --> F\n    F --> G\n    H --> I[(droidActionInputs<br/>depth / model / reasoning)]\n```\n\n## Contents\n- **Section 1: Backend YAML Write Path** - Renames review input keys and drops the `prompt` injection\n- **Section 2: Frontend Template Builder** - Emits schema-correct review input names\n- **Section 3: Backend Workflow Parser** - Reads the new input names back into the internal model\n- **Section 4: Test Coverage** - New and updated tests pinning the corrected key contract\n- **How It Fits Together** - End-to-end round trip between writer, workflow, and parser\n\n## Section 1: Backend YAML Write Path\n\n**Files**: `apps/backend/src/services/automations/ci-yaml-editor.ts`\n\nThe core mapping from a review \"mode\" configuration to droid-action inputs used short key names that the action did not recognize. The fix renames them to the names defined by the action's input schema so the configured model, reasoning effort, and review depth actually take effect.\n\n#### [`apps/backend/src/services/automations/ci-yaml-editor.ts`](https://github.com/Factory-AI/factory-mono/blob/eric/fix-ci-review-inputs/apps/backend/src/services/automations/ci-yaml-editor.ts)\n```diff\n@@ -340,13 +340,13 @@\n       inputs.automatic_security_review = mode.securityReview;\n     }\n     if (mode.model && mode.model.trim()) {\n-      inputs.model = mode.model.trim();\n+      inputs.review_model = mode.model.trim();          // <-- schema-correct key\n     }\n     if (mode.reasoning && mode.reasoning.trim()) {\n-      inputs.reasoning = mode.reasoning.trim();\n+      inputs.reasoning_effort = mode.reasoning.trim();  // <-- schema-correct key\n     }\n     if (mode.depth) {\n-      inputs.depth = mode.depth;\n+      inputs.review_depth = mode.depth;                 // <-- schema-correct key\n     }\n```\n\nThe change also removes the logic that wrote `customPrompt` into a `prompt` input on the droid-action step. This applied in two places: the edit path (`applyEditChanges`) and the create path (`buildCreateContent`). Since `prompt` is not part of the review input contract, both blocks are deleted.\n\n#### [`apps/backend/src/services/automations/ci-yaml-editor.ts`](https://github.com/Factory-AI/factory-mono/blob/eric/fix-ci-review-inputs/apps/backend/src/services/automations/ci-yaml-editor.ts)\n```diff\n@@ -640,17 +640,6 @@\n-  if (changes.customPrompt && changes.customPrompt.trim()) {\n-    const loc = findDroidActionStep(doc);\n-    if (!loc) {\n-      throw new Error(\n-        'Could not find a Factory-AI/droid-action step to update.'\n-      );\n-    }\n-    setDroidActionInputs(doc, loc, { prompt: changes.customPrompt });\n-    summary.push('Updated droid-action `prompt` input');\n-  }\n-\n   if (changes.customCIModel && changes.customCIModel.trim()) {\n```\n\n#### [`apps/backend/src/services/automations/ci-yaml-editor.ts`](https://github.com/Factory-AI/factory-mono/blob/eric/fix-ci-review-inputs/apps/backend/src/services/automations/ci-yaml-editor.ts)\n```diff\n@@ -955,10 +944,6 @@\n-  if (changes?.customPrompt && changes.customPrompt.trim()) {\n-    withBlock.prompt = changes.customPrompt;\n-  }\n-\n   mergeCustomCIModel(withBlock, changes?.customCIModel);\n```\n\n**Impact & Risks**\n- **Breaking Change** *Medium risk*: Newly generated/edited workflows emit `review_model`, `reasoning_effort`, and `review_depth` instead of the previous keys. Existing committed workflows with the old keys are unaffected by this writer but only become functional once re-edited.\n- **Config** *Low risk*: `customPrompt` is no longer written to the workflow as a `prompt` input; any reliance on that behavior is dropped.\n\n## Section 2: Frontend Template Builder\n\n**Files**: `packages/frontend/src/features/automations-v2/utils/buildCITemplateYamlParams.ts`\n\nThe frontend template builder mirrors the backend renaming. Notably, `review_depth` is now always emitted (using the raw config value) rather than conditionally emitting `depth: deep` only for the deep setting. This makes the shallow case explicit in the generated YAML. The unused `CIReviewDepth` import is removed accordingly.\n\n#### [`packages/frontend/src/features/automations-v2/utils/buildCITemplateYamlParams.ts`](https://github.com/Factory-AI/factory-mono/blob/eric/fix-ci-review-inputs/packages/frontend/src/features/automations-v2/utils/buildCITemplateYamlParams.ts)\n```diff\n@@ -1,4 +1,4 @@\n-import { CIAutomationTemplateId, CIReviewDepth } from '../enums';\n+import { CIAutomationTemplateId } from '../enums';\n@@ -28,16 +28,14 @@\n   if (config.securityReview) {\n     lines.push('automatic_security_review: true');\n   }\n-  if (config.depth === CIReviewDepth.Deep) {\n-    lines.push('depth: deep');\n-  }\n+  lines.push(`review_depth: ${config.depth}`);   // <-- always emit, raw value\n   const model = config.model.trim();\n   if (model) {\n-    lines.push(`model: ${yamlScalar(model)}`);\n+    lines.push(`review_model: ${yamlScalar(model)}`);\n   }\n   const reasoning = config.reasoning.trim();\n   if (reasoning) {\n-    lines.push(`reasoning: ${yamlScalar(reasoning)}`);\n+    lines.push(`reasoning_effort: ${yamlScalar(reasoning)}`);\n   }\n```\n\n**Impact & Risks**\n- **Breaking Change** *Low risk*: Behavioral shift from conditionally emitting only `depth: deep` to always emitting `review_depth: <value>`. Consumers must accept the new key for both shallow and deep depths.\n\n## Section 3: Backend Workflow Parser\n\n**Files**: `apps/backend/src/services/integrations/github/droid-action.ts`\n\nFor round-trip consistency, the parser that scans existing workflows must read the new input names back into its internal `droidActionInputs` model. The internal field names (`model`, `reasoning`, `depth`) are preserved; only the YAML keys being looked up change.\n\n#### [`apps/backend/src/services/integrations/github/droid-action.ts`](https://github.com/Factory-AI/factory-mono/blob/eric/fix-ci-review-inputs/apps/backend/src/services/integrations/github/droid-action.ts)\n```diff\n@@ -322,13 +322,13 @@\n     const bots = getInput('allowed_bots');\n     if (bots) droidActionInputs.allowedBots = bots;\n \n-    const model = getInput('model');\n+    const model = getInput('review_model');         // <-- read new key\n     if (model) droidActionInputs.model = model;\n \n-    const reasoning = getInput('reasoning');\n+    const reasoning = getInput('reasoning_effort');  // <-- read new key\n     if (reasoning) droidActionInputs.reasoning = reasoning;\n \n-    const depth = getInput('depth');\n+    const depth = getInput('review_depth');          // <-- read new key\n     if (depth) droidActionInputs.depth = depth;\n   }\n```\n\n**Impact & Risks**\n- **Breaking Change** *Medium risk*: The parser no longer recognizes the legacy `model`/`reasoning`/`depth` keys. Older workflows still using those keys will parse as having unset review settings until regenerated.\n\n## Section 4: Test Coverage\n\n**Files**: `apps/backend/src/services/automations/ci-yaml-editor.test.ts`, `apps/backend/src/services/integrations/github/droid-action.test.ts`, `packages/frontend/src/features/automations-v2/utils/buildCITemplateYamlParams.test.ts`\n\nThe backend editor tests assert the new keys are emitted and the legacy keys are not, and that `customPrompt` is never injected as a `prompt` input on either the create or edit path.\n\n#### [`apps/backend/src/services/automations/ci-yaml-editor.test.ts`](https://github.com/Factory-AI/factory-mono/blob/eric/fix-ci-review-inputs/apps/backend/src/services/automations/ci-yaml-editor.test.ts)\n```diff\n@@ -134,6 +134,46 @@\n+  it('emits review_depth/review_model/reasoning_effort for code-review edits', () => {\n+    const result = applyEditChanges({\n+      yamlContent: WORKFLOW,\n+      changes: { mode: { modeId: 'code-review', model: 'gpt-5.4', reasoning: 'high', depth: 'shallow' } },\n+    });\n+    expect(result.newContent).toMatch(/review_depth: ['\"]?shallow['\"]?/);\n+    expect(result.newContent).toMatch(/review_model: ['\"]?gpt-5\\.4['\"]?/);\n+    expect(result.newContent).toMatch(/reasoning_effort: ['\"]?high['\"]?/);\n+    expect(result.newContent).not.toMatch(/^\\s*depth:/m);   // <-- legacy keys gone\n+  });\n+\n+  it('does not inject customPrompt as a droid-action `prompt` input', () => {\n+    const created = buildCreateContent({ /* ... */ });\n+    expect(created).not.toContain('prompt:');\n+  });\n```\n\nThe parser test feeds a workflow using the new keys and verifies they map back onto the internal `depth`/`model`/`reasoning` fields, confirming the read/write symmetry described in Sections 1 and 3.\n\n#### [`apps/backend/src/services/integrations/github/droid-action.test.ts`](https://github.com/Factory-AI/factory-mono/blob/eric/fix-ci-review-inputs/apps/backend/src/services/integrations/github/droid-action.test.ts)\n```diff\n@@ -174,6 +174,50 @@\n+  it('parses review_depth/review_model/reasoning_effort review inputs', async () => {\n+    // workflow YAML uses review_depth: deep / review_model: gpt-5.4 / reasoning_effort: high\n+    const results = await scanRepoForDroidActionWorkflows({ owner: 'TestOrg', repo: 'test-repo', token: 'test-token' });\n+    expect(results[0].droidActionInputs.depth).toBe('deep');\n+    expect(results[0].droidActionInputs.model).toBe('gpt-5.4');\n+    expect(results[0].droidActionInputs.reasoning).toBe('high');\n+  });\n```\n\nA brand-new frontend test file pins the template builder's output contract, including the always-emitted `review_depth` for both deep and shallow, the renamed `review_model`/`reasoning_effort` keys, the absence of legacy keys, and the empty-string result for the custom template.\n\n#### `packages/frontend/src/features/automations-v2/utils/buildCITemplateYamlParams.test.ts` _(new file)_\n```diff\n@@ -0,0 +1,60 @@\n+describe('buildCITemplateYamlParams', () => {\n+  it('emits review_depth for the shallow setting', () => {\n+    expect(buildCITemplateYamlParams({ ...base, depth: CIReviewDepth.Shallow })).toContain('review_depth: shallow');\n+  });\n+  it('uses the review_model and reasoning_effort input names', () => {\n+    const out = buildCITemplateYamlParams({ ...base, model: 'gpt-5.4', reasoning: 'high' });\n+    expect(out).toContain('review_model: \"gpt-5.4\"');\n+    expect(out).toContain('reasoning_effort: \"high\"');\n+  });\n+  it('returns empty params for the custom template', () => {\n+    expect(buildCITemplateYamlParams({ ...base, templateId: CIAutomationTemplateId.Custom })).toBe('');\n+  });\n+});\n```\n\n**Impact & Risks**\n- **Testing** *Low risk*: Pure test additions; they encode the corrected contract and guard against regressions.\n\n## How It Fits Together\n\nThe story is a single configuration round trip. A user's review settings start as a `CITemplateConfig` on the frontend, where `buildCITemplateYamlParams` (Section 2) now serializes them under the action's true input names. On the backend write path, `applyModeChangesToInputs` and the create/edit helpers in `ci-yaml-editor.ts` (Section 1) produce the same `review_model`, `reasoning_effort`, and `review_depth` keys, so whichever surface generates the workflow YAML, the `Factory-AI/droid-action` step finally receives inputs it recognizes. Closing the loop, `parseDroidActionWorkflow` in `droid-action.ts` (Section 3) reads those same keys back when scanning existing repositories, restoring read/write symmetry so the UI can faithfully reflect what is committed.\n\nThe trigger (user edits review config) flows through the writers into committed workflow YAML, then back through the parser on the next scan, and the test suite (Section 4) anchors each hop of that path. The removal of the `customPrompt` to `prompt` injection trims the write path down to exactly the review inputs that belong in the contract, eliminating a key the action never read.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Pin Factory-AI/droid-action to an immutable SHA\n\n`docs/github-actions.md` (GHA-001) requires any non-`actions/*`/`github/*` action to be pinned to a commit SHA, but the workflow generator still emits `uses: Factory-AI/droid-action@main` (floating ref). Since this PR touches the generator (and closes AUT-721), please switch the emitted ref to an immutable SHA and leave a comment with the human-readable source tag for upgrades.",
+          "diff_hunk": "@@ -955,10 +944,6 @@ export function buildCreateContent(params: BuildCreateParams): string {\n     }\n   }\n \n-  if (changes?.customPrompt && changes.customPrompt.trim()) {\n-    withBlock.prompt = changes.customPrompt;\n-  }\n-\n   mergeCustomCIModel(withBlock, changes?.customCIModel);",
+          "line": 947,
+          "path": "apps/backend/src/services/automations/ci-yaml-editor.ts",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "89d6a23931c32cc94a9c0bbfb82c65a0fd821377",
+    "final_sha": "bb7fbe38d35cb18c1deb678c4a34eb914be9f94f",
+    "head_branch": "eric/fix-ci-review-inputs",
+    "kind": "github_pr",
+    "linear_issue_urls": [],
+    "merged_at": "2026-06-19T20:46:50Z",
+    "pr_number": 15055,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15055",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "npm -w apps/backend run test -- src/services/automations/ci-yaml-editor.test.ts src/services/integrations/github/droid-action.test.ts && npm run test --workspace=@factory/frontend -- buildCITemplateYamlParams.test.ts && npm -w apps/backend run typecheck && npm run typecheck --workspace=@factory/frontend"
+}

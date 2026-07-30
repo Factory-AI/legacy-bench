@@ -1,0 +1,846 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-d5c48ad183d6a0c7eb589c30.json",
+  "changed_files": [
+    "apps/backend/src/data/models/organization/creation/handlers.test.ts",
+    "apps/backend/src/data/models/organization/creation/handlers.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15143,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-d5c48ad183d6a0c7eb589c30",
+    "validator_command": "npm -w apps/backend run test -- src/data/models/organization/creation/handlers.test.ts && npm -w apps/backend run typecheck"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003813626/job/82881438386",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003813557/job/82881438267",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003813557/job/82881438775",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556058/job/82881229123",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555995/job/82881208095",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555944/job/82881133785",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555945/job/82880979851",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555945/job/82880979864",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556152/job/82880963821",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556058/job/82880794194",
+          "name": "byom-web (windows)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556054/job/82880804778",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556058/job/82880794119",
+          "name": "byom-web (linux)",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556111/job/82880795163",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556068/job/82880798156",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556054/job/82880805008",
+          "name": "desktop-e2e",
+          "state": "SKIPPED",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556068/job/82880798468",
+          "name": "signal-build",
+          "state": "SKIPPED",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556079/job/82880794369",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555995/job/82880783847",
+          "name": "managed-computer",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556079/job/82880794754",
+          "name": "test-cli-shard",
+          "state": "SKIPPED",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556111/job/82880795615",
+          "name": "smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880792967",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880793519",
+          "name": "e2e-tests-exec",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880793193",
+          "name": "e2e-tests-acp",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880793056",
+          "name": "e2e-tests-mission",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880793126",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880793261",
+          "name": "git-ai-install-e2e",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556102/job/82880785894",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880793083",
+          "name": "e2e-tests-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880793123",
+          "name": "e2e-tests-exec-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880792961",
+          "name": "e2e-tests",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556048/job/82880782004",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556102/job/82880785987",
+          "name": "desktop-build",
+          "state": "SKIPPED",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556048/job/82880782340",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556092/job/82880780640",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556092/job/82880780851",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556092/job/82880780988",
+          "name": "test-auto-update",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556152/job/82880775474",
+          "name": "backend-slack-e2e",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555944/job/82880731841",
+          "name": "qa-backend",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555944/job/82880732213",
+          "name": "qa-web",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555944/job/82880732335",
+          "name": "qa-cli",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555944/job/82880694267",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556088/job/82880711778",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555934/job/82880693990",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556068/job/82880694250",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556058/job/82880694248",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556079/job/82880694285",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556152/job/82880694543",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556102/job/82880694349",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556111/job/82880694340",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555933/job/82880693873",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556048/job/82880694277",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555914/job/82880693758",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556092/job/82880694350",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555975/job/82880694193",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880694339",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555988/job/82880694109",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555945/job/82880694202",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556054/job/82880694263",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555930/job/82880693945",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555995/job/82880694191",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555952/job/82880694071",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555973/job/82880694280",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555913/job/82880694033",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555931/job/82880694064",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555929/job/82880694005",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555968/job/82880694060",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555925/job/82880693996",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555948/job/82880693991",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555924/job/82880693999",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555982/job/82880694069",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556048/job/82880708469",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555993/job/82880693965",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555968/job/82880705974",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555907/job/82880693854",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003555911/job/82880693814",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556088/job/82880694669",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556088/job/82880695108",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556088/job/82880695252",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556072/job/82880694820",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556088/job/82880695282",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003556088/job/82880694933",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28003552624/job/82880687418",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/2frHyfc3EW7T776X5Jx94Wsw39Bk",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/DLy3m5z2bf5HwEKC6rjdk58pEUxd",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/5t72xEfBk9rwKBgmt9A16iUMXJut",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/0d7bd42f-946e-4d6b-a672-aef4cd26eaaa/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/0d7bd42f-946e-4d6b-a672-aef4cd26eaaa",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/QOL-4"
+      ],
+      "pr_description": "## Description\nShortens generated sub-organization IDs. Sub-org Firestore document IDs were previously full UUIDs (`randomUUID()`); they are now compact 20-character base-36 strings (alphabet `0123456789abcdefghijklmnopqrstuvwxyz`).\nKey changes in `apps/backend/src/data/models/organization/creation/handlers.ts`:\n- Added `generateSubOrganizationId()` which builds a 20-char ID using `randomInt()` over the base-36 alphabet.\n- Added `createSubOrganizationFirestoreDocument()` which writes the new org via `.create()` (instead of `.set()`) so a colliding document ID fails instead of silently overwriting, and wraps the write in `retry()` from `@factory/utils/function` (up to 5 attempts, `delay: 0`) to regenerate the ID and retry on collision.\n- `createSubOrganizationService()` now delegates document creation to the new helper rather than generating a UUID and calling `.set()` directly.\n## Related Issue\nfixes PLT-427\n## Potential Risk & Impact\n- Newly created sub-organizations now use 20-character base-36 IDs instead of UUIDs. Existing organization documents are unaffected; this only changes the format of IDs generated going forward.\n- Switching from `.set()` to `.create()` makes writes fail on an existing document ID rather than overwriting it, which the retry logic handles by regenerating the ID (bounded to 5 attempts).\n- A 20-char base-36 ID has a very large keyspace, so collisions are extremely unlikely; the retry path is a safeguard.\n## How Has This Been Tested?\nUnit tests in `apps/backend/src/data/models/organization/creation/handlers.test.ts`:\n- Mocks updated from `randomUUID` to `randomInt` to assert deterministic generated IDs.\n- Existing creation test updated to expect the generated 20-char ID.\n- Added a test verifying that ID generation retries (and uses a newly generated ID) when the initial Firestore `.create()` fails.\n## Backwards Compatibility\nOnly affects the ID format of sub-organizations created after this change; existing organization documents and their IDs are unchanged. No API request/response, protocol, or persisted-schema changes.\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Sub-Organization ID Generation with Collision-Safe Retries\n\nComparing nikita/so-qol-4 \u2192 dev\n\n## Overview\n\nThis change reworks how sub-organization Firestore documents are created during sub-org provisioning. Previously, the service generated a UUID via `randomUUID()` and wrote the document using a blind `doc().set()`, which silently overwrites any existing document at the same path. The new approach generates a compact, 20-character base-36 identifier from `randomInt()` and writes it with Firestore's `create()` method, which fails if a document already exists at that ID. To handle the (rare) collision case where `create()` rejects, the write is wrapped in a `retry()` helper that regenerates a fresh ID on each attempt, up to five attempts. The accompanying test suite was updated to mock `randomInt` instead of `randomUUID`, exercise the new `create()` path, and add explicit coverage for the retry-on-collision behavior. The net effect is shorter, deterministic-format org IDs and a guarantee that sub-org creation never clobbers an existing document.\n\n## Diagram\n\n```mermaid\ngraph TD\n    subgraph Service\n        A[createSubOrganizationService] --> B[createSubOrganizationFirestoreDocument]\n    end\n    subgraph Retry Loop\n        B --> C(generateSubOrganizationId via randomInt)\n        C --> D{firestore.doc.create}\n        D -->|success| E[return firestoreOrgId]\n        D -->|rejects, ID exists| F{attempts < 5?}\n        F -->|yes| C\n        F -->|no| G[throw error]\n    end\n    E --> H[initializeUsageDocs + WorkOS roles]\n```\n\n## Contents\n- **Section 1: ID Generation Strategy** - Switch from randomUUID to randomInt-based 20-char base-36 IDs\n- **Section 2: Collision-Safe Document Creation** - Retry-wrapped `create()` replaces blind `set()`\n- **Section 3: Service Integration** - Wiring the new helper into `createSubOrganizationService`\n- **Section 4: Test Suite Updates** - Mock changes, `create()` assertions, and retry coverage\n- **How It Fits Together** - End-to-end provisioning flow\n\n## Section 1: ID Generation Strategy\n\n**Files**: `apps/backend/src/data/models/organization/creation/handlers.ts`\n\nThe module previously relied on `randomUUID` from `node:crypto`. The import is swapped for `randomInt`, which is used to index into a fixed alphabet. The `Firestore` type is also pulled in from `firebase-admin/firestore` for the new helper's signature, and the `retry` utility is imported.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.ts)\n```diff\n@@ -1,6 +1,6 @@\n-import { randomUUID } from 'node:crypto';\n+import { randomInt } from 'node:crypto';\n \n-import { FieldValue } from 'firebase-admin/firestore';\n+import { FieldValue, type Firestore } from 'firebase-admin/firestore';\n@@ -15,6 +15,7 @@\n import { MetaError, ResponseError400BadRequest } from '@factory/logging/errors';\n+import { retry } from '@factory/utils/function';\n import { createDefaultSubscriptionForNewOrg } from '@factory/utils/organization/subscription/utils';\n```\n\nA set of module-level constants defines the ID shape and retry policy. IDs are 20 characters drawn from a 36-symbol lowercase-alphanumeric alphabet, and creation is attempted up to five times with no delay between attempts.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.ts)\n```diff\n@@ -42,6 +43,13 @@\n const SUB_ORGANIZATION_FULL_NAME_DELIMITER = '/';\n const MAX_WORKOS_MEMBERSHIP_ROLES = 10;\n+const SUB_ORGANIZATION_ID_ALPHABET = '0123456789abcdefghijklmnopqrstuvwxyz';\n+const SUB_ORGANIZATION_ID_LENGTH = 20;\n+const SUB_ORGANIZATION_ID_MAX_ATTEMPTS = 5;\n+const SUB_ORGANIZATION_ID_RETRY_OPTIONS = {\n+  retries: SUB_ORGANIZATION_ID_MAX_ATTEMPTS,\n+  delay: 0,\n+} as const;\n```\n\nThe generator builds an ID by filling an array of the configured length, selecting one character per slot via `randomInt(alphabet.length)`:\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.ts)\n```diff\n@@ -183,6 +191,33 @@\n+function generateSubOrganizationId(): string {\n+  return Array.from(\n+    { length: SUB_ORGANIZATION_ID_LENGTH },\n+    () =>\n+      SUB_ORGANIZATION_ID_ALPHABET[\n+        randomInt(SUB_ORGANIZATION_ID_ALPHABET.length)  // <-- uniform index into 36-char alphabet\n+      ]\n+  ).join('');\n+}\n```\n\n**Impact & Risks**\n\n- **Breaking Change** *Medium risk*: Sub-org IDs change format from UUID (36 chars, hyphenated) to a 20-char base-36 string. Any code, logs, or stored references that assume UUID format for sub-org IDs may need review. ~103 bits of entropy keeps collision probability negligible.\n- **Security** *Low risk*: `randomInt` from `node:crypto` is a CSPRNG, so IDs remain unpredictable.\n\n## Section 2: Collision-Safe Document Creation\n\n**Files**: `apps/backend/src/data/models/organization/creation/handlers.ts`\n\nA new helper, `createSubOrganizationFirestoreDocument`, encapsulates the write. It wraps the generate-and-create cycle in `retry()`. Each attempt produces a *fresh* ID, then calls Firestore's `.create()` (rather than `.set()`). Because `create()` rejects when a document already exists at the target path, an ID collision triggers a retry with a brand-new ID. On success, the chosen ID is returned to the caller.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.ts)\n```diff\n@@ -183,6 +191,33 @@\n+async function createSubOrganizationFirestoreDocument({\n+  firestore,\n+  organization,\n+}: {\n+  firestore: Firestore;\n+  organization: Omit<FirestoreOrganization, 'id'>;\n+}): Promise<string> {\n+  return await retry(async () => {\n+    const firestoreOrgId = generateSubOrganizationId();  // <-- new ID each attempt\n+    await firestore\n+      .collection(FirestoreCollections.Organizations)\n+      .doc(firestoreOrgId)\n+      .create(organization);  // <-- create() rejects if doc exists, unlike set()\n+    return firestoreOrgId;\n+  }, SUB_ORGANIZATION_ID_RETRY_OPTIONS)();\n+}\n```\n\n**Impact & Risks**\n\n- **Database** *Medium risk*: Switching `set()` \u2192 `create()` changes write semantics from upsert/overwrite to insert-only. This is the intended safety improvement (no accidental overwrite), but any latent reliance on `set()`'s overwrite behavior at this path would now surface as an error.\n- **Performance** *Low risk*: Retries run with `delay: 0` and up to 5 attempts; given the large ID space, the common case is a single attempt.\n\n## Section 3: Service Integration\n\n**Files**: `apps/backend/src/data/models/organization/creation/handlers.ts`\n\nInside `createSubOrganizationService`, the inline `randomUUID()` + `doc().set()` block is replaced by a single call to the new helper. The returned `firestoreOrgId` continues to feed downstream logging, usage-doc initialization, and WorkOS role creation unchanged.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.ts)\n```diff\n@@ -334,11 +369,10 @@\n   const firestore = await getFirestoreForProject(\n     FirebaseProjectName.FACTORY_PLATFORM\n   );\n-  const firestoreOrgId = randomUUID();\n-  await firestore\n-    .collection(FirestoreCollections.Organizations)\n-    .doc(firestoreOrgId)\n-    .set(newFirestoreOrganization);\n+  const firestoreOrgId = await createSubOrganizationFirestoreDocument({\n+    firestore,\n+    organization: newFirestoreOrganization,\n+  });\n   logInfo('Wrote sub-organization Firestore document', {\n     orgId: firestoreOrgId,\n     parentId: parentOrgId,\n```\n\n**Impact & Risks**\n\n- **Breaking Change** *Low risk*: The public signature of `createSubOrganizationService` is unchanged; only the internal ID source and write mechanism differ.\n\n## Section 4: Test Suite Updates\n\n**Files**: `apps/backend/src/data/models/organization/creation/handlers.test.ts`\n\nThe mock for `node:crypto` switches from `randomUUID` to `randomInt`, and the imported reference follows suit. Tests now construct deterministic expected IDs: with `randomInt` returning `0`, every character maps to the alphabet's first symbol (`'0'`), producing a 20-character all-zero ID.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.test.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.test.ts)\n```diff\n@@ -16,7 +16,7 @@\n vi.mock('node:crypto', async () => ({\n   ...(await vi.importActual<typeof import('node:crypto')>('node:crypto')),\n-  randomUUID: vi.fn(() => 'new-sub-org'),\n+  randomInt: vi.fn(() => 0),\n }));\n@@ -108,7 +108,7 @@\n-const { randomUUID } = await import('node:crypto');\n+const { randomInt } = await import('node:crypto');\n```\n\nThe shared test fixtures replace the `set` mock with a `create` mock, define the expected generated IDs, and rewire `doc()` to return `{ create }`. Role-slug expectations interpolate the new ID format.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.test.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.test.ts)\n```diff\n@@ -159,18 +159,20 @@\n describe('createSubOrganizationService', () => {\n+  const generatedSubOrgId = '0'.repeat(20);       // <-- randomInt()=>0 maps to '0' for all 20 chars\n+  const retryGeneratedSubOrgId = '1'.repeat(20);  // <-- randomInt()=>1 maps to '1'\n   const add = vi.fn();\n+  const create = vi.fn();\n   const doc = vi.fn();\n@@ -184,8 +186,8 @@\n-    doc.mockReturnValue({ set });\n-    set.mockResolvedValue(undefined);\n+    doc.mockReturnValue({ create });\n+    create.mockResolvedValue(undefined);\n```\n\nA new test asserts the retry path: `randomInt` is programmed to yield `0` for the first ID's worth of calls (producing the all-zero ID) and `1` thereafter (producing the all-ones ID), while `create` rejects once before succeeding. The test verifies that `doc()` is called first with the colliding ID, then with the regenerated ID, that `create()` ran twice, and that the final returned ID is the retried one.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.test.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.test.ts)\n```diff\n@@ -326,6 +328,27 @@\n+  it('retries sub-organization id generation when Firestore create fails', async () => {\n+    let randomIntCalls = 0;\n+    (randomInt as Mock).mockImplementation(() => {\n+      randomIntCalls++;\n+      return randomIntCalls <= generatedSubOrgId.length ? 0 : 1;  // <-- first ID all-0, next all-1\n+    });\n+    create\n+      .mockRejectedValueOnce(new Error('exists'))  // <-- simulate collision\n+      .mockResolvedValueOnce(undefined);\n+\n+    const result = await createSubOrganization({\n+      parentOrgId: 'root-org',\n+      name: 'Apps',\n+    });\n+\n+    expect(doc).toHaveBeenNthCalledWith(1, generatedSubOrgId);\n+    expect(doc).toHaveBeenNthCalledWith(2, retryGeneratedSubOrgId);\n+    expect(result.firestoreOrgId).toBe(retryGeneratedSubOrgId);\n+    expect(create).toHaveBeenCalledTimes(2);\n+  });\n```\n\nThe remaining edits are mechanical: every prior `set`/`set.mock.calls[0][0]` assertion is renamed to `create`/`create.mock.calls[0][0]`, and references to the literal `'new-sub-org'` ID are replaced with the interpolated `generatedSubOrgId`. This spans subscription, region, integration-defaults, parent/root, and name-formatting test cases.\n\n#### [`apps/backend/src/data/models/organization/creation/handlers.test.ts`](https://github.com/Factory-AI/factory-mono/blob/nikita/so-qol-4/apps/backend/src/data/models/organization/creation/handlers.test.ts)\n```diff\n@@ -280,8 +282,8 @@\n-    expect(doc).toHaveBeenCalledWith('new-sub-org');\n-    expect(set).toHaveBeenCalledWith(\n+    expect(doc).toHaveBeenCalledWith(generatedSubOrgId);\n+    expect(create).toHaveBeenCalledWith(\n       expect.objectContaining({\n         name: 'Apps',\n@@ -293,29 +295,29 @@\n-    expect(initializeUsageDocs).toHaveBeenCalledWith('new-sub-org');\n+    expect(initializeUsageDocs).toHaveBeenCalledWith(generatedSubOrgId);\n@@ -590,7 +615,7 @@\n     expect(add).not.toHaveBeenCalled();\n-    expect(set).not.toHaveBeenCalled();\n+    expect(create).not.toHaveBeenCalled();\n```\n\n**Impact & Risks**\n\n- **Testing** *Low risk*: Coverage expands to include the collision-retry path; deterministic mocking of `randomInt` keeps assertions stable.\n\n## How It Fits Together\n\nWhen a caller invokes `createSubOrganizationService` (Section 3), it assembles the new organization payload and hands it to `createSubOrganizationFirestoreDocument` (Section 2). That helper drives the retry loop: on each attempt it calls `generateSubOrganizationId` (Section 1) to mint a fresh 20-character base-36 ID and attempts an insert-only `create()` write. Because `create()` rejects on an existing path rather than overwriting it, the `retry` wrapper transparently regenerates the ID and tries again, up to five times, before the first successful write returns the final `firestoreOrgId`. That ID then flows unchanged into usage-doc initialization and WorkOS role provisioning.\n\nThe test suite (Section 4) mirrors this flow end to end: it mocks `randomInt` to make ID generation deterministic, swaps the `set` stub for a `create` stub, and adds a dedicated case proving that a rejected first `create()` leads to a second, distinct ID and a successful outcome. Together the changes deliver compact, collision-safe sub-organization IDs without any change to the service's external contract.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Limit Firestore doc-id retries to AlreadyExists\n\n`createSubOrganizationFirestoreDocument` retries on any Firestore `.create()` error while generating a new id each attempt. If Firestore returns an ambiguous/transient error after the write actually commits, the next attempt can create a second org doc (different id), leaving the first doc orphaned with no WorkOS roles/membership/usage docs. Pass `isRetryableError` to retry only on gRPC AlreadyExists (code 6), and let other errors fail fast.\n\n```suggestion\nasync function createSubOrganizationFirestoreDocument({\n  firestore,\n  organization,\n}: {\n  firestore: Firestore;\n  organization: Omit<FirestoreOrganization, 'id'>;\n}): Promise<string> {\n  return retry(\n    async () => {\n      const firestoreOrgId = generateSubOrganizationId();\n      await firestore\n        .collection(FirestoreCollections.Organizations)\n        .doc(firestoreOrgId)\n        .create(organization);\n      return firestoreOrgId;\n    },\n    {\n      ...SUB_ORGANIZATION_ID_RETRY_OPTIONS,\n      isRetryableError: (err) =>\n        err !== null &&\n        typeof err === 'object' &&\n        'code' in err &&\n        (err as { code: unknown }).code === 6,\n    }\n  )();\n}\n```",
+          "diff_hunk": "@@ -183,6 +191,33 @@ function getSubOrganizationFullName(\n   return `${parentOrg.fullName ?? parentOrg.name}${SUB_ORGANIZATION_FULL_NAME_DELIMITER}${name}`;\n }\n \n+function generateSubOrganizationId(): string {\n+  return Array.from(\n+    { length: SUB_ORGANIZATION_ID_LENGTH },\n+    () =>\n+      SUB_ORGANIZATION_ID_ALPHABET[\n+        randomInt(SUB_ORGANIZATION_ID_ALPHABET.length)\n+      ]\n+  ).join('');\n+}\n+\n+async function createSubOrganizationFirestoreDocument({",
+          "line": 204,
+          "path": "apps/backend/src/data/models/organization/creation/handlers.ts",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "f4a87890b16b00067f7e4f9589f8d8529d2f42bf",
+    "final_sha": "d7137f7358063e1d37aef29f162a43a82950e7f1",
+    "head_branch": "nikita/so-qol-4",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/QOL-4"
+    ],
+    "merged_at": "2026-06-23T05:12:12Z",
+    "pr_number": 15143,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15143",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "npm -w apps/backend run test -- src/data/models/organization/creation/handlers.test.ts && npm -w apps/backend run typecheck"
+}

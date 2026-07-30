@@ -1,0 +1,863 @@
+{
+  "auto_eval_task_path": "cl-749/benchmark/expanded-ready/tasks/auto-eval-28061f193d8b4e803ff87a6d.json",
+  "changed_files": [
+    "apps/signal/src/droid-analysis.test.ts",
+    "apps/signal/src/droid-analysis.ts"
+  ],
+  "readiness": {
+    "base_passed": true,
+    "final_passed": true,
+    "pr_number": 15147,
+    "status": "blocked_nondiscriminative",
+    "task_id": "auto-eval-28061f193d8b4e803ff87a6d",
+    "validator_command": "cd apps/signal && FACTORY_ENV=dev npm test -- droid-analysis.test.ts run-triage-automation.test.ts && FACTORY_ENV=dev npm run typecheck && FACTORY_ENV=dev npm run lint"
+  },
+  "schema_version": "factory_auto_eval_harbor_task_sidecar/v0.1",
+  "setup_commands": [
+    "npm install",
+    "test ! -d packages/eslint-config || npm run setup --workspace=@factory/eslint-config"
+  ],
+  "source": {
+    "all_provenance": {
+      "ci_comments": [
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042693785/job/83012792196",
+          "name": "git-ai",
+          "state": "SUCCESS",
+          "workflow": "Git AI"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042692632/job/83012788781",
+          "name": "update-ticket-lifecycle",
+          "state": "SUCCESS",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042692632/job/83012789693",
+          "name": "assess-docs",
+          "state": "SKIPPED",
+          "workflow": "Docs Update Tickets"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042285888/job/83011360689",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28042282650/job/83011348765",
+          "name": "droid",
+          "state": "SKIPPED",
+          "workflow": "Droid Tag"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173706/job/83008039458",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173706/job/83008039770",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174552/job/83008007305",
+          "name": "signal-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://vercel.com/github",
+          "name": "Vercel Preview Comments",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174488/job/83007815687",
+          "name": "desktop-build-status",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174488/job/83007816333",
+          "name": "desktop-build",
+          "state": "SKIPPED",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175086/job/83007800820",
+          "name": "desktop-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175086/job/83007801371",
+          "name": "desktop-e2e",
+          "state": "SKIPPED",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174568/job/83007795145",
+          "name": "test-relay-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174568/job/83007796049",
+          "name": "smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174656/job/83007775332",
+          "name": "backend-slack-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174415/job/83007770828",
+          "name": "test-droid-sdk-pack-status",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174656/job/83007775973",
+          "name": "backend-slack-e2e",
+          "state": "SKIPPED",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007772981",
+          "name": "cli-e2e-status",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773504",
+          "name": "e2e-tests-exec",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773914",
+          "name": "e2e-tests-mission",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773760",
+          "name": "e2e-tests-exec-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174415/job/83007771543",
+          "name": "pack-smoke",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773738",
+          "name": "e2e-tests-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773156",
+          "name": "e2e-tests",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773883",
+          "name": "git-ai-install-e2e",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773459",
+          "name": "e2e-tests-stream-jsonrpc",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007773749",
+          "name": "e2e-tests-acp",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174716/job/83007762423",
+          "name": "auto-update-test-status",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174569/job/83007762542",
+          "name": "test-cli",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174747/job/83007757729",
+          "name": "managed-computer-status",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174569/job/83007763316",
+          "name": "test-cli-shard",
+          "state": "SKIPPED",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174716/job/83007763048",
+          "name": "test-auto-update-windows",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174716/job/83007762624",
+          "name": "test-auto-update",
+          "state": "SKIPPED",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174747/job/83007758532",
+          "name": "managed-computer",
+          "state": "SKIPPED",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174552/job/83007736633",
+          "name": "signal-build",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174661/job/83007737657",
+          "name": "byom-status",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174661/job/83007737894",
+          "name": "byom-web (${{ matrix.os }})",
+          "state": "SKIPPED",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173922/job/83007569990",
+          "name": "qa-report",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173922/job/83007570651",
+          "name": "qa-cli",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173922/job/83007570063",
+          "name": "qa-web",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173922/job/83007570653",
+          "name": "qa-backend",
+          "state": "SKIPPED",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174771/job/83007557367",
+          "name": "reconcile-vercel-workflow-schedulers",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007559676",
+          "name": "wait-for-deploy",
+          "state": "SKIPPED",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174747/job/83007523626",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Managed Computer E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175914/job/83007526620",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI E2E Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174415/job/83007555765",
+          "name": "pack-smoke-fresh",
+          "state": "SKIPPED",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174716/job/83007523506",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "CLI Auto-Update E2E Test"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174568/job/83007523489",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (Relay)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175086/job/83007524577",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Desktop E2E"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174771/job/83007545028",
+          "name": "deploy-backend / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174656/job/83007523407",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Backend Slack E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174661/job/83007523259",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "BYOM E2E Tests"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174569/job/83007523410",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (cli)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041175431/job/83007525016",
+          "name": "basic-checks",
+          "state": "SUCCESS",
+          "workflow": "Basic Checks"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174681/job/83007523421",
+          "name": "package-lock-check",
+          "state": "SUCCESS",
+          "workflow": "Package Lock Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173884/job/83007519889",
+          "name": "test-backend",
+          "state": "SUCCESS",
+          "workflow": "Tests (backend)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173775/job/83007519214",
+          "name": "check-env-parity",
+          "state": "SUCCESS",
+          "workflow": "Check Env Parity"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173977/job/83007521425",
+          "name": "format",
+          "state": "SUCCESS",
+          "workflow": "Format"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173836/job/83007520810",
+          "name": "dev-setup",
+          "state": "SUCCESS",
+          "workflow": "Dev Setup"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174552/job/83007522703",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Signal"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173820/job/83007519924",
+          "name": "openapi-validate",
+          "state": "SUCCESS",
+          "workflow": "OpenAPI Validation"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173757/job/83007519607",
+          "name": "ast-snapshots",
+          "state": "SUCCESS",
+          "workflow": "AST Snapshot Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174542/job/83007522983",
+          "name": "eslint-disable-approval",
+          "state": "SUCCESS",
+          "workflow": "ESLint Disable Approval"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174488/job/83007522866",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Build Desktop"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174447/job/83007522631",
+          "name": "knip",
+          "state": "SUCCESS",
+          "workflow": "Knip"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174415/job/83007522325",
+          "name": "check-affected / check",
+          "state": "SUCCESS",
+          "workflow": "Tests (droid-sdk-ext pack)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173756/job/83007519271",
+          "name": "test",
+          "state": "SUCCESS",
+          "workflow": "Tests (All)"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173849/job/83007521034",
+          "name": "lint",
+          "state": "SUCCESS",
+          "workflow": "ESLint"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173758/job/83007519553",
+          "name": "typecheck",
+          "state": "SUCCESS",
+          "workflow": "Typecheck"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173800/job/83007519946",
+          "name": "package-age-check",
+          "state": "SUCCESS",
+          "workflow": "Package Age Check"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173834/job/83007519699",
+          "name": "playwright-e2e",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173761/job/83007519347",
+          "name": "check-version",
+          "state": "SUCCESS",
+          "workflow": "CLI Check Version"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173904/job/83007521061",
+          "name": "Validate PR",
+          "state": "SUCCESS",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173832/job/83007519825",
+          "name": "compat-tests",
+          "state": "SUCCESS",
+          "workflow": "E2E Backwards Compatibility Tests"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174771/job/83007525189",
+          "name": "notify-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174480/job/83007522520",
+          "name": "playwright-e2e-critical",
+          "state": "SUCCESS",
+          "workflow": "Playwright E2E Critical (Real LLM)"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174771/job/83007524960",
+          "name": "deploy-web",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174771/job/83007525017",
+          "name": "resolve-rootly",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041174771/job/83007524376",
+          "name": "deploy-backend-eu / deploy_prod",
+          "state": "SKIPPED",
+          "workflow": "Deploy Prod Backend"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173922/job/83007519940",
+          "name": "detect-changes",
+          "state": "SUCCESS",
+          "workflow": "QA"
+        },
+        {
+          "bucket": "skipping",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173904/job/83007521948",
+          "name": "Check branch",
+          "state": "SKIPPED",
+          "workflow": "PR Conventions"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041173706/job/83007518876",
+          "name": "deploy-web",
+          "state": "SUCCESS",
+          "workflow": "Deploy Dev Web"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "",
+          "link": "https://github.com/Factory-AI/factory-mono/actions/runs/28041166887/job/83007509930",
+          "name": "Analyze (python)",
+          "state": "SUCCESS",
+          "workflow": "CodeQL"
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/backend/CnyfmFtEkmhAyxoHpZEJ5paGoC7n",
+          "name": "Vercel \u2013 backend",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Canceled by Ignored Build Step",
+          "link": "https://vercel.com/factory-ai/backend-eu/9BdERbZEYyu1xa5qrKFLL4gGUs3D",
+          "name": "Vercel \u2013 backend-eu",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "Deployment has completed",
+          "link": "https://vercel.com/factory-ai/storybook/6TGL8V9Q2ZYrddsn3AsmqDGdtRA9",
+          "name": "Vercel \u2013 storybook",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No license issues in 1 test",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/b05a950f-546c-4a30-a918-af4150a50b4c/license",
+          "name": "license/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        },
+        {
+          "bucket": "pass",
+          "conclusion": null,
+          "description": "No manifest changes detected in 1 project",
+          "link": "https://app.snyk.io/org/factory-default/pr-checks/b05a950f-546c-4a30-a918-af4150a50b4c",
+          "name": "security/snyk (Factory)",
+          "state": "SUCCESS",
+          "workflow": ""
+        }
+      ],
+      "linked_context": [
+        "https://linear.app/factoryai/issue/CL-739/triage-running-on-droid-computer"
+      ],
+      "pr_description": "## Description\n\nFixes Signal triage automation runs that complete useful dedup analysis but return a non-zero `droid exec` status. The runner now treats completed triage output with parsed audit rows, parsed decisions, or an `Analysis complete` / `Outcome:` summary as a successful run, so the automation can finish and sync ticket status instead of failing after a valid dedup pass.\n\nAlso tightens the triage prompt so duplicate skips show the candidate ticket that was identified/drafted and the exact existing Linear tickets/URLs that caused the skip. Duplicate skips now ask for a `ticket_preview`, `duplicate_ticket_ids`, `duplicate_ticket_urls`, and a final `Duplicate Drafts` section.\n\n## Related Issue\n\nPart of CL-739\n\nhttps://linear.app/factoryai/issue/CL-739/triage-running-on-droid-computer\n\n## Potential Risk & Impact\n\nLow risk. The success override is intentionally narrow: non-zero `droid exec` runs are still failures unless they produced structured triage rows or the completed dedup summary shape observed in production. Prompt changes affect only Signal triage output quality and audit payloads.\n\n## How Has This Been Tested?\n\n- `FACTORY_ENV=dev npm test -- droid-analysis.test.ts run-triage-automation.test.ts` from `apps/signal`\n- `FACTORY_ENV=dev npm run typecheck` from `apps/signal`\n- `FACTORY_ENV=dev npm run lint` from `apps/signal`\n- `npm exec prettier -- --check apps/signal/src/droid-analysis.ts apps/signal/src/droid-analysis.test.ts`\n- `node packages/eslint-config/scripts/check-unique-messages.js`\n- `npx knip --include exports`\n\n## UI/UX Evidence\n\nN/A, Signal automation-only change. Added `no-ui-change` label.\n\n## Backwards Compatibility\n\nNo breaking changes. Existing triage decision and audit rows keep the same table schema; duplicate details are added inside existing `payload_json` audit payloads.\n\n## E2E Coverage\n\nN/A, internal Signal cron behavior covered by unit tests. Added `no-e2e-needed` label.\n\n\n\n---\n\n<!-- FACTORY_SEMANTIC_DIFF_START -->\n<details>\n<summary>Semantic Diff</summary>\n\n# Resilient Droid Triage: Duplicate Dedup Drafts and Non-Zero Exit Recovery\n\nComparing `ay/signal-triage-dedup` \u2192 `dev`\n\n## Overview\n\nThese changes harden the Signal app's automated Linear triage pipeline in two complementary ways. First, the droid prompt is expanded so that when a candidate ticket is identified but turns out to duplicate an existing Linear issue, the droid now emits rich structured data: a `[duplicate-check]` line carrying a full `ticket_preview`, plus a `[linear-action]` line with `\"action\":\"skipped_duplicate\"` that records the duplicate ticket IDs, URLs, and rationale. Second, the result-handling logic in `runDroidAnalysis` is made tolerant of a non-zero process exit code, treating the run as a success whenever the droid actually produced usable output (parsed decisions, parsed audit events, or a completed \"Analysis complete / Outcome:\" summary). The overall approach favors capturing and surfacing valuable dedup work over discarding a run merely because the underlying droid process returned a failure code. A new `hasUsableDroidOutput` helper centralizes the heuristic, and corresponding tests assert both the new prompt content and the non-zero-exit success path.\n\n## Diagram\n\n```mermaid\ngraph TD\n    subgraph Triage Run\n        A[runDroidAnalysis] --> B(Spawn droid process)\n        B --> C[Collect stdout + parse triage rows]\n        C --> D{result.code == 0?}\n        D -->|Yes| E[Return success]\n        D -->|No| F{hasUsableDroidOutput?}\n        F -->|decisions/audit parsed<br/>or Analysis complete + Outcome| G(Log warn: treat non-zero as success)\n        G --> E\n        F -->|No usable output| H[Return failure]\n    end\n    subgraph Droid Prompt\n        P[Duplicate check step] --> Q[Emit ticket_preview]\n        Q --> R[Emit skipped_duplicate linear-action]\n        R --> S[Duplicate Drafts output section]\n    end\n    S -.feeds.-> C\n```\n\n## Contents\n- **Section 1: Duplicate-Aware Prompt Instructions** - Adds ticket_preview, skipped_duplicate action, and Duplicate Drafts output\n- **Section 2: Tolerant Result Handling** - New helper accepts non-zero exits with usable output\n- **Section 3: Test Coverage** - Verifies dedup prompt content and non-zero-exit success\n- **How It Fits Together** - End-to-end triage resilience flow\n\n## Section 1: Duplicate-Aware Prompt Instructions\n\n**Files**: `apps/signal/src/droid-analysis.ts`\n\nThe triage prompt previously asked the droid to emit a minimal `[duplicate-check]` line and simply \"skip if a close match already exists.\" That discarded most of the reasoning behind a skip. The prompt is now expanded to require a structured `ticket_preview` describing the ticket that *would* have been created, plus an explicit `[linear-action]` line marking the skip as a successful, intentional outcome rather than a silent no-op.\n\n#### [`apps/signal/src/droid-analysis.ts`](https://github.com/Factory-AI/factory-mono/blob/ay/signal-triage-dedup/apps/signal/src/droid-analysis.ts)\n```diff\n@@ -123,8 +123,16 @@\n    pattern_key, and routing rationale. The selected team must be the pod team\n    key from the inlined routing guide.\n 4. Search that team for an existing open or recently-closed sibling ticket; emit\n-   a \\`[duplicate-check]\\` JSON line with the query and matched sibling ticket IDs; skip if\n-   a close match already exists.\n+   a \\`[duplicate-check]\\` JSON line with the query, matched sibling ticket IDs,\n+   matched sibling ticket URLs, and a \\`ticket_preview\\` object for the ticket you\n+   would create if it were not a duplicate. The \\`ticket_preview\\` must include\n+   \\`title\\`, \\`team_key\\`, \\`predicted_project\\`, \\`predicted_assignee\\`,\n+   \\`predicted_priority\\`, \\`predicted_labels\\`, \\`sample_session_ids\\`, and a\n+   one-sentence \\`evidence_summary\\`. If a close match already exists, skip\n+   creation and emit a \\`[linear-action]\\` JSON line with\n+   \\`\"action\":\"skipped_duplicate\"\\`, \\`\"success\":true\\`, the same\n+   \\`ticket_preview\\`, \\`duplicate_ticket_ids\\`, \\`duplicate_ticket_urls\\`, and\n+   \\`duplicate_rationale\\`.\n```\n\nTo make this visible to humans reading the run summary, the output contract is also updated to require a dedicated \"Duplicate Drafts\" section enumerating each drafted candidate alongside the existing ticket IDs/URLs that caused the skip.\n\n#### [`apps/signal/src/droid-analysis.ts`](https://github.com/Factory-AI/factory-mono/blob/ay/signal-triage-dedup/apps/signal/src/droid-analysis.ts)\n```diff\n@@ -180,7 +188,10 @@\n BigQuery emitter and persisted to\n \\`factory-production.analytics.triage_decisions\\`. One line per created ticket.\n \n-Output: Analysis summary + ticket actions taken (created/skipped).\n+Output: Analysis summary + ticket actions taken (created/skipped). Include a\n+\"Duplicate Drafts\" section that lists every candidate ticket you identified and\n+drafted, then the exact existing Linear ticket IDs/URLs that caused it to be\n+skipped as a duplicate.\n```\n\n**Impact & Risks**\n- **Behavior Change** *Low risk*: This is prompt-only; it changes the shape and richness of droid output but does not alter control flow on its own.\n- **Data** *Low risk*: `ticket_preview` and `sample_session_ids` are emitted into logs/output; ensure session IDs are acceptable to surface in PR/triage summaries.\n\n## Section 2: Tolerant Result Handling\n\n**Files**: `apps/signal/src/droid-analysis.ts`\n\nA new `hasUsableDroidOutput` helper encapsulates the heuristic for deciding whether a run produced something worth keeping. It returns true when any triage decisions or audit events were parsed during replay, or when the raw output contains a completed summary (matching both `analysis complete` and `outcome:` case-insensitively).\n\n#### [`apps/signal/src/droid-analysis.ts`](https://github.com/Factory-AI/factory-mono/blob/ay/signal-triage-dedup/apps/signal/src/droid-analysis.ts)\n```diff\n@@ -274,6 +285,18 @@\n   return stdout;\n }\n \n+function hasUsableDroidOutput(\n+  droidOutput: string,\n+  replay: ParsedTriageRows\n+): boolean {\n+  const trimmed = droidOutput.trim();\n+  return (\n+    replay.decisionsParsed > 0 ||\n+    replay.auditEventsParsed > 0 ||\n+    (/analysis complete/i.test(trimmed) && /outcome:/i.test(trimmed))\n+  );\n+}\n```\n\nThe success gate in `runDroidAnalysis` previously keyed solely on `result.code === 0`. It now also accepts a non-zero exit when usable output exists, logging a warning so the override is auditable, and threads `exitCode` into the success log for traceability.\n\n#### [`apps/signal/src/droid-analysis.ts`](https://github.com/Factory-AI/factory-mono/blob/ay/signal-triage-dedup/apps/signal/src/droid-analysis.ts)\n```diff\n@@ -470,11 +493,22 @@\n       }\n     }\n \n-    if (result.code === 0) {\n+    const producedUsableOutput = hasUsableDroidOutput(droidOutput, replay);\n+\n+    if (result.code === 0 || producedUsableOutput) {\n+      if (result.code !== 0) {\n+        logWarn('[droid-analysis] Treating non-zero droid exit as success', {\n+          durationMs,\n+          exitCode: result.code,\n+          count: replay.decisionsParsed,\n+          totalCount: replay.auditEventsParsed,\n+        });\n+      }\n       logInfo('[droid-analysis] Success', {\n         durationMs,\n         count: replay.decisionsParsed,\n         totalCount: replay.auditEventsParsed,\n+        exitCode: result.code,\n       });\n```\n\n**Impact & Risks**\n- **Reliability** *Medium risk*: Non-zero exits that genuinely indicate failure could now be reported as success if the output coincidentally matches the \"Analysis complete / Outcome:\" pattern; the heuristic relies on these markers being trustworthy.\n- **Observability** *Low risk*: The new `logWarn` and `exitCode` field make the override traceable, mitigating the masking concern above.\n\n## Section 3: Test Coverage\n\n**Files**: `apps/signal/src/droid-analysis.test.ts`\n\nA new test asserts the core behavior change: a droid process exiting with code `1` but emitting a completed dedup summary is treated as a success, with no error and the duplicate details preserved in the output.\n\n#### [`apps/signal/src/droid-analysis.test.ts`](https://github.com/Factory-AI/factory-mono/blob/ay/signal-triage-dedup/apps/signal/src/droid-analysis.test.ts)\n```diff\n@@ -380,6 +380,28 @@\n     expect(result.auditEventsParsed).toBe(2);\n   });\n \n+  it('treats non-zero droid exit with completed dedup output as success', async () => {\n+    setupSpawn({\n+      stdout: JSON.stringify({\n+        type: 'result',\n+        subtype: 'failure',\n+        result:\n+          'Analysis complete.\\n\\n' +\n+          '**Outcome: 0 tickets created.** Duplicate Drafts:\\n' +\n+          '- Drafted `[Signal Friction] BYOK provider errors` for CLI, duplicate of CLI-123.\\n',\n+      }),\n+      stderr: '',\n+      exitCode: 1,\n+    });\n+\n+    const result = await runDroidAnalysis();\n+\n+    expect(result.success).toBe(true);\n+    expect(result.error).toBeUndefined();\n+    expect(result.output).toContain('Duplicate Drafts');\n+    expect(result.output).toContain('CLI-123');\n+  });\n```\n\nAn existing prompt-assertion test is extended to confirm the new dedup instructions are actually injected into the prompt the droid receives.\n\n#### [`apps/signal/src/droid-analysis.test.ts`](https://github.com/Factory-AI/factory-mono/blob/ay/signal-triage-dedup/apps/signal/src/droid-analysis.test.ts)\n```diff\n@@ -484,6 +506,10 @@\n     expect(promptCall![1]).toContain('selected_team_key');\n     expect(promptCall![1]).toContain('created_team_key');\n     expect(promptCall![1]).toContain('Signal cron override');\n+    expect(promptCall![1]).toContain('\"action\":\"skipped_duplicate\"');\n+    expect(promptCall![1]).toContain('Duplicate Drafts');\n+    expect(promptCall![1]).toContain('duplicate_ticket_ids');\n+    expect(promptCall![1]).toContain('sample_session_ids');\n   });\n```\n\n**Impact & Risks**\n- **Testing** *Low risk*: Adds positive coverage for the new path and prompt content; no production code is exercised differently outside the documented change.\n\n## How It Fits Together\n\nThe flow begins in the droid prompt (Section 1): when the triage droid finds that a friction signal maps to an already-existing Linear issue, it no longer silently drops the work. Instead it emits a structured `ticket_preview`, a `skipped_duplicate` linear-action, and a human-readable \"Duplicate Drafts\" section in its final summary. That richer output is exactly what the tolerant result handler in Section 2 looks for: even if the underlying droid process exits non-zero, `hasUsableDroidOutput` recognizes the parsed rows or the \"Analysis complete / Outcome:\" markers and lets `runDroidAnalysis` return success while logging a warning for auditability.\n\nTogether these turn a previously brittle pipeline (where a non-zero exit would discard a complete, correct dedup analysis) into a resilient one that preserves and surfaces the droid's reasoning. Section 3's tests lock in both halves of the contract: the prompt now contains the dedup directives, and a failure-coded run with a completed dedup summary is reported as a success with its duplicate details intact.\n\n</details>\n<!-- FACTORY_SEMANTIC_DIFF_END -->\n",
+      "review_comments": [
+        {
+          "author": "factory-droid[bot]",
+          "body": "[P1] Avoid marking partial triage failures as success\n\n`hasUsableDroidOutput` treats `replay.auditEventsParsed > 0` as sufficient to override a non-zero `droid exec` exit code, but `parseTriageAuditEventLines` accepts any JSON record for tags including `[triage-warning]` (explicitly \u201cpartial failures\u201d per the prompt) with minimal validation, so a run that fails early after emitting only warning/partial audit lines can be reported as `success: true` and skip retry/alerting; consider tightening the heuristic (for example, require `decisionsParsed > 0`, or require the `Analysis complete`/`Outcome:` summary markers, or track audit event types so warning-only output does not count as usable completion).",
+          "diff_hunk": "@@ -274,6 +285,18 @@ function extractDroidResult(stdout: string): string {\n   return stdout;\n }\n \n+function hasUsableDroidOutput(\n+  droidOutput: string,\n+  replay: ParsedTriageRows\n+): boolean {\n+  const trimmed = droidOutput.trim();\n+  return (\n+    replay.decisionsParsed > 0 ||\n+    replay.auditEventsParsed > 0 ||",
+          "line": null,
+          "path": "apps/signal/src/droid-analysis.ts",
+          "start_line": null
+        },
+        {
+          "author": "andreyrisukhin-factory",
+          "body": "Addressed in 476229b. I tightened the non-zero exit override so audit rows alone no longer qualify as usable completion. It now only treats non-zero `droid exec` as success when there is at least one parsed created-ticket decision, or when the output has the completed dedup summary markers (`Analysis complete` plus `Outcome:`). I also added a regression test that `[triage-warning]`-only partial output remains a failure.",
+          "diff_hunk": "@@ -274,6 +285,18 @@ function extractDroidResult(stdout: string): string {\n   return stdout;\n }\n \n+function hasUsableDroidOutput(\n+  droidOutput: string,\n+  replay: ParsedTriageRows\n+): boolean {\n+  const trimmed = droidOutput.trim();\n+  return (\n+    replay.decisionsParsed > 0 ||\n+    replay.auditEventsParsed > 0 ||",
+          "line": null,
+          "path": "apps/signal/src/droid-analysis.ts",
+          "start_line": null
+        }
+      ]
+    },
+    "base_sha": "a01665673ca4b3ebd2863577d75081a87d28e13b",
+    "final_sha": "2b268209241435f6e89e560bd907454af0bf4c07",
+    "head_branch": "ay/signal-triage-dedup",
+    "kind": "github_pr",
+    "linear_issue_urls": [
+      "https://linear.app/factoryai/issue/CL-739/triage-running-on-droid-computer"
+    ],
+    "merged_at": "2026-06-23T16:59:48Z",
+    "pr_number": 15147,
+    "pr_url": "https://github.com/Factory-AI/factory-mono/pull/15147",
+    "primary_session_id": null,
+    "repo": "Factory-AI/factory-mono",
+    "session_ids": []
+  },
+  "validator_command": "cd apps/signal && FACTORY_ENV=dev npm test -- droid-analysis.test.ts run-triage-automation.test.ts && FACTORY_ENV=dev npm run typecheck && FACTORY_ENV=dev npm run lint"
+}
